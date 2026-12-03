@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:44+00:00",
+ "updated": "2026-12-03T21:46+00:00",
  "companies": {
   "CMG": [
    {
@@ -15,6 +15,13 @@
     "publisher": "Yahoo Finance",
     "published": "2026-12-03T18:47+00:00",
     "source": "Yahoo Finance"
+   },
+   {
+    "title": "Chipotle brings Chipotlane to Gilbert",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1NTWE85S3A2Tk5jMi1NdXFxbDgyUjUwSmtBN25lMUxzZU1vOEo4Q0dHV20wUHdBNXEzUmtpOWI1OEdQdEw5bmNKRXJRelRyWi10SVBDQVlLWUt3TGNBMjlYS1FkelE2UjBvY2hfUEVWTG1LWnNsaGRqXzB5TW1XUjVUbVhUQlFKQzBtYmdMS0VWMXVXZVd3alA3bmVROWozR3c?oc=5",
+    "publisher": "www.yourvalley.net",
+    "published": "2026-12-03T18:15+00:00",
+    "source": "Google News"
    },
    {
     "title": "Chipotle CEO answers a question many customers have been asking",
@@ -134,13 +141,6 @@
     "publisher": "CNN",
     "published": "2026-12-02T13:34+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Chipotle Mexican Grill, Inc. (CMG) is Attracting Investor Attention: Here is What You Should Know",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-mexican-grill-inc-cmg-130002137.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-02T13:00+00:00",
-    "source": "Yahoo Finance"
    }
   ],
   "CAVA": [
@@ -236,6 +236,13 @@
     "source": "Google News"
    },
    {
+    "title": "CAVA Group (NYSE:CAVA) Stock Forecast & Analyst Predictions",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEE2UTcwQ1U3TXRlZUdkc0JsR0M4eWNYd3VTQ2JDS2Q4QW5rX3lNakllT09JbHA1Q3E4TTh3TzlvaHJNRFI5aVpsRUxIMmtfUzJpM1dNNUd6QldBYy1mLTBNY2YzMmM3YjV2TU1ubTJhaUphQVFNcWlCNDAySzdhOEpnOA?oc=5",
+    "publisher": "Simply Wall St",
+    "published": "2026-12-01T08:00+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Cava Mezze Named Best Local Chain in Maryland",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHplVFNzQUJuOHRMRFpuZ2FuWWxGbjlISnpmNW5GZlJieDZRYjNJWVV6OEMyaWZIZjNFUW5RTmo0WnRFRl9YRkdGODF4U3h5TkFoYm4tWExsN1RfbjZEdWVuaWE2b1FzWGNBaTVpaEotdVZPZmZnbTVDVjNFY2VQemxEdk53b00?oc=5",
     "publisher": "The National Herald",
@@ -257,13 +264,6 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Why Did Cava Group (NYSE:CAVA) Slide as Sales Growth Slowed Despite Rapid Expansion?",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjU3eG9nSjF4VGVpcWlIT2xST2Rzbk84c1RnNDdpSUowRHBGblhFaVhfejN4VFo5am9TQkt2czQtMXpuaWw3TnlnQTZOcWdZY1NoQTZSaHZvbjBBNkZKTFVOaG5yTjZoeG1jdDJtUlNYd2kxTnNSaUlxT1U5VEJZemhiZms1UkFYcmFqak1ydXk1V1R1RURfcFJkOURVTmpDbTlvNnJvbzZSb2gtdWU5LXdXZXRDRmJ1TlpmNUxWRQ?oc=5",
-    "publisher": "Kalkine Media",
-    "published": "2026-11-27T11:08+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Restaurants Open on Christmas Day in Connecticut 2026",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSG9GMGt6WE9uMVZOeWdwdFpBVlZ1SEZfeURxOFEzTE1JOVBscWFqaWM4azJBenJfeG9TNG9oQzBSMlFNd1k1RlViU01WektMSXIwMWFuT1lYTUI3THBCZF92SHZFQTJKOFdPWEZMRU95ZE5BWEpwc2NDNi1QUEM0QUQ2Ykg0NlVJeHMxc1R2UVB2azdIUExDREFzZGNON1JFUzZuRmVRRDlWanRnbktKVjR4VQ?oc=5",
     "publisher": "Mommy Poppins",
@@ -278,10 +278,10 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "CAVA Earnings Call Highlights Growth, Expansion and Investment",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaGJWZFNhY1h2ODc5VzVDNGwyRVdLY0prMDhQQXVybFFhUS1ab1lCVWlTQVZFOF81UjR1NVVaUEpzbWpfZjhGaWtHVl9pNHNWV25kSURVTElYVWZ1UHJ0djNTMkpsZlVUVjBLVmNrT2tGbnBsY25PanlNS3c3aDRwcW5Qa2pwMWlFYnJ2YUFFOE94bC1BcDljY2JndUxoUHZoWlFJalgxOHg1Q29vY2VISzFvOEtqMTQwZWNQTkVvblU2UUpTcDJtX2NLaEhkVnh0MlB1Q25fMTlxcXdOdnpJ?oc=5",
-    "publisher": "The Globe and Mail",
-    "published": "2026-11-26T03:17+00:00",
+    "title": "Minnesota’s second Cava opens next week in Blaine",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVWltd0tyRnhUaEY2MjBjd3FVVnpkUmhlZUY4MW4ydDFjcW8xTm9Pc01SWk5oTmNoMDctSHpndnV3YmlyVi1xZFpmaXBYWXU4UnJFWVp3LThuQkRhYmJURzVQeHlIVkFBVUMwUUFHT0x4MTFUc3BmMDh1QTZMS0FmRWR5c1hHV0s3a1RTMEJvODZ2VmVoLUxXX0w2QQ?oc=5",
+    "publisher": "Bring Me The News",
+    "published": "2026-11-25T22:34+00:00",
     "source": "Google News"
    }
   ],
@@ -290,7 +290,7 @@
     "title": "The Good Pour, Tamaya Sushi and more open in Jonesville/Newberry",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY3l6QzA1VUgzOHhyWGR0NU9NN2pnRThfajg5RlJUZ0lGd01iaFBLMHg4Vnk1cGFzNll4OGZCN21QZnZwTVFLVmZXMmR2ZkZkazhjc0tOV19lOHNQVkJmdERxdF9BTnNDOUZGVXREMUhNRUNnTWtwdkhjdUVNYkVRd0RxSHRsSHFid3M3QjRXeERPMmZqT3JiYVdFUHBHVEpCVWpaVjNZLVlXOHRURjMwTEc5LUpYZ2lSXzA0RTBrd1VpbGcwZFJjMTJ3?oc=5",
     "publisher": "Gainesville Sun",
-    "published": "2026-12-03T19:21+00:00",
+    "published": "2026-12-03T19:20+00:00",
     "source": "Google News"
    },
    {
@@ -301,17 +301,17 @@
     "source": "Google News"
    },
    {
-    "title": "Wingstop Inc. (WST.DE) cash flow",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4ZHpNM0ZLOVBMM2c4TVF5NHk5VkJPNUNhcDBuSnpPWXFTZ2Y2S0JIcFgybU9zNEdrQi04dFl3WGVQSFRvamJnN3FxblhGUkd1TGsyTVBIanJ3a0RMckZrY2tn?oc=5",
-    "publisher": "Yahoo Finance Australia",
-    "published": "2026-12-03T11:01+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Wingstop sets Dec. 3 grand opening at Danville’s Riverside Shopping Centre",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMER0ZFNtTlFCZXU3blJucnNHaEJGTGRWOGF0UUo2V0FUZUJYaTFuSV9wdXJWNlMwREdkVk1xRlJRYnFsYVM3VUlzLXVPZGhJQWtLQWxaNFR6SHVUYVFNTUZoV3E1QklNOFpaZ3BIdGJrM0ZFdjNsTzd1UkZmaW03aUF3NVdaQW9Bb1ZBd3BlbF92Y2hvQUV5QQ?oc=5",
     "publisher": "Chatham Star-Tribune",
     "published": "2026-12-03T03:33+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Wingstop Inc. (WING) Stock Price, News, Quote & History",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CeWdPZVdIR0R4eFRnM0hMSjN3M05XaEh1M1JBSHNjQmUxN1ZRNXVDRlJmS0ZheWNOdDJ3SnJZS2hUbElSVzZ6UjU5MG5vbV9GREE?oc=5",
+    "publisher": "Yahoo! Finance Canada",
+    "published": "2026-12-02T21:02+00:00",
     "source": "Google News"
    },
    {
@@ -428,6 +428,13 @@
    }
   ],
   "SHAK": [
+   {
+    "title": "Shake Shack Is Spreading Holiday Cheer With Free Burgers and More December Deals",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeENtUnhTNzV0aERSZGp3YVZfNDJ4QUJFQmhPVVJiU25XQUhtSHRQeFR2TnZUNFRqb3VkbDBZdkhHTXlvQzNoM2RWR29Ea0tuRWVMSVQxQ2RwQXJuM3JkTHF3VkJUS25OXzNoc09JZnpkN1VqbzczSDRSV0dhLWYxOQ?oc=5",
+    "publisher": "Parade Magazine",
+    "published": "2026-12-03T19:25+00:00",
+    "source": "Google News"
+   },
    {
     "title": "Shake Shack founder Danny Meyer dishes on hiring and firing in MasterClass",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFI4cE1vREtnMXFSZXpsQ2w1VUlYZ2VURWVHa2RHMWcyTkxWX245YzRGVG05YzZGaEZlbGhCM1J1WWZNVmhKcmNoY3RHQ0lQNXN1Qk9RV2gxZnA3Y3pfcmNrd2pvZ0RYTDdJdzQ2NndmMi05Z19xWHg3VVBhZXdoOTMyM2hvSW9NSlJjMjFQT0U4SHR4Vm1DdXRXamFOdVBSeHFBMXl5RC1NWm8?oc=5",
@@ -560,21 +567,14 @@
     "publisher": "Business Insider",
     "published": "2026-11-27T14:52+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "The Shake Shack Burger Request That Might Be Worth Trying On Your Next Visit",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEU3WThzb0w3eEtURXU0ZkJXZlg5bjlheGo4a2psWmN2MzNQYnp6QUJwcEhKZVByMm56QUhBbXpEOVQ0UnlqUTZTTXFYZHRKYmN6RTA3akxDM3RIWUdfOG82V0dlTGFVVTBxLVBIWVVKT2pWelBtSE1EbFo0REVqalNsVDlBWV96OU5FNWJzQzd5UQ?oc=5",
-    "publisher": "Tasting Table",
-    "published": "2026-11-27T00:00+00:00",
-    "source": "Google News"
    }
   ],
   "SG": [
    {
-    "title": "Sweetgreen Teams Up with Parks and Recreation for 4 Character-Inspired Wraps",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fOXpuLWlWRHJYaEN4QzFDVTZWazB3UzlrbE1TNUhxQ1pQRzBSSXVTTExJRFVZbkNmRHA1eExZYUZ6SXBCQ2FwWWprcXc1TGc2NTdn?oc=5",
-    "publisher": "شبكة تواصل الإخبارية",
-    "published": "2026-12-03T19:25+00:00",
+    "title": "Sweetgreen Teams Up with ‘Parks and Recreation’ for 4 Character-Inspired Wraps",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2NCanNNM3hMdVdKcjYtQXlUM2g1dUcwWklaX0Y4blppU0RpVWlYSW9fSHZHVzRiMmc0SmlEYk5NQm05a0pfSWM3dGtITzJsVWpfNEVjQnBNQjM1aUpuTzNsUFdDd3dVQXEycmI1bTZ0amx2cUx4VVZmc0VjSmlHQkIxR05EY2FuR1pDb01mTFVxWlhwbllYNHZfS2lNczRnYmRNQTNwYw?oc=5",
+    "publisher": "People.com",
+    "published": "2026-12-03T19:22+00:00",
     "source": "Google News"
    },
    {
@@ -592,17 +592,17 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Sweetgreen shares are up 110% this year as comp...",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3VrNERvSUM0QkdrVjhOZVh6YkZnZUdaQkV4TEpLYlAzRDEyM3llWnprWjktcm1YdzJQZHAyS2ViUFlIbUZMbWtlYzBHbGJQV0cxbjg1U0k5WmVmOUdLWU9VaTk3US1BWEk5VklIbXJLMGU0eWhFUHNfb0sxS2RIMHZrR1hlaTVvQUE?oc=5",
-    "publisher": "Pluang",
-    "published": "2026-12-03T04:43+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Sweetgreen Has Doubled This Year. Could the Fast-Casual Stock Do It Again in 2027?",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT19YWUh4UE15Z2pGeTU2T3FVdkhhM3pHNV9xRTB2M3k0ZHJVUE5INHFRZ0xhVkM2cHAtNC1qQjBMQnZsSlh5bnZxUHBNazhYNk5FV3dtOHRObEJyMEI1d3ZxY3hCWHZPSEdkZldSaGx3QWxZcFJtcGl6UHhUWlJISUVkNTFYRHJqallmMHRXSHNVSUpfcG5wWjJKSzU3NUhESXlJSFNkMU5XakNBaDZTMS1BSUJtY2w2bl9mOVBfeGs?oc=5",
     "publisher": "The Motley Fool",
     "published": "2026-12-03T04:30+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Sweetgreen Inc (SG) Shares Surge 7.5% -- What GF Score of 80 Tells Investors",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa2ZvWkJaQ0pCUF83TU96YzZoT1BtZHZpcnI3TEE2UzEwRm9YWGMtdkgzSUw4bmdoNnpRcE1ZN1BlTzYyM09lZ3FzdjBCM0FSZFRObzBBR3VieFpxdklOaGQtaHlzXzNXVWo3TlUyWC0yVUJnNTIwaGxPcFB3UGpSXzM5Y3VHZjYwbkQ3dlhPaFAzZVZNWHdXUWdCRE1lcEJFLS1qZjNjZlAySzVS?oc=5",
+    "publisher": "GuruFocus",
+    "published": "2026-12-03T01:50+00:00",
     "source": "Google News"
    },
    {
@@ -655,10 +655,10 @@
     "source": "Google News"
    },
    {
-    "title": "Sweetgreen director Julie Bornstein sells $460,000 in stock By Investing.com",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUm5vOFBTMzg5RDZzNTBUOGttQnJFZnFUeW5IQzBNakh4amFpTEp1TF9wbHdhZWY3dG41anl1T1N3eHI3M1lwWS1Ta2g3dlZLOFBWNkVGSkltbTcyZWotSWdLUS1sWWNUYWRPajRwanBWYkt6TVg2eDh6OEdlN1oycXFWWnJZekplT2ZxaUdkNUhyczJMMzQxcDZfUU1RalZxQ1NLSWRzc0JmSkY1bEE4ekxZWnJCZWR1X1E?oc=5",
-    "publisher": "Investing.com Australia",
-    "published": "2026-12-02T08:50+00:00",
+    "title": "Sweetgreen Inc (SG) Director Julie Bornstein Sells 35,250 Shares",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHpFRkRjZmhhZ1Y1YjBPel9oUzFaM25ocEt1VVVpelAtZld6Ny1NbjFJaU1GR3dJR20wVE5aQWlEMmFrX0NvQWhfQUdCQ2dFVWlUX3dqMC1EWUlKcFRHVFpISzhYNHVWdUJCell4SjFVWF92dWppMWlJcU02cjdERGhpdnFOYlBodFhCR0RBZFZTcUJDVFpVaG1rajNfR1J4V2c?oc=5",
+    "publisher": "GuruFocus",
+    "published": "2026-12-02T04:24+00:00",
     "source": "Google News"
    },
    {
@@ -669,24 +669,17 @@
     "source": "Google News"
    },
    {
-    "title": "Form 4 Sweetgreen Inc: Julie Bornstein (Director) For: 1 December By Investing.com",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPamZtXzBMZGFtMlZQTnRSNF9LV3FZaEVwLWdYNEdTaXlKanBFbzUxR2RQODBGM015d0UxWWxmM0NXZFhWM3hHa1M1WjlpVjlZR2hWeEJfN1ZmX2ZXS3p3RDJNTm1mRW9KU0pOQlpnYTNvREY0SVlpSlFUZnF4c0E4bDF2Nldkakl5QVRKVlFUbTdObWQ0ZmNlRXIyeU5LRl9VbnV0Zy1zUXV5U0d4LTNXZW0wNDhjS196dHZWSGpONA?oc=5",
-    "publisher": "Investing.com India",
+    "title": "Sweetgreen director Julie Bornstein sells $460,000 in stock By Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHFqVDdZWGJFcWp2R3hlaEdaeVRTS0lWRkliZHRBT1MwcFJFM3pKeXM5RGhzZkxlcmZhLUktMGktU1ZDRERTSUlLdjdBY0Z3OFBBbVYtUWxUZEVrbkx6Y1htR3FZZ2xLN29MLUFyWnhkV1R2OGxkaGtuNFJtWU03N3RPcXBtZlhieGY1NGFVZ3c5anR2Um1PNkFBaG04R0UyUjRVRHZIMjNuTy11eUhOVEpOekd1Z1ltTGc?oc=5",
+    "publisher": "Investing.com Canada",
     "published": "2026-12-02T02:45+00:00",
     "source": "Google News"
    },
    {
-    "title": "Robbins LLP investigates whether Sweetgreen off...",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KNFBmWW9TckhEM1IycDgzeFFNUGlOMk1hWEhIdm55MURVSEN0VkY5TVZZZUxLanJxR1BfYi1PeVBWNmxsSkxWTWJrRmFlcnl4eUVmeml5UkxGSktmT1ZnbUtNYWVVZGhtS3pidnBhUGJWSno1dVdGVXVwQXQ2Zw?oc=5",
-    "publisher": "Pluang",
-    "published": "2026-12-02T01:23+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "SG Stockholders – Shareholder Rights Law Firm Robbins LLP is Investigating Sweetgreen, Inc. on Behalf of Investors",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVjk5YjZ2M0FTWjM5dFpEZ184aUw5UGdnSzR2VWRoeTdGUVV5Tkgwd0RfcFZzVHozWUlpMENvZGEzckROTVFjVS1pbkc4T25EVGEyc0dZZWhNMWFwQlR6ZGpFNEd0NTdUcFBvLWtzZnIwbWluMHlyeTFRc29DaDdpN2EzUkU3UzRxMzRscTJTRXN3SlBaWXgzLUFTa2NPM1hOMm9FOTRpbXJUUkFxRFZqN0JqbzZIc1hORlcwX21wSkFOV3lQV2hpVkxSd1FEbDBWMVVWb2VwUjFoa2RRakR5cWlfYjBhTDFGVHkzbmtHM1VFMTdpRGF5aXJiMm43RXJNMll0UzRoVzJ2MXZHYmtJMGUtckVpSTlU?oc=5",
-    "publisher": "GlobeNewswire",
-    "published": "2026-12-02T01:15+00:00",
+    "title": "Form 4 Sweetgreen Inc: Julie Bornstein (Director) For: 1 December By Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPamZtXzBMZGFtMlZQTnRSNF9LV3FZaEVwLWdYNEdTaXlKanBFbzUxR2RQODBGM015d0UxWWxmM0NXZFhWM3hHa1M1WjlpVjlZR2hWeEJfN1ZmX2ZXS3p3RDJNTm1mRW9KU0pOQlpnYTNvREY0SVlpSlFUZnF4c0E4bDF2Nldkakl5QVRKVlFUbTdObWQ0ZmNlRXIyeU5LRl9VbnV0Zy1zUXV5U0d4LTNXZW0wNDhjS196dHZWSGpONA?oc=5",
+    "publisher": "Investing.com India",
+    "published": "2026-12-02T02:45+00:00",
     "source": "Google News"
    },
    {
@@ -697,21 +690,42 @@
     "source": "Google News"
    },
    {
-    "title": "Analysts Offer Insights on Consumer Cyclical Companies: Sweetgreen (SG), Rollins (ROL) and AutoZone (AZO)",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxObFBpTXdCRU9vcS1nTHhVdHhNOUNXLURwaGp6eGJKaldlUXR1c0xuUHIyblNQUVZoVjJySE1WUnNMcDR1WUxzRVRsV05rMHpEWHVncjRKV3Fxb0hqMjl0Vzg3d3hsNmVPNlVVcjVZTV84cHZ2djlWclB3NlhaLXEwUGpmNVU0QW5mMldjTGk4UV85b0Y5bzhuUWdLSFdsbHotQkdIbDJUenNiMHlMZXVoSEU0M2JSZmdrRlZlQWJTYUZ4Z19wV3QxQmtqZzRpZHY1MV8xYXRyQXVGTTh4UlhQQ0hLODZkMFVmV3RnQjJpeHF4Nlg1bW44ZTJiSlNYU0VMQ3JVSFVNVmJRWXhkNWc?oc=5",
-    "publisher": "The Globe and Mail",
-    "published": "2026-12-01T17:15+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Is Marks and Spencer Group (MAKSY) Stock Outpacing Its Retail-Wholesale Peers This Year?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/marks-spencer-group-maksy-stock-134002379.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-01T13:40+00:00",
     "source": "Yahoo Finance"
+   },
+   {
+    "title": "CEO SUNDAY: From college gamble to national chain, Sweetgreen boss says the 'American dream is alive and well'",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdVlIVnNOU1BYbGtCUFlzTzBZSnlSQlU0VWZURjYxME5FaV9YcU9qcml0OTlBbEZWbzVfaWctY0RhOG9jcGhDaUxkU1NqNU9UdmpVUEl0Qkx4eGM1cGJUQW9VSlU3NGVwekpjSTQ1c0prVGRtZ3JoaUdaYkVZcEE4SXdxUWhHclNiTjdrX3BLR2FtT3RTenVqX1I3V3dRaGVka1RmOXZmYUtPb0ZmbDFUQ1JDUTctSkVNN0pXcU1YenRpWTFWWGxOR3U0UDRxczlIdFNB0gHYAUFVX3lxTE5DM2NIZW5RQVRZTzY5ZzVOS0VES01tNkFmSGpreWlac0dOREF4MUppVlJIWG4tNDgzQkpKVG1xY2JLSm56TmRPdUtKOGlRQXpnSllMa2luYTRrS29icmo1V0JqdG9wZHF3U2tSV3pEbzFPdnpyU1NNelY1aEEtcXpoNHNZX013NjkyNXZsTzQ5Ul9OZ0ZNbzZvbDNfTGZYRjRnQWxYOVUxbVRfSlN2SzFlY2FmOC1PMHB2VjU2LWl4SDdnZXdvUmU5TDJQdGpyMEdZdTh1bkRUeA?oc=5",
+    "publisher": "Fox Business",
+    "published": "2026-11-29T12:00+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Sweetgreen CEO discusses building a national brand from scratch",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FeU1xQ1hTSW1JRzVWMVplbi00X2p3QnNPNFQwUUZRRTFyY3VrRkU5SlV0WVBkT0JCRmFmeXRRb21ab2V2ZnJERVU4Q2oydGhsMDFLSldPeFV6TDA?oc=5",
+    "publisher": "Fox Business",
+    "published": "2026-11-29T06:51+00:00",
+    "source": "Google News"
    }
   ],
   "MCD": [
+   {
+    "title": "How Many Shares of Starbucks, McDonald’s or Darden Pay $1,000 a Month in Dividends?",
+    "url": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T20:20+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
+    "url": "https://www.fool.com/investing/2026/12/03/got-usd1-000-here-s-how-many-big-macs-you-can-buy-with-mcdonald-s-dividend-each-year/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T20:05+00:00",
+    "source": "Yahoo Finance"
+   },
    {
     "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
     "url": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03?.tsrc=rss",
@@ -720,45 +734,10 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Racine McDonald's manager accused of sexually assaulting 16-year-old employee",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOGhRZkhNX2lWNmFMaTFlZWFySmJtWS1FdURwZ21JeEcxRHVnUlNucHA2VHd2TVRzRGVEWE9EdW9iZk5OVHZhRENpREhremtPVlVORzNFWkhjczB4NVc1OTNZVkFOaXdsRUY1X2xZQ19kcDdWckZLUkd0VzY0UUhMaWxpWl8wUQ?oc=5",
-    "publisher": "FOX6 News Milwaukee",
-    "published": "2026-12-03T18:48+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Israeli Tech Entrepreneur Assaf Rappaport Takes Over Local McDonald's Franchise",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOalhNMWxXSW40dFdXTDUwSVlwVlhkYzFWUE90czhVSWV5b2dWNXphZk9lbXI5VVZfU2RtbjNGaWNWLWpYVFJNYUZTclpuUjlYeDQxMDUtTl9CV1JwS2lxVm1GSjVBa2w2QVA4Tl9uTzZvZWtmblZDX1JaOTBZODV4d01qdnVXMDU5Y2FkcEJEU0JoREJjeXcwVUpCbWRQamp3ZS1EaERRaWhJSmVzeXk3WXFLZVhucFJ2eW51ZmpaMW4yMk5TWlBfYmhuV2RVQ0h6NUMzQTdqa1JuQ0xTYTVCSU56ZVVWeTdlT2llWXNQaWhIR3o5SUY5c0hlNE8ydHdnak93V0Q1LU9JYllpSWMxbGlCU0hoT2JwT1Bn?oc=5",
-    "publisher": "Haaretz",
-    "published": "2026-12-03T18:15+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "McDonald’s vs. Burger King vs. Wendy’s—Which Chain Has the Best Holiday Meal?",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQX2o0d1RvQTJlT0l1SG45d0tqcmFpVUJNUm1HejBJV1FzR05VeDY4MlUwMHpZZi1IM1gzVzREa00tZlI0YXBHVHhPRkh4X0Zua0VycmlqY0ZPdUNrQmlpS0I2VnFMUFlPR1phT3hKYzMxbDI0dnBobw?oc=5",
     "publisher": "Allrecipes",
     "published": "2026-12-03T18:00+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Warehouse demolition clears Eubank Boulevard site for McDonald's, restaurant development",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb1JDWGhXU3FJOTJrY0VIdzdwSUdmZ09nS1h3LXBva1QxT0k4ZkJETGtPN2RjRHJiNC1YSFhKS3ZBbnVpV2Y5YS1helN1eDVsczV5Vl9HVURzV2ZnUVZYQTlYU1o0b2cyYVpFRGs1UVVENndIOC1MSGxiQXJxUjVxWE4zNFNnR3EyTkp3WjdkdXJzUVc5dkVxT1ZrckdEWl9EdjlqSVJjaWkySXRQVnc?oc=5",
-    "publisher": "The Business Journals",
-    "published": "2026-12-03T18:00+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Burger King, McDonald's launch collaborations with holiday classics",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIRnBBWUNvT243LWY0czNTVTRzS2JrR0FSdnNMWWRlMTlPOVBNMUtKWjRjTDBsNkliR1FDRl8tY0tLZ0ZzcUZtS3BnREh6T1hQUC1nMGJucktXRXR3M09CSlNDYzZyM1YwUHBjVGVjVmc?oc=5",
-    "publisher": "Fresno Bee",
-    "published": "2026-12-03T17:24+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "McDonald’s has dropped a ‘Home Alone’ holiday meal: How to claim collectible socks and pizza-flavored fries",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObm5PYzh6RjlZQXVMZTRIeHlLMGFXbGRUQ0FEZVRyRmV5MnhOeUt3VGFBdkxwYjVITW5fRWd1Y0c0ZFZRTkhQUjZXalVxc01XalJjeFZBNUR6TjNZZ2ZxZTZZTjZKbTB5WGowN0szQlc3QTVzUVdja3ExN21lSnBUUmo4SFRBZUtG?oc=5",
-    "publisher": "Mashable",
-    "published": "2026-12-03T17:15+00:00",
     "source": "Google News"
    },
    {
@@ -776,10 +755,10 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Assaf Rappaport and his partners are buying McDonald's",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MV0hSNHJZZS1KS2JFa1NQbEdsRzByRDF5bWI4LWcxcXhhZno4QmlHU1FOcUNBVXVKQVVvSUQxZG5xR0s4WjFrX2ZHMnk3ZkhNYi12UVh5Uy1KV08zY2lTTGJBODZRNVhlT0JHVUN0ZE5ROVZWdmVDZQ?oc=5",
-    "publisher": "The Jerusalem Post",
-    "published": "2026-12-03T15:10+00:00",
+    "title": "We Tried McDonald’s Home Alone “Big MacCallister” Menu Hack",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVhHbF9wQVZHRVF6TUpKdDRsUW1xVlBOQmF2b2RhVDNmV2hZWjRyUVpza0VJQ1hUNzRRT3U2ODlWbF9ydXp5cWdJejk5S1lpdHNMend0LVJOOVIwbG9KUzgxenkzbXRyZFZXUUxBRWRFcjlJdkpaeDhpVFdUR2NFeDZWdk13ekMya2hj?oc=5",
+    "publisher": "Sporked",
+    "published": "2026-12-03T14:07+00:00",
     "source": "Google News"
    },
    {
@@ -801,20 +780,6 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEY0dlRBV3hnV3dtSGRBQk1aMHlzbGZCN1UtcGp6di1UN2oyMFltR1k4MGdSSldqbFpHMXpET2tydTBXTkVsRVBfN0htOFJJT3FjZlZ3d3Z4aEVhUHZjVnJKMGJYUUVCRW02QjJDTW9iQjMtWE9FNFBiN1NiWGRYMDJYdDU4YUFMQXBxRDJwSDQ1MmQtLWZvZGdtUFVwc0hzZU9j?oc=5",
     "publisher": "USA Today",
     "published": "2026-12-03T12:14+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Why didn't I get socks with my McDonald's Home Alone Meal? They come while supplies last",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3AtU2kzYURkaVZ5MFRoVGpwUUJTRjRQTjlMLTJDbkhfME5GNGNkWUxYZ3hPMThQcTBtbDl1U3dsc1JWbTM0N3dfdE9mX0dPRE9relc0bGl1RWo2Zm5EWkdhY0tsa01BRWxjcnFCSzNZRjBYcUFFV1lkakdETVlNMTlINmNTQl9iVVJBVmZJdktmQTltVlhuTEZkWlk1RG05UXdmQkk1WGVmV1JjTnQ5eUFMV0E?oc=5",
-    "publisher": "Nacionale",
-    "published": "2026-12-03T11:49+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "4 Big Changes McDonald's Could Make In 2027",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoOU9VY3EyUkpUeUFsOF9hMlc0cGRhT2cyRm9ERi1laTRWZGJmMWVBRFZGSGl3eTNSbW51VWlaUTN6SjNscklyNnFXdEE2eHU0dV9MTXIyUEluYm9yUllhaWgxMGxObVpOU04xYg?oc=5",
-    "publisher": "Tasting Table",
-    "published": "2026-12-03T10:35+00:00",
     "source": "Google News"
    },
    {
@@ -851,9 +816,79 @@
     "publisher": "WHIO TV",
     "published": "2026-12-03T00:20+00:00",
     "source": "Google News"
+   },
+   {
+    "title": "What McDonald's Home Alone Meal Means For Shareholders",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-home-alone-meal-means-232305848.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T23:23+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Review: The McDonald's Of The Future Involves A Human Breading Chicken And A Bot Taking Your Order",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yZWJqV0gtWWpmY25MeE9jSjFvN0ltWm90cVM5bW94LWN6bnItcFpmYTZHMGw5WGVLSVo4Vzc2bldvWnJTSDZoT3Z4OXV5dkxUdGtKaGJjeFdFb0JORWJySjhQdHpTVzVmUjFuZGU3djdNU1pTV2tmMkJqVk5Rdw?oc=5",
+    "publisher": "The Takeout",
+    "published": "2026-12-02T21:21+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Warren Buffett, Bill Gates, and Rob Lowe Got McDonald's Gold Cards. Only 1 Worked Worldwide",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGk0OEtqOWlDUzg5YXg3NzNaTU5CMHQ0am9zaXdzUzhaQU9aVzdhYl9Qd3BLN3NqZG0zSnh0NzlmU2lQRzFNcHplQUlibUc4aHYwOFh5TkNqUXhxQ1NNQk93V09jOTV1eEVFWE9HNFJQQ21HRmtDUkJISng1UFFyNDR5RVpodVBRV3lQVUI1SlBOY3AzZ2l5eUJyQTlwWFJ1b3YwNGhUX2NEdm5QdFB0OHJSajZQWE16?oc=5",
+    "publisher": "Inc.com",
+    "published": "2026-12-02T21:10+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Meet the Dividend King Yielding More Than Twice as Much as the S&P 500. It Has Raised Its Payout for 50 Straight Years.",
+    "url": "https://www.fool.com/investing/2026/12/02/meet-the-dividend-king-yielding-more-than-twice-as-much-as-the-s-and-p-500-it-has-raised-its-payout-for-50-straight-years/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T19:30+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Buffett’s Recipe for 96 Years: Coke, McDonald’s and Soft Serve",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTlFUEJoYk5BVC1sdmFIMllkUU9OVEV5bjRuMkV0NnRCZnpObUJSeG5yd1NMNjJ6VFd1TFpOWFRVbVZPOHcwODhMYTRKVUpZeEVTLWVxSFBuQUQ5bEZWWWVQbEJyaW5WVzBtcUdaRkUwVzdNTWRGRXdSR0djSFFhTTdXcHJzZTVvdXNpR1c3dENta3RQTkgtWFllZXlaUlByUTdZUWVMbnlFNmFKZzFPbQ?oc=5",
+    "publisher": "Bloomberg.com",
+    "published": "2026-12-02T17:20+00:00",
+    "source": "Google News"
    }
   ],
   "YUM": [
+   {
+    "title": "Taco Bell Is Bringing an International ‘Fan-Favorite’ Menu Item to the U.S. for a Limited Time",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzBhalZjYXVUN1BTZ2RNUUMtRHo4azNWd2hyUlhORE1lZXRfX2tHMUFfUzRwTkhwdzlhV1k2OGw4c1F2RzhWSzRod2E0bktrYkxFMHczREtaZkZiUmpQdXhMem8yOTNoeC1aTFlqUUlyT1IzNEo3M01uZzdCUm5BX2FlN1pBdV9GRFBfd0ZhdE11YW5wdGY1R3Z5bVFKeDEza0FyVUJSbVpTRFp5dW9mWnIwb3lYUQ?oc=5",
+    "publisher": "People.com",
+    "published": "2026-12-03T21:42+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Taco Bell to debut Butter Chicken Chalupa and Quesadilla in U.S. stores",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1Z1S3N4cExaWVZEQmIzclRCZlV5YzMzYmVVa2g3NERMUTJYR0k2Z05RVTV2ZU45UVJaekVlYVB6bkEzYnZwMkE1c3NlQ2RFUWFXazZ2OXVQUW82T1VJeUxxZGVzeHBGWVBMYnN0Nm1TNHVEOElxa2VHdHBXYUVWZkFpSl9nYXhNeXpDSU9kWWNGWDFCRG9TVzlXb0NWcGxEQjFBUVZn0gGrAUFVX3lxTE1UcThBejJpYjNxMU1QeW8tR2ViV0RrUlhkWGZDR1gtc1FVSUJ4YllKVVJ2ZkozRlU2VkZVaUdzU2RIOVhzY050TjZCRGdieTVlU2MwcEs0RmNqZmxoRndmZHN0eWFlTzZvUExQT0I2U0pFdUE0YVFHSFZWMzl4bWR1SHBTUGYzMVpOcEhUWXNGZm94clo2cV9pc1pTQ1JrTUVXT0FDNlUzTnJzdw?oc=5",
+    "publisher": "FOX40",
+    "published": "2026-12-03T21:10+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Taco Bell bringing Indian Butter Chicken Chalupa to US menus for 1st time",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSTktX2xxbmlEM1pWaU9OeG0yYVNRbjQ2eXBHRDJfU1pSU3VsY2xSSEgwQTQ4VFBOT2IxVEhRUGpLVTJ0b1VKRDkwa1N0MkZLM3NTOU5tNHllSmNKWW9kSjJiRGZwWHhyZDZ6cWc1aGhJaTR5QkpkYU1SNFN0Uzk3NXpTa2hqWXoyNGhpd1VENmExTEJLbklORGpldEVYLWxjbWo4MzdVMjVrUlnSAbABQVVfeXFMT0xGVmRuSUE3SmlHSE1ZOFNpUjhnV3NJMTNPb0owR0ttZjFDdkgwT0M2OXdNS2J1bG1ZNE9mNVY4UzQ1azJwUDB3S1o0RDYyYUVtTTd6Rl95MXlmUkNpMmEtdDVoLUxocmxZak9OOC10dGoyOGVLcHV3RDZxQ1VLSXRCYWhFU2dxdVVPem1NZ0tQUjNveGtnemJodTdzcUllcjRIRV9jVlpzLVdIRmtuMmM?oc=5",
+    "publisher": "Good Morning America",
+    "published": "2026-12-03T20:42+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Taco Bell is adding butter chicken chalupas and quesadillas to U.S. menus",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMUZub2NuRkVhRnBpUURleS1ub3NqcmlHU2EwcHRXVHhZbm9CNmdmRnZMUWhSVEV0NHIxeXJ1cFdmSVZGSE5YZ2ZaVkk5WmRxRTRONDYtaF9LalBVdmo5MHNVa3NkVVZBNTFQQU9wdjU1VkltWG1WaFg3eTcwUkNURGZZRFdjanlERDZZRXNCNjViQVQ1NHFhUVlWNlVhWWcwa2ZaVTFjUThhRGR1X3h0SDVTTUVkYW4xLTNzLXNoUW1NZw?oc=5",
+    "publisher": "Yahoo",
+    "published": "2026-12-03T20:21+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Taco Bell Brings India’s Butter Chicken Chalupa to U.S. Menus",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVk1hdEhqV0h2WE1YWGM3c1FrSzVBSUdLSzJKcndvV1gyLTA2QzR2WmlRZVFBaXhPWW1oTE1JSDBSQ0dyd1FQRzVwdnhlVTNaQ2pxRDhtUG5rT1ppV2ZSYThLREE3T1dSaXp1MEg3aDkzODRJR0NzVjNJMW1UaG1TYXA2STZHMGduTWhJcy1BNTlxZkZrS2M2Rw?oc=5",
+    "publisher": "QSR Magazine",
+    "published": "2026-12-03T19:32+00:00",
+    "source": "Google News"
+   },
    {
     "title": "Taco Bell bringing international favorite to US menus for first time",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZFA0ZDRUSkdocVFSMGl6WjZOeG1XRTZDMml3aUxkZTAzU281NC1ZbnZfc3FweDF5WDVMMVZPQncyRF84SGNrd3JLbnlCazlfUVpUQmxETTVzMWZraUE0aDZXTXJ3amliT3pSaG1VWTIzeV9yWnB4b2lBNVl2eVVHMGFVejZQMTdPNERvRTlvdUphUHl6SFQtSmxaZEs1aDN0ZGRTYWZhR1HSAbwBQVVfeXFMTTUtM1hIdXJqWklzRmRXRWRIWjd5NWlJQW0wRGJoNmVEZjdjNC1Ra3NxUmlyVzNLaWtTbE5UVGl4SW9vSTgxek5adzAzWW5LUUdGdGlQRTJJZnprLWdBbjFUT0RjaGQwTWJhdHhnSm1Wb2hPMzFKcmtza0dGU1ZpU3h6ZzRfSjhOLWpDcm5mTkh1LWp0S2ZZcGFTX1BIZVZ1ZlFXVE1XS2p3N0JSMExDSmlaenotZFlXdUpqaTY?oc=5",
@@ -870,16 +905,9 @@
    },
    {
     "title": "Taco Bell parent Yum Brands hires a chief AI officer",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXMwTFdUbUl0dUxlYnVnUWdMR1I5WWVRZ2lDcVNEYTJ2RFBGOHhjRV9OQzUxWVZRX2NDYnFZUHctN0RjUTJGQmNZTlpLS3FudFRYcGREdlowMWloQ25ubm1YTi1SUmlEOGk3RnVCZXFwb1E1dFhsbEE2OG8yZm8yS3JpdDA0VW02clhicFluOA?oc=5",
-    "publisher": "Nation’s Restaurant News",
-    "published": "2026-12-03T17:37+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Taco Bell Brings India’s Butter Chicken Chalupa to U.S. Menus",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVk1hdEhqV0h2WE1YWGM3c1FrSzVBSUdLSzJKcndvV1gyLTA2QzR2WmlRZVFBaXhPWW1oTE1JSDBSQ0dyd1FQRzVwdnhlVTNaQ2pxRDhtUG5rT1ppV2ZSYThLREE3T1dSaXp1MEg3aDkzODRJR0NzVjNJMW1UaG1TYXA2STZHMGduTWhJcy1BNTlxZkZrS2M2Rw?oc=5",
-    "publisher": "QSR Magazine",
-    "published": "2026-12-03T16:10+00:00",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYXRQbjdTaUlLQV9DYWtkQ1dDa0oxMjZYdzdENEpYeVEwYTBzZmptT2FXM3VlVjJtYlZOTVA0Q1pVUVNvVUxLMG9DZ3lveGdITHZHN19FUldkVEs1M0ExNkdWRmRGRXhhNVpORzg3TnNCSmpyRE44OXF2OGhXX1dZeGMwRmNaaFc3RG51a291cUxWSHp5X2c?oc=5",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T17:25+00:00",
     "source": "Google News"
    },
    {
@@ -915,6 +943,13 @@
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFbU1JaVRERlc2OFc5SDJHNy0tRUQzNUN4dy02Z0daQzR4UjhrZWNMRlBkVi1pWHRJaE9wUWZhbTRlTnpYNWpTa1BRT2h2V0l5ZjdLaE5HeXNneG1MeUF0NFFTbmFDdTMtVHoyX3R4dTNkV0oyQTd2YQ?oc=5",
     "publisher": "Allrecipes",
     "published": "2026-12-03T13:00+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Taco Bell Is Finally Bringing Its Butter Chicken Menu To The U.S.—Here’s When You Can Try It",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON3h4SEs2Sm1tR25zQ3hWN2xVOGNZdXBoR2Z2alhtbUZ4LWxzLXYxLXlHS2c2Ql9hTnAwaTZMWjNKOHg2MmdoLURZOVg3bG1la1Fralp0T2hMNzIzNFZaNmh0djcwZkNmajVOcm16d21UNHdMMlVQdHBjbjRqSlh2UmFqdlhTb2txOVJVejVSTnR0N085ZE9TSUpOU1ZmT2N5VUE?oc=5",
+    "publisher": "Delish",
+    "published": "2026-12-03T12:59+00:00",
     "source": "Google News"
    },
    {
@@ -958,44 +993,44 @@
     "publisher": "Yahoo",
     "published": "2026-12-02T22:22+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Coca-Cola partners with movie giant Regal Cinemas, a second jab at PepsiCo",
-    "url": "https://finance.yahoo.com/markets/stocks/article/coca-cola-partners-with-movie-giant-regal-cinemas-a-second-jab-at-pepsico-203901977.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-02T20:39+00:00",
-    "source": "Yahoo Finance"
-   },
-   {
-    "title": "Crews battle fire at local KFC restaurant",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFFUaFlEaXNsQk9qSkEySHQ0bmJyTnoxWDFPeHlXUzJoLU9MelJBQnBUa1E1UGYwODZ1bGxwSTdldnpvT3pSZ2IxU20tOVRFRUlXQ2ZOY2NjS3ZSOWt0eG5Sb25samJSN0xxZnNDSEw1RTBpVXRFVndtVHpMTEVmZFBXQmdNZGxDUEtRZk1vN3lLXzZha2pvS9IBngFBVV95cUxQSWV3MzJTbzlUTEVET0VHZzRTVXF4Skc4MmlHZE02ajVRR0lGS1pSWTNjRmdWOWhxS1JTeW95akltc1JuTUlWVC1WZndMdURocnN3dEVZVDJNQW5QaTRXNnMzbjRmb1FXVDZFeHBpTDVQMUZtTVlQMC0xdF93SGQwRFBPNU5yLW5PUFNjZEQwRFVIZW5PaG9JZjRLRjhGZw?oc=5",
-    "publisher": "WKBN.com",
-    "published": "2026-12-02T19:42+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Calcutta KFC evacuated following fire, no one hurt",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMlVDazlKd2VmVFZ2ZXJLSm83OUxhS3N3eWhIYnVranBUYlFFWjNhYWtMN1lBbmNpM29uOGtMUHVWS3JtMlY3TTNmSE55YXotVXZnZzBlSWc5c1BzX3hvR0pubFJPajV0TGpEdmJZNkhxS2VVOTN4eEZIVUJZTkNLYlNKNUM5WTNiaHFRUmNUalhPX0p4VVBlbTZTX3UyVDdoM0ZaQnA3U3B6VEpQNElpb0htQ3gtb3FWbmtkS3J1cGtMSEZLUTA2aF9KMndMOFJLNGc?oc=5",
-    "publisher": "WFMJ",
-    "published": "2026-12-02T19:27+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "New Taco Bell now open in York County. Find out where",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjJuOFM1ZW85M0pXSjRDelF4RW1hLVZRZVZrRkdkaG5ZbC1SS1hnZWI0QUtTVXo0NVZ6Ny1IWWRKTktlSjQyU3k0ZDhvWjlPQWxWVV8wQUFKUzN3V3ZGN0RGQUlCZ2Zfa1p6b2NaN3FaUTM1VE5XOVRXOFNBRy1SLXA4RTRBdl9oSkU4aEpxWUV4YmhYRDhtZHE0VEVHbDNQZm9iM2xNTGc2SXhTSFg5U2NjLTlfYVdmMFJCVXRJRkxaN2EwaW5Tbm9JblVfblNfSGVhR25QZmc?oc=5",
-    "publisher": "The Evening Sun",
-    "published": "2026-12-02T19:20+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Waynesboro KFC closing on Christmas Eve: What is behind the move to shut down?",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYUtyS3pjSUlkeEwxWkRfeFFkODRxQzIzZFNtRGI3UzBCSlkzRUxoNmxCeHFyN2xjUVRlUVI5M1hBcm5PRy1seXdya1VMd0xqRXMydTNlWTZjVWptd2psQmI3SkdjczI2aTFqNzdmbGpNdEJUMzk5U19uTFEyMVVrYmFyeHd2eUtUeW84TERYb1k2R0J6alhCZGlFSVlUU293NkJ6WVdmTnFFdnVjRjFNbQ?oc=5",
-    "publisher": "Augusta Free Press",
-    "published": "2026-12-02T18:21+00:00",
-    "source": "Google News"
    }
   ],
   "QSR": [
+   {
+    "title": "Come Pay Tribute To Radio/TV King David Carroll At Burger King",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnBQdzN5QUhZSWNQdXJkMl9iWGNQRjhOOWR0dU0xSnh5U2R4cFpjMGNmc2ZtSnFlNEhBQ1RscGE0bmVqalV3c3c1elp1b3hEa1NzQzlmUC13eFBQTjdIZGZEV0FNSUM4enUtQ1ZSUlJjc2NfeEw3b3p1WDdkSkZESER5T0JlSlA3QjloYXZIWkI3aUk?oc=5",
+    "publisher": "Chattanoogan.com Breaking News",
+    "published": "2026-12-03T20:45+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Watch us unpack the Burger King Peanuts Pack meal and Snoopy beanies",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZGI1aTU1Y1N0YkttRDE4OHNsdlh5WXFPVXZtZVktdWw2dVk1SF8tZWhqTGV2NWJEaFVVaEc1YzlPczZZd2hyaHU4RldRdWV0M3RGUGY2YlhvaGVjX0N4dDFRbzJ5dHp4UjEtTmY2dEU1MG83YjlpNGlfcUFMRE1tak9sdWhDQ1lReFFvTHBwdTNRQnhkM3JNM1NWa2FHLWpXVG84dEV4elgxWUJoU2ZqTEJNY2F3TjBCZ2tZclJTTDdTS2htTTZfSQ?oc=5",
+    "publisher": "Reno Gazette Journal",
+    "published": "2026-12-03T20:40+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Burger King Peanuts Pack Snoopy beanies see big markup online",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMWhXRXV1OWpoNHhQNUxHcmtzUGZOR1M4WjltcjR1aEJ2djNGYWQ4ci1xYjAyMGhwelpmODdhMHljQ3VkbVhHbGN5bjBDeTktaDlkZVo0c2hteTkzZnRpQk12WXNGd2x4RVJyMFpyUXlTWEJlQXVDQkU4NzZaeEs0V2NINEp6SkdyalpGQVZkN3EzWUx4bGhGUS0zOF9YdmhyTHhET1FveHQ3RUFYVl9HRkllRzd3V041Z2Z1MmFUeDdyOWdyX0pRYkJSSQ?oc=5",
+    "publisher": "Reno Gazette Journal",
+    "published": "2026-12-03T20:32+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "See unboxing photos of viral Burger King Peanuts Pack meal, Snoopy beanies",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQjFiRllaWjU1Y1phbW9HYVkzVHY3aElIT3NucGJuQmtUaUJYTkNvT2ZyZmw4UXVIaTd5RDNGeGcyeVZFYjhoQ2I5X0phVkRvTVk4SmdUZFY2S3FDZW5qaVZMNTFIYlFRZDh6enJkaV9PS3BEeVFYMVBYQkRfd1JqQlE5Y3U5ZmNBRzdjQ1FzWHkxRWxDdTlycEZpZlJ3VDZlUGxhVEx5MDl1RTZ5Y3ViaW1ENjN2UElwLVZscktMbG96ZmtfMHBZ?oc=5",
+    "publisher": "Reno Gazette Journal",
+    "published": "2026-12-03T20:31+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Burger King has launched a Peanuts holiday menu: How to claim Snoopy beanies, loaded tots, and collectible toys",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWRZa0haN2ExYTg3SlRVZmZ3bG8tTXdwRjRValBOTmZTajJnRkRXSTUtbktwWDkxV3BHeVdVZk5oSUtlUWxtZjhOOUdEZnRNc2c4RTgzZjE1eXJ5Z2g2VW16aUdDUzNrR3o2UmItNWxSeXlvOVUyR2ttSjhvWUpUY1N5ZEpJVUMzUnZCSDc0M3VrdVE?oc=5",
+    "publisher": "Mashable",
+    "published": "2026-12-03T19:56+00:00",
+    "source": "Google News"
+   },
    {
     "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
     "url": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03?.tsrc=rss",
@@ -1012,16 +1047,9 @@
    },
    {
     "title": "Burger King, McDonald's launch collaborations with holiday classics",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aeUFRSjhJV0RNTkNzdWZFUFFJZlVYWkdxUTdtWGhBQUtJblJiRFJva2NEVTh0b0hZRlFaanhsUEdSWVEzcFlzWlhUZzlLOWhrOVRQZW1KbmNUV0N6dkVsbWFvZndKZGJjeUNJeg?oc=5",
-    "publisher": "Sacramento Bee",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIRnBBWUNvT243LWY0czNTVTRzS2JrR0FSdnNMWWRlMTlPOVBNMUtKWjRjTDBsNkliR1FDRl8tY0tLZ0ZzcUZtS3BnREh6T1hQUC1nMGJucktXRXR3M09CSlNDYzZyM1YwUHBjVGVjVmc?oc=5",
+    "publisher": "Fresno Bee",
     "published": "2026-12-03T17:24+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Burger King has launched a Peanuts holiday menu: How to claim Snoopy beanies, loaded tots, and collectible toys",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWRZa0haN2ExYTg3SlRVZmZ3bG8tTXdwRjRValBOTmZTajJnRkRXSTUtbktwWDkxV3BHeVdVZk5oSUtlUWxtZjhOOUdEZnRNc2c4RTgzZjE1eXJ5Z2g2VW16aUdDUzNrR3o2UmItNWxSeXlvOVUyR2ttSjhvWUpUY1N5ZEpJVUMzUnZCSDc0M3VrdVE?oc=5",
-    "publisher": "Mashable",
-    "published": "2026-12-03T16:55+00:00",
     "source": "Google News"
    },
    {
@@ -1053,10 +1081,31 @@
     "source": "Google News"
    },
    {
+    "title": "Free Whoppers up for grabs at 2 NE Ohio Burger King locations",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWVPaUl3ZnB5bGs0V21oLVJpd1ZlbEhTV3BOLTRBSmo3UE00Z29XNkdYejBiOW9sekJmdGZmamt6bHI1dTVweE1feVc1d0IxaFl2RzR3WnRCTENoM1U5aDVZOVNSN1laU0RPR0tmcWRMdzhwT243X2pqaldUc1NqWGVIMXh5YWhRdW9mU9IBkgFBVV95cUxOZXEwbXg4VU1hTGp5alhyU0dmbmh1RVFSTjhTa2ZyLTYtZ28wb1hISmQyVVp5ZjdoODJyX2dKNXFqdkhNUHVjYWpTZXlhaXg0aFo0bnJoYXBhVVdBR0pzSHBLUFZzelhMTVRvekFSZUt3TGtYSUpWSnk5bW5HaFpwLXNKazMwZllXQ1hZaUhfZmJNZw?oc=5",
+    "publisher": "FOX 8 News",
+    "published": "2026-12-03T12:34+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "We tried holiday meals at Burger King, McDonald's. What you can expect",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEY0dlRBV3hnV3dtSGRBQk1aMHlzbGZCN1UtcGp6di1UN2oyMFltR1k4MGdSSldqbFpHMXpET2tydTBXTkVsRVBfN0htOFJJT3FjZlZ3d3Z4aEVhUHZjVnJKMGJYUUVCRW02QjJDTW9iQjMtWE9FNFBiN1NiWGRYMDJYdDU4YUFMQXBxRDJwSDQ1MmQtLWZvZGdtUFVwc0hzZU9j?oc=5",
     "publisher": "USA Today",
     "published": "2026-12-03T12:14+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Snoopy is spending the holidays at Burger King. Here's what's in the new Peanuts meal.",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTXRpWGlqR3lDZTVJQzFaWGNLV2k0SkhEdWhXQV9SWko2RHBlR0Z6UjBlRExuS3RXSGFLWkVBX1dVUmhtQWRZUlBnS1prbDA4cG9Wcjl5NFdsTnhrNlJNUEg0NjVQYzVESVdyQUdrSW85elA1TUdTbTJ5UFBLT1BBVlVTN2ZxWVdhdDB4M2VMd0U2MXNRS1o5NmxhM1ptWV9OSUptUzdIVktQQWdLbzV3N0JNSmxnM1YxYU5fNlQ3VmtPU3hzMEtReFRSOW4tMFN4?oc=5",
+    "publisher": "Yahoo",
+    "published": "2026-12-03T11:13+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Alliance Burger King to reopen with freebies",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkxQNHBsMFBhYnZGa21tSFRuUzFrcE9kSnZFdFhZaEtXUk9BQ1ZGUEE0LTFJaEZJclhKXzFlRWtYYkloN1A2ZlVRek5PcFVCVWtZNXJtWWpVeW9oY1hOSlplaE1HZy1kMVp3MkthSk1LbnowT2l1VkctdDFxRnNhbjI1SzY1WlVYdnFwMWY4bFRNVk1lTTU1U3ZGMzM5OFNaYmVXa25fdmVKQ2YyWXNLenBB?oc=5",
+    "publisher": "Alliance Review",
+    "published": "2026-12-03T10:55+00:00",
     "source": "Google News"
    },
    {
@@ -1067,73 +1116,24 @@
     "source": "Google News"
    },
    {
-    "title": "Possible measles exposure reported at DeForest Burger King",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjFweDhPWmFtNEdwM2NPVEJFdmJPRzA2c000UDktMFBDQ1FvQlpuRnFhLUhFZVpBcEZYdTlKRTdhUmE4OTFLQUJoR1FPTU9tVHpISXJ1aW5tcnU1QmZkcGhyTWd1bktTRXVuZ0ZuQVhtdTRrLS05aGlEQWU3dEVPMkdOWEhkUWlEMUkxM1p1RnpOT1NBMFZSU1R30gGuAUFVX3lxTFBlbjFyMTNqWGg2TTRhLUxDTWtfeE5OYjU1cDNZOTIzcVF2VUZ1MDJpLVQyMVZUYVp1Z0E1TW00WlM5YkZxWU9jSUZwb0FQSUFTZFlIbWI0Rm9sNDZ5dExwVW03ZEdjY1hmVEIyZmdhQlBuZkdNSTQ2Y05YUEJXRkJxOV9uS2FZeE8zMmRlU2xVX2tKT0VDOXBNeFZnRnU4VGJDLTEzcFJReTRoci1SZw?oc=5",
-    "publisher": "WMTV 15 NEWS",
-    "published": "2026-12-02T17:57+00:00",
+    "title": "Alleged drunk driver crashes into Popeyes in Athens",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEtyRi1ZUzBtS1F3NWY5WXd0OUkzbENKbkNFYzVmMDRVT0c4WFJZOWl6cHdZUlBNX0djMWttRlJkS2gzX2F5SnU0VERwMXp4M0NULWZXakUwZ2ZqaEpPOTlhUGlxU3VfUkxBNzhLXzVvajY1OHBId0VHTjd6dlluSWhtcFNlVlYweVhLcFJwRkNWdw?oc=5",
+    "publisher": "Classic City News",
+    "published": "2026-12-03T02:21+00:00",
     "source": "Google News"
    },
    {
-    "title": "Measles exposure reported at DeForest Burger King",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeGRFRzJlcktKN1ZBcXhDV1JqV25ZSjlxTUZnSzlCdjdaNnA1YzRBMzc3MHNBSnE5RXl3bTV6ZDNPenZXY3ZXeXBlWkw4MGRiT21NNHp2Y1JHV1lsT25wRnFJeG9RWEtTakJud0ZXMnJ3d1dkM0lEU3JtR1ZpX3NZd0ZZNGVaSm9hQ25sUFFGWEVHcTd1VVg2YmNrdER6NzJnVUcwNUwwWnhWa1ZkMWV3bkVhSEdnYmk2aGE2R0d5OFdKeGpyMmRDRHp3SjU?oc=5",
-    "publisher": "Channel 3000",
-    "published": "2026-12-02T17:45+00:00",
+    "title": "McDonald’s and Burger King Christmas Merch — Holiday Collaboration Battle",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfME5ycFJ4ZXZuZmdUYjVldGJzUC1SQUowVUNaX3FiS2kzOUlPdU1ZSlNVVm9aR3o4bkJVdFQ4alBaa21rUmh5NlFpZVpUQ29sNU5WbmNSWjR5LWlSU0JjZnN6d0w2NlNnY3VvYVFGQTJVYzdMajU0?oc=5",
+    "publisher": "The Korea Daily",
+    "published": "2026-12-02T22:44+00:00",
     "source": "Google News"
    },
    {
-    "title": "Shoe detail helped identify ex-worker in armed robbery at Burger King in South Carolina",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DT2Q2V0NtOThMbkNGUzZmcGtlS2hhQ29UY3NidzVIQmVZRGVxanc5eDlSU0YzaW01RWNtajR0Ni0wSUp5c2xOYk1yRnZpeGVIcUJSOU5Oczk4eU9pV0pjV2NVWTB5NXdzckdoTy01bUNOWHgyVXhxRGxrTXA1ckk?oc=5",
-    "publisher": "WYFF",
-    "published": "2026-12-02T12:49+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Burger King vs. McDonald's holiday meals. Does Snoopy or 'Home Alone' have more?",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX192Zmw0dEN4cXBsdlJ6dERJWFVHLXh0Wmo3RHBMSXZ4SGdRbHdGSkcwVWVsQ2tZZmgwak1CcEI0THB4cW5TcHJLNUcycFVibTNnOWdJUGt3eFgtcVdncG5BcXlKTTZnQk44WmRMN3FIb3hZZHVXZm1TUHB1NHpTaGlQMnFVcENSa1lkSm5yWHR5TFZQZ1VyQWdrbkdOM0ZiRkhLTGJmcEVRRG1BaFZnX285d1VOa0FkbkFKanJNT1MxNHZMY0E3SWNOVmxjSWFCbVE?oc=5",
-    "publisher": "The Columbus Dispatch",
-    "published": "2026-12-02T07:14+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Burger King launches Peanuts Holiday Menu. Here's a sneak peek",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdTVKZ1VhbTJ6Q2dmcUpGeEhMY3g0b3lKaTFoaEc2alpPUWMyZUZ3VlFuS1hibk80Q2x3UHhuNlQ0Nlhpanc5amxmSm9tNHZuTmp3VW5Cb3hLb3FmNi02aU9xV1RyR0RNY29XNzBEUXZoaUUtX3pFN1EwNXRCLWFDZGZWcG5TX3RSMUtEbzA3TjlHalA2X04yMU95WW53aG4xWUxpSlBmX1hManhTaXNYWndfMHk0b1BpV0txcWd5a1NlT0o0NVJ6UlJTR09oMmFRb1oyall5dU4?oc=5",
-    "publisher": "The Florida Times-Union",
-    "published": "2026-12-02T02:29+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Snoopy and the Peanuts gang team up with Burger King in time for the holidays",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUV6NE52c2EtQmZzTE1MeEV0ZWk0cndXUUhQcTd3ZzZtQWNPSGhXUTZtdjBaRTl3MkZZVjl6SkxTOTRxM1dramoxX1pRMHRvTXE3a3NpNGFQTTB4Q3pPbm94LURXc0xIMFZEUElLM2ZqZjRtS1F4QU1oOEhUeGMzT3ctNjd0dEZvUG4zVkFB?oc=5",
-    "publisher": "LiveNOW from FOX",
-    "published": "2026-12-02T01:38+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Want a cute Snoopy beanie? Burger King unveils Peanuts inspired menu",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOXBmR1NhMHA3ZlFkampkNHR2Y2gxVVlxM1BRYTNjUVdXYnNwV1lNSWlOX2xzRTRvSW9PYWRySFRuTGt1azVRSHVxMmFPdWhyN1NUN0REdjhJLVZRWFZrYWFINjVKa0JtZWNweWtlek1xUWhqbUV6UTJkY2NBUzNEWG5nd2liWFFvMXA4dTFyRkRmdWRiY2dJYndpd1dBbHZPZ3k0Uzl6OW9YM1NMSTd3OEZxSGUwNVBfS19fSg?oc=5",
-    "publisher": "USA Today",
-    "published": "2026-12-01T22:56+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Beaufort man’s odd shoelace tie led investigators to arrest in Burger King robbery, hotel holdup",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZThZc2FZMmNVTUZXQjAwM2hmeHZ2d1NGa3FhNW43cVlRNWdJcUpudmtCSndHZ0JqZG5qenVlSlYwR09WNk5tZFE0N0xfV0dCV1dWRUZFaFRBdmpScUhtb0tLQmdoWnRfeVRnVUo3NEdEWGtTbEdISFJQOWZfMXdTNmsxanNULWc?oc=5",
-    "publisher": "WJCL",
-    "published": "2026-12-01T22:52+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Burger King launches Peanuts holiday menu with Snoopy beanies and collectible toys",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObkkzS3dsenBVTWs5RkdRSTMxT2pkX0k3MGlPUGczdENHWThlZnVhNmdRb2x5Rm9ES3lVU1REN0dRQi0wWFppU2NBZGlyQTZUVWVFTUZBVzAwX0x0NEJLdGI4d0x0WnQtMjZibmNNYzF3QVBzUnZPSm5PSjR4TXZXVDNDanEwWHhxc2tNYTVpbEpLYlk0NTRFeW5kMS0xRFhCMjhfbmsyNzkyaE1SUjVvetIBtgFBVV95cUxNcS1JLWZLQ0pOSGYxbUZUM3I4U1l4MGFkVVRFSFgyWlNGN1pqaTdjOERVNFRKaVBfSHJSbFNwTGlYdThxa3haSVYzV0xnSmFIVDFJeldKdi11WUNGc1BEMFBOMmtuY0pkUkNDMFZFSDNNUEtqelNXOEE3bjRON0ltOG1YQkcxN0NjT3JTcHFGcDN4MUp5Q0Vpa1d1bkctZ252Z0t5bEhPbVNwbjhsVWtGSkNfcmdXUQ?oc=5",
-    "publisher": "Fox Business",
-    "published": "2026-12-01T22:41+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Beaufort man sentenced after shoelaces helped link him to Burger King robbery",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdDNINnowb1JaZmZVTWFvMDROQ2paZHNsTzhXQUlEak8tZGVOdGxPanNMZ0FsNVdRV1RzMl9uekZNVWdZTVJHOEttdTVYbGdOQmVYTlE2UjBHNVA3UE9zcnRkdWNqc0t2dFBIUmU2QWU5Z2ZwN0FlNURKMEtCdDl3WGtLMkRZZHlNZ2FCSHRiRDRWbnNUdjVvUlVsWjZDUmdwSDNJVEVCbTZtZ0k?oc=5",
-    "publisher": "WTOC",
-    "published": "2026-12-01T22:39+00:00",
+    "title": "Burger King adds holiday menu featuring iconic cartoon; here’s how you can score a special beanie",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQal8yUWh6YmxxUWhxZVF1TkpZWGk3YVFwVHI3dnZoYk9KQU95dUt3RDJFTXJzb2RhT19yanQyYWx4UTM4TllueE5aQlJHYVBiT2VRay1PRjNYVWhLakFOTV9GNXZjUkFkeDVrY0UyZHdwWmNOOXF0TE5mY1RiTzNvcUQ2TlpCd2RlcUZldEZ1TzlSRHE0TEN1eldJZy1aQkZ1ZmQtOWtNdGlGb1cxcFk1Nk5QODdSR2Y1dmJZbTJIeHZKcGhWVTZ0V05fekVtVE9teExFSVRB0gHqAUFVX3lxTE9Tc0F0ZUxRZE5ONW1QczdzOVo3NTFTOUVpRzJDb1ZOdV9rNGRzbWwxYTk5NW9WRUdyem9tRjJfWTdybHJOd2FGdkkycllveUZUZGZBQURaRUFBMFhhWVNSR2ZMbU5qX05VMUpPOVJnRFFyVFZuc0Z5TjdLRktJYW1HS1NJWWNoRjNFYnVYa1NUcmtwbnNNTDctbHltVmpkU2hNNFZSWG1mV2pLWWdPUWFjQnZHU1NWQk9qNHVYWDhpbUp5Mk1ZOEZsOEhCaVl5VFRmdUVwUWVsemNweUg5T0JGQmRoQzF5WFdPZw?oc=5",
+    "publisher": "Cleveland.com",
+    "published": "2026-12-02T19:52+00:00",
     "source": "Google News"
    }
   ],
@@ -1147,7 +1147,7 @@
    },
    {
     "title": "Small wins? Pizza party na agad with Domino’s new Picha Duo",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNXzFBN2lPNHdUSWstZFN3OTdSanpMY05zR1VGSG9GVF9jeFFnbDA3NkRCSGt0eFFsV1FabTlGRWlLeGFxM3lKQUxwNkVaYzc2ZDRJdVpaUGhzMk41cHI1WkNIZGYtMDNtWUc1ejhBaFpQSGpPREkxVVVtLWZWUjhhYVVxc0UtMDAxUTlMbnpYRDNlWW1QNDYtSUhnd25sZlEyNFAtZWw2QzFLNzlDeS04cWJqZHEzekpranE4S1RkXzBRa21wblN3NDZoZ0_SAdIBQVVfeXFMUGt0TEs2RXF6MGdGdVh0OTZtNVgtRkxHTU5RZU1DcHUtZUpjN0NET194VmVfY1NvTlJsaC0wQUI2Y2Z5V05FT3BYT2lJdkZMOHhOaVk2cnpFbmhpM1BpSXR0LVprdWJXck14eGR1bWMxQlhYUEJwbXhTRlFKdmlXODNLcjQ1bmNWQkhGWnRCVDhyaUlmLWp6bDl6NVpRbzIxajNqT0FVUTRFclY5bTh1eVlLWXFVUFdhZnNRTVVUbzlTMXN4QmxMbHJWaXpPR1pwQkpR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa3RMSzZFcXowZ0Z1WHQ5Nm01WC1GTEdNTlFlTUNwdS1lSmM3Q0RPX3hWZV9jU29OUmxoLTBBQjZjZnlXTkVPcFhPaUl2Rkw4eE5pWTZyekVuaGkzUGlJdHQtWmt1YldyTXh4ZHVtYzFCWFhQQnBteFNGUUp2aVc4M0tyNDVuY1ZCSEZadEJUOHJpSWYtanpsOXo1WlFvMjFqM2pPQVVRNEVyVjltOHV5WUtZcVVQV2Fmc1FNVVRvOVMxc3hCbExsclZpek9HWnBCSlHSAdIBQVVfeXFMUGt0TEs2RXF6MGdGdVh0OTZtNVgtRkxHTU5RZU1DcHUtZUpjN0NET194VmVfY1NvTlJsaC0wQUI2Y2Z5V05FT3BYT2lJdkZMOHhOaVk2cnpFbmhpM1BpSXR0LVprdWJXck14eGR1bWMxQlhYUEJwbXhTRlFKdmlXODNLcjQ1bmNWQkhGWnRCVDhyaUlmLWp6bDl6NVpRbzIxajNqT0FVUTRFclY5bTh1eVlLWXFVUFdhZnNRTVVUbzlTMXN4QmxMbHJWaXpPR1pwQkpR?oc=5",
     "publisher": "The Manila Times",
     "published": "2026-12-03T16:04+00:00",
     "source": "Google News"
@@ -1167,45 +1167,10 @@
     "source": "Google News"
    },
    {
-    "title": "What Does Domino's Pizza Enterprises' (ASX:DMP) FY26 Result Mean for Its Store Network and Cost Program?",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ1VBMlBVUFN0Ukh0YjZ2UW5Vc3YzdTBaRmV2RFRwVGlTYW1EMHFUckFTTVN5SVl5aHZoSWZwNjF4dFNIYXp3WjdCTlYyNWthUU1EaVBNeGZqdEZ5SnpfTFlxaHN5SUdJcjhaNmJ2Wm5GVTVpR0g4Q2lRcE53cUtveG5lV1FSUEp5VzhXbkRCX3dVU2x0Y3A4cll2SlAxZGhRTWxzdDYzQi1FTHpPTnVoYzBvTV9QMG1uZllDRGRaVkFqSmtRTjBLaHRlUzE4M1c0?oc=5",
-    "publisher": "Kalkine",
-    "published": "2026-12-03T07:57+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Entain Adds Former Taco Bell And Domino's Cfos To Its Board",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWndLZkJVdERhWFotR21MS3lYZXphUnl2RDJDUEs0MHlvOVVob01uR3pwbFo4NnV5Y2ZFRXZUZHplOEdyd29JOHF1em5valFEcE5xalRRZXdpeEMxMjBubDhBNFZzX2dnbGJuOXdKODE3YTJBdTVqQzRmZlluTTVjSjB2ODgwbU9IYU9ZMUFENTFJQQ?oc=5",
-    "publisher": "Mena FN",
-    "published": "2026-12-03T07:08+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Domino’s Pizza customers have a problem heading into 2027",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmZTZTNDYl9KMG8yUTV3dHoyYXhtRG43YU1QSXM1enlVbHc3dGcyRzFEdmVWNU1tX2ptcFpBTnpjM2ctSmRhSU9IZW51VkQyT0dtTGZTcTJhRlpHdDllaGV6T3pVdlBNQ3RMM2RHcUpkQ0N3V0k2UnA0MWh1SEl3em53X2Z4dkk?oc=5",
-    "publisher": "TheStreet",
-    "published": "2026-12-03T07:07+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Domino's Pizza stock target adjusted by JPMorgan to USD 360",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3Rfb3hlUGxhcUVmZjNjVnpic3RPNk5QV0xUcnBxTGNtYk93MXVhckhERGV6SV9MbE15Zm9FclNNaGd1c0MtUUVtRnpnbDJzQzk5WXBPTk1UdDFTZFdyWEhreHZ5V3FENFZFWFpkMFhNM2czVjJrWGV0QTlIMHAzLUN5VF9Xa19NdlJIaVhObG1jQkY4eHVFM0lVbFU4RmhHaERIYUE0cFR4UDR2eFdMbXR3LUhMclN0TEE?oc=5",
-    "publisher": "AD HOC NEWS",
-    "published": "2026-12-03T01:32+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Domino's Pizza Group (LSE:DOM) Stock Looks Like A Bargain As It Gains 36%",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0tnZDFSVUlkQzZYZzB5Rk03NG1MV2JacWVrTTU5dGdFYkc5czlKMmhUeG9MUUhpaFc3MnNsYzloYUtkVmxoX2FQVmQ0QlN2QVZ5dzZPNThlRzQzWEZEb0FOUGpvQlNnWDBZcTRZUzdQVU11WjRHVEdmbTh3R2dmNkZ6aVB1RWd6a2NPWXA3Q2ppYjJMZ2dJ?oc=5",
     "publisher": "Yahoo Finance",
     "published": "2026-12-03T00:19+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Domino's Pizza Enterprises (ASX:DMP): Is the ASX 200 Pizza Chain's Dividend Drawing Fresh Appetite?",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU2NPLXZsZ3kxb00tcm00VEdxTVJvVllEbVJqY0ZyTkVwSXNMU1ZBMl9heGtsRXpVbkdTNnFVeTdMTUJsQkpkQzEtdHBRc2owUkx4ZUt2WTVCcnE4NTl3NzBoTnZSamp2NHNuN2thS2g1d2NPYXZwSTlNSWxiNVJYUnBSbFRsRFE0M0ViYTZ3b3pxbzgyN25BdmVqRHlabmoybWxibUdOR1BqUDBYbmNNcm44c0U4MU01Wng2cUIydjlwNFNFR294UEtpeUxmZmhoY0E?oc=5",
-    "publisher": "Kalkine Media",
-    "published": "2026-12-02T23:37+00:00",
     "source": "Google News"
    },
    {
@@ -1216,11 +1181,18 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "4 new changes Domino’s Pizza customers could face in 2027",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUhIWnZqWU54OTNQSWJVbmMtNndqaU56Ukc5bHV1YTllcWhLa0pWX0lBRWNRQmc2djYwNnlIUl9wM293UDlsNWxoZVhtbWJpVUpsUkhUN0ZNSEJRdC1MaVdhUEpEX0l1LW5UeUJOMFFrNjBCMllDcDItNWJpLVR5RQ?oc=5",
-    "publisher": "Rolling Out",
-    "published": "2026-12-02T18:41+00:00",
+    "title": "Florida Domino’s franchisee files bankruptcy",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3ZQaDl1clBLTHMyLTNtUjFYM1Q5YjE1VHpzVjV3c0VjRDFsc1RUU2hFVEpaS3Z1UjdkM09YMWQ1SjBlVGE5bWs1MFBWVDVNeDRRaFF6Y0RiZ2VjRk0zWUNaemg5MmUwVDUwYWRQazZJR0lQcmJqWEhHOXFCcUZFNUJhLXRlazRDaVExQ084bzBLdWZjT2FvcjBVVV9FeGRuZ0dackZjeGdMejlHWEtVVg?oc=5",
+    "publisher": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-02T19:42+00:00",
     "source": "Google News"
+   },
+   {
+    "title": "Domino’s Pizza customers have a problem heading into 2027",
+    "url": "https://www.thestreet.com/restaurants/dominos-pizza-bank-of-america-2027-pricing?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T18:47+00:00",
+    "source": "Yahoo Finance"
    },
    {
     "title": "Domino's dog coat turns pups into pizza bags, for free",
@@ -1244,6 +1216,13 @@
     "source": "Google News"
    },
    {
+    "title": "Domino’s Senior Independent Director Appointed as Entain Non-Executive Director",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS2pkN1oxTjNudE5Wc0VvVURPQ2VqNDhWTFNqbjc0YnhxbXViRDJjQzFGT3FxNFczZ1pjTy1sNy1zUTNPbkZld3lYYjJuQ2JFMWh2NGhhdHR4OFNaTnhSLVZJTmNUNDBCM0NvVjVmUXhiQTVtejZONkJjV3B1dWdfOE4wdEs1NDFHcVk4Qk9XRE0tLWhfNFVFSzVpMFNwM3llVGh0QWlRM2xNV1BGTlZQTWxfc0k3V1Vab3FoUDYzNU9kZmlka2lTbG1HcmJuQTFZSU1ETlZrOVROOUx4TGZvQTRMRWtTS0E3em9tYVZGRk8?oc=5",
+    "publisher": "The Globe and Mail",
+    "published": "2026-12-02T13:40+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Domino’s might need more chicken if it wants to win the pizza wars, analyst says",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0VwcVhCQkY1VTBjRnB6bWJpUWx0a3VHTm1qblJBcTRReVRVTkJYR1VaSVVFNnB1XzA3WWhkRmpXSWlobkhDLWlSVlZ0TC1NNkd2ZnI5aTZoeFl5YWJuLUZHZVN3ZUl3cVIzZDBpY0xaY2hyckd4TTEyTkptQzR5c3R5RlRyVWZoR1h6VGl2NEgxRkFKWlgyNUNXQWhidGhWTzc3RGpzMGQxQjFOc3c?oc=5",
     "publisher": "MarketWatch",
@@ -1251,32 +1230,53 @@
     "source": "Google News"
    },
    {
-    "title": "Pup-peroni please! Dog goes viral dressed as a Domino's delivery bag",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONWVFVkROUTdhZUZTUU5vMkNXRkJxbUF1V294cEZ5WW9JVmQ5LVhoTXdUXzRxU1hfRnpwWk9CUnJ1dkUyMEp0Q2Y1UVFpbWQ2Mkh3aFB6ZUZNY0tFbktESTlJSVpZMi1uaEdVRWdJbTAwdElubDRBY21LZERlU3paWkFYUTk2OE5jQ1BsM1dBWXlCbTQwSTlzWFVxNkxaZWc5Qm5MNlc4WDZkdTBBYmN4Y21BZjdjWjM4NkpSSVR0cnMtQQ?oc=5",
-    "publisher": "News Shopper",
-    "published": "2026-12-02T07:44+00:00",
+    "title": "Domino's Pizza Group PLC (DKOB.MU) Seasonal returns chart",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JbWk1Z3Z3ZWktQ3pfR2ZBWWFqWUlkbE5IcDBuUjd2cG5nWWJoZVB2a0xlTlFMaXlsX0ZRVHdaZVprMmtNVnNKcVYwaUkyUTcwTENOVFVKMUhMMlB3SnRpS3IwRmlUQQ?oc=5",
+    "publisher": "Yahoo Finance UK",
+    "published": "2026-12-02T07:57+00:00",
     "source": "Google News"
    },
    {
-    "title": "Domino's Pizza Enterprises (ASX:DMP): What Is the ASX 200 Pizza Chain Trading Off by Prioritising Franchisee Earnings?",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVVU1bnJwc1JWVFF3Q3VNR0NnNDljNGhxYTJHdDRGRG9waVR0MXlPVG5rZWpWdS1lWndZbThpbXVjc1NuSkhjVEVXekhMM3c0ejF4bzI1YWw4a21RTVBsQkcyMVpGS1pBdHJUbUhTRnRicFZDeW9xVjRJY3Q1dW52dkpPTU5aMnU0NGtyLUhHZGZhZlJVam5NYnBpekZlRk9ZMmJJcVVtMU5PZmcxYW1SSkRKX3Q3ZWVQM01aWlFBS2h0bVRRal8xTHZmMi1WdVo3OFY4U0p4REJVel9BdFBQNEhqVDFnXzNOZEdqdg?oc=5",
-    "publisher": "Kalkine Media",
-    "published": "2026-12-02T07:40+00:00",
+    "title": "Domino's Pizza Enterprises Limited (DMP.AX) Seasonal returns chart",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TU3B2bkYwU2tkUnkyRW5ERy01ZlJfUVJBX2RETlBOdHBLYVJDMm5CREJNTEdxamZyUS13N1VXVllvb1dpS002TGFDMzR0cDBOXzB3R3FKN2FBNWlHQW1pSmxxT0Y?oc=5",
+    "publisher": "Yahoo Finance UK",
+    "published": "2026-12-02T07:03+00:00",
     "source": "Google News"
    },
    {
-    "title": "Domino's Pizza Enterprises (ASX:DMP): November AGM Shifts Attention to Orders and Franchisee Economics",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUkdjNG40alBQdGRNaDJ4bURicnNNc2w1NXZ4djhtX1lXMkQ2a0Z0VlNmZl9rc2tQbTdPdTR0ZFJmMG9TVklvR1FRbnAyVzdiaVdzUlZwN25fOUQyRllTUno1WTRDRnk0b2RGMGZ4ci1GUGZDVTQ4Y2FmbUVQQjM1UGJURE85RUZGWHhiN0FSWUFlcTJMYkY2UGJNUF9iUzVQV1QzRGx5QW45SUhBc0g5bHMza0huTXZtMzNydG5yeFdGcVh5eUtEbUVkMHF5Ym8?oc=5",
-    "publisher": "Kalkine",
-    "published": "2026-12-02T07:18+00:00",
-    "source": "Google News"
+    "title": "Pizza Stocks Get Crushed as Black Friday Spending Disappoints",
+    "url": "https://finance.yahoo.com/m/a6257039-efd4-335c-bc82-61b27fbbba1c/pizza-stocks-get-crushed-as.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T22:36+00:00",
+    "source": "Yahoo Finance"
    },
    {
     "title": "Domino's Pizza Inc (DPZ) Stock Forecasts",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVp3M1dxYjI3bEFyTW1uMEpaUG9rY3VVdjUwQ005VHFDX2tScTdWZEVDaENFT1VIS3BTV1hXa25TOXJ4TkNRRk52eGc4U05iMUxtejFnd3BsNzM0THQ4TjRCV2hGNE9lRlJOcjBLSmlBcTUxQS1MRmZDQmNPU3JYVnE0dFBfaUh5OUdkTWxxYjQ?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-01T22:53+00:00",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaE96bkFmWTBGSDlEci1TM0IzbFJWM19fbkduYlhZVmFNNXJmenZGVjdGYVpRT2FQTkZPTktJRE5yZkM2eEJpNlJKYldkU1M2elAxMWV0eFJvY0p4THJzcGNKUW9DbXE1QzY3RFZJcndqbEVPYnIycmhSRWM2MTI4Sy1BOG81UjhzZE1BQQ?oc=5",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T22:28+00:00",
     "source": "Google News"
+   },
+   {
+    "title": "Domino's CEO Targets Faster Sales Growth, Higher Franchisee Profitability, Oppenheimer Says",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/domino-apos-ceo-targets-faster-162407188.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T16:24+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Want $1,700 In Passive Income? Invest $11,667 In Each of These 3 Dividend Stocks",
+    "url": "https://247wallst.com/investing/2026/12/01/want-1700-in-passive-income-invest-11667-in-each-of-these-3-dividend-stocks/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T15:47+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Macroeconomic Struggles Produced a Year Full of Bankruptcies for Restaurant Operators. Now, Some Franchisees Must Sell Their Assets to Exit.",
+    "url": "https://www.franchisetimes.com/franchise_mergers_and_acquisitions/macroeconomic-struggles-produced-a-year-full-of-bankruptcies-for-restaurant-operators-now-some-franchisees-must/article_2e0cfaa4-550f-451a-8bf5-39d9431df759.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T15:36+00:00",
+    "source": "Yahoo Finance"
    }
   ],
   "WEN": [
@@ -1285,20 +1285,6 @@
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOanQ3cjdVQ0pfZVNBWVNhNDgzWWRPcWJuR0dvQVlwbmkyWUI4bXdlU0hWN25LUXdiTl9jLWo2cE43ZEM1UXlST3h2Rl85Zng1MmFUdVFRRi0tTDE0a1ppME5NZzZvcDNnNmdMNEpVTzhyREN6NnBIUU52X1l2R04xb0pUZVloblFYeUpfUFdRa2xmQQ?oc=5",
     "publisher": "QSR Magazine",
     "published": "2026-12-03T19:32+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Wendy’s Somehow Became Hundreds of People’s Favorite Music Artist in 2026",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0VRWTlOUzZOTFpTc1hBMjFEcllnU0lxZUJNQXBySXU3MFJrclNvU0hTZ0ZtU0twYnhrRU9mM1AtbnFPdFlIZlhOYTR2LW9tRDBuS2lLQlBUMEhKUURfVGJPZHFlSVQ1dGlMWWZqUlNWczhqSDdUYmNGd3BsdzZwS1dpZFkxekNOOGhmeUgtT3lwRDhCUWVpNjZoS042VDdXZU80R09Eaw?oc=5",
-    "publisher": "VICE",
-    "published": "2026-12-03T19:15+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "2026 Ira - Wendy's Frosty Hoopfest Tournament - Sallee Gym - · Part 1 · Thursday - Part 2",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EOFpWVThlaGRkRDNTbU5JcXROM2tISW1JUlIxSFN5cnA0RUpPMGFMYUYtTDlXUFN4RUlVcEtxTUNYcmpZX0FDLS1FUkcwQnpyWkhKNEJET3hTcGNPSEd1UjB3OTNVdFFLdWdYUWtHNW13X1hMNkRMNFR2QQ?oc=5",
-    "publisher": "NFHS Network",
-    "published": "2026-12-03T18:23+00:00",
     "source": "Google News"
    },
    {
@@ -1316,24 +1302,17 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "New class action says Wendy's helped its restaurants coordinate prices so customers paid more",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUjJTZUpBN3otRlc1Q1NBdkQteEcyVGJ6T1JkWGZ1dFhZTTRtRHlFYzBGQkU0dkU5OVRCYlZvVWpqM0pVNnNOVlF0TUpHUHdha1dZYkVaenZxdjhIclluX2M5ZVpIY2s5ZnZMZFc2Y25SNDA5Q1NqclNZUE1hZnIwUGdEeHhVTl9naEJQOWdWdUpOOFAzaUFYRUFWbEdIVk96bExySHJsVEhlc1FLQzFiQQ?oc=5",
-    "publisher": "Claim Depot",
-    "published": "2026-12-03T17:32+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Michigan bankruptcy judge clears path for sale of 163 Wendy’s restaurants",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVkF3V05SRGZVLU83YkJsY0Y5ZW5TamhOZnNJS1pxc3czN0xmRklaZjNZaVNsVk44RHJySjdpMTNYN0V1cDlORVdINXp6d2pwU1MtTVRXWWN5SWgwcVVNUVhnOVBrXzc0VTE4dndKb2RfWDFKeUpqcEE5OVFwUlU4SDhaTG9VV3FyR2RDcWxjSVRjemswSFd2X3BxSG1jUkxFeVVrdUJ5MEotdnozbU9TUjNfYkFyeXN4RU9oT0pvV3lOYzRFQVlZaExMZEJhN0U3WkM3T2p4NA?oc=5",
-    "publisher": "NewsBreak: Local News & Alerts",
-    "published": "2026-12-03T17:25+00:00",
+    "title": "SPONSORED The Place: Wendy’s Coffee Break",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aeWlsbUZMc2FLbTJ6blZiTlRhSENsbU1TX0RqY0ZuZ1NmbW1uLXk2Z1FwS2NuYmx3Ykt0SlRPTTNrdmNQMGw2TThPQXJSeUFadkt5ZzJCUV83WVVVOTRpa3FaVk5PeVdTbFFISktxRU9SaVRramfSAYoBQVVfeXFMUF9YZGNYZU42YW93SC16RDdsQ3ZaZW9GZzNkZ1Y2NnQ1SWZuOW5QdlZKYTAyckg5dXh6UzBNMjl0STN6MDF3c0FDckxjWTdSWVQ4Mi16NEFydlRObXk4ZTA1OHp0QnBqa2tEdXFZOWhSRThTOC1TR2NxUk5BbmhnNGZIRkoxa3Q1aDZR?oc=5",
+    "publisher": "KY3",
+    "published": "2026-12-03T16:48+00:00",
     "source": "Google News"
    },
    {
     "title": "CAVA vs. Wendy's: Which Consumer Stock Is a Better Buy for 2027?",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdnYxcjVPdFhjOGxLTDRHNVk2Um9FV3NxR280c1d0ZF9kOVQ3TUhCcUJzbkhuejVLZml0TkR3SnhvWXhYWHMyQi1GVnJ4MG45TFBxM3Z6YVlxd2I1YkJCTXBVU2s2WkVrdjRZa1VKelBWY1BFaUl4aElneDVCLUdhMnp3YjRCaldxWVlFUnNuaXZNN2pZV0kweG42bzRQZTJISFNabzZKZnVTbHhNTU9xNi1RSQ?oc=5",
-    "publisher": "The Motley Fool",
-    "published": "2026-12-03T14:42+00:00",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRFotN3RSRDllemR2OFVSdXQyRUxIMVpFenR0ZXp1cHUzVmRiNUdZSExseUh3aXJCdDJuVHVWaFRjckFDN1V6RnRsdGFESGhIa3dOajl1RU5IM2NoVThXRGF4QUxYWjVLWVRiX0hwZVY1UzR4XzI3NzZSd2lnY0NmTC1GaHd6U3hGeHd6SmhvanJaeHNaRTBOcnVB?oc=5",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T15:02+00:00",
     "source": "Google News"
    },
    {
@@ -1344,38 +1323,10 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Wendy’s is bundling mystery retro knit hats with its $11.99 Holiday Box — how to collect all 4 designs",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWFUNDg0VHdsbm1hVDRqdWluUEZjaHJuM01OVnpJNmI5dmtOSXA2aFE0Z2NoZENWWUhfcHV3dzFucEhOYTJ0Nndac0l2emRzWDJJTVY5T0Q4UzRFMi1rNkExUFhWd1gxamxlRmtQdmJvNG9TVW5ZOFFQLTNkUDU4d3laajk?oc=5",
-    "publisher": "Mashable",
-    "published": "2026-12-03T12:01+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "“Where’s the beef?” Wendy’s opens its first merch shop with some must-have items",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNG5ITlhzbUJhMl9KaTdudDYwSHRJZDVNMmNqOFRUQTJhUkRJZlUzSXhBQmxPbUd5dDc0cG5lMU10d2FuUTJ2eHlBMFc1bndfWTRXMk1CaXJnSjdNSlRISWNZMDJvNFBHdGNWZkxkeHdzWEpOcldKYnhtVmVySjJCZHpScjFQa2ZBSTVKVzYxb3JvQTdPVXlLQ0VfMGpuZXFVb2FjWmpoVnRxenlaVnFRQVBfWFpEbFlIdkxwZXVBU0ZDeHlYdm1neXhzSkpqSXNYVFlPNWJ1c0tWQ3l2?oc=5",
-    "publisher": "NewsBreak: Local News & Alerts",
-    "published": "2026-12-03T11:28+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Wendy’s Draws Crowds and Traffic Snarls to Ellenville",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVRwbHBEZmNoWXIyaEVwMzZZOW4wdG01c1BnUHRrdW1ocjJjMnlQLXBjV0dVdGRXQ3pveU1EOUF1YkI4TWpRX3FhQjRpSlJVaEtsSlVvMzgwMlFFc3NsX1I0RDhlb1E0UmtYQ0t1ZnlyVFJFRzZ6MVlZYU1fREFYb2Jqbm5SVE9NRnNDYTN6YzRlTzROVFpoMVdhbjZVdUtMMEVScG83c1R5bmJzcGc?oc=5",
-    "publisher": "Shawangunk Journal",
-    "published": "2026-12-03T11:00+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "New Wendy’s repurposes Ellenville building (VIDEO)",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPbFhnaW5DWFRrRGpUVVpPSjNZRXl4azM4Q3BQOW40N2c5NGlFeDg2NHJ4WHFxbE9feXVCamNvMjloWElWQzFJR09DRklDNUNKd0wxSjVvdVhzbGdKTzM4ZDdZdUxQZw?oc=5",
     "publisher": "Mid Hudson News",
     "published": "2026-12-03T10:50+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Your Chance To Win A $25 Wendy's® Gift Card!",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTktaFNlWUo0Sk9oMklpV3NTeE5icG9pNUpSVkx1dnh1cEFfd3J1UGVmVGdvQU5OdUJIOFc3b0puR2pqbF9PM1hiQVJ3NU0wQUF5VGZEMXRZTmU3TW5jQlRYT2FQa1hzYzR0OVFNZ1dFcEFvcU9UOFpUeUpvc1hVSGZpSGw4dkIyUURBUzI5RVg?oc=5",
-    "publisher": "Audacy",
-    "published": "2026-12-03T05:38+00:00",
     "source": "Google News"
    },
    {
@@ -1386,42 +1337,98 @@
     "source": "Google News"
    },
    {
-    "title": "Expedia, Elmo and Wendy’s ‘remix’ Spotify Wrapped 2026",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMG5OcTdvUjJoSW1ESGZ3SDlIX0gzNVEzcnRiVk81ZXpfRkQyMTYzR1k2bDB5MG9EQ0c2QXAydGt0X2xwdkZoRGI1RlFheTktTjE1SUM4R0ZUT1VYTkctM2ZlbFZjQ2ctV3B5eUpZMnF4V1V2cTVyNnk4azBwV21RUnNZNlFRYm9nUi1pXzd3?oc=5",
-    "publisher": "PRWeek",
-    "published": "2026-12-02T21:28+00:00",
+    "title": "Wendy’s is bundling mystery retro knit hats with its $11.99 Holiday Box — how to collect all 4 designs",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWFUNDg0VHdsbm1hVDRqdWluUEZjaHJuM01OVnpJNmI5dmtOSXA2aFE0Z2NoZENWWUhfcHV3dzFucEhOYTJ0Nndac0l2emRzWDJJTVY5T0Q4UzRFMi1rNkExUFhWd1gxamxlRmtQdmJvNG9TVW5ZOFFQLTNkUDU4d3laajk?oc=5",
+    "publisher": "Mashable",
+    "published": "2026-12-02T14:23+00:00",
     "source": "Google News"
    },
    {
-    "title": "The Spotify Wrapped 2026 Stats for Over 40 Rock + Metal Bands (and Wendy’s)",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1keDFkUm94eWdfMjNJcUJ5dFNFN2hBVzNkUUoxakp1SHNoY2QtUmpHdGY0a1Vxajk1ZFRNTDhUZ3J0LWxzZC0tbFNOQWNQaEh2V09Nd29Fd3V1c3Z0Z2tXQjFhanFnRVFjTXF5Z3BjQUd5ZGRuYTgtcF8yR18?oc=5",
-    "publisher": "Loudwire",
-    "published": "2026-12-02T20:08+00:00",
+    "title": "Five Guys vs. Wendy’s: Which Chain Has the Better Burger for the Money",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BbHBLVmhMRzg2ckgyRDdqRmMybGxxM1hGWnZWZ0EyQTdNWTFNc29vbjFkY1RYaGh2bHJ1VXZxYjFSdWFGNUZGM1ZBaW9vVGxRSlBLTmRrWGpHNWdYeUd0MjJzMDh3SDBsUENUU2pTck9nZkFWcmpnV1d4STA?oc=5",
+    "publisher": "Eat This Not That",
+    "published": "2026-12-02T12:33+00:00",
     "source": "Google News"
    },
    {
-    "title": "Wendy’s at Morgan Stanley conference: turnaround plan takes shape By Investing.com",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTlYd0dOanpIcUtGSFVYOTQ5cEFXcnJVRTQ5RU1Wd0w3Y1hjY1hILXdpdUMtaE5xdjhHbWl1MnlKLXVBOTNoUzBmUUZvbjhqbzZjVWpMVENDbC1HbDZWbWk2U3pyS3NnRktkakVfT2VtOElqTl9sUF9FUmlmTWhrWUtvQmg3Rk1NcUNsUl9NQXdka29EcGNWUHdOZkFGM0IwdmxVWE0zUkhBd1Z0cVdDd3M0MHdCay1ITWx1RDFfb1BZQQ?oc=5",
-    "publisher": "Investing.com Canada",
-    "published": "2026-12-02T19:23+00:00",
+    "title": "Wendy’s moves closer to buying back 163 restaurants from Meritage",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmdnX0x6bHdMM0pXM2JwYXVfSXQ3aGJGMlNTcmZDazdXOFd1Z0sxSk50SFlORHN5THpSYkEtc0tpM2U0d0FCTWV4Zk9oRE05YnlWejl6VUpiSllIVURzWDVvQmJjZi0zSlVRWThXU08xdzFZRmVNR1FkNWdZbVhhdkFvYWQ3ckc5THltZGc3Tk9xRnphVk9EN2RnQQ?oc=5",
+    "publisher": "FoodChain Magazine",
+    "published": "2026-12-02T11:11+00:00",
     "source": "Google News"
    },
    {
-    "title": "SPONSORED The Place: Wendy’s Coffee Break",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LNXZ2UE1Oa0lBZTlQOEVFYmswcHZVZWNtMDBSd3hHY1Ruam9jZUpBajQ5TEFxYXVlSXoxSkJwYXVwaUpVaVZnaHV2WURmN2ZGa3JTNFZqb0xDZkw3RnFJS1FXV1VZSndUNnVqU1hSRFB5NHFzd3fSAYoBQVVfeXFMUHpSMEY4VjlHZFhoZWJPTjVHS05tV3U5bmxHVkFhZ2FuSFlJWFBDSG5LRG5iN2Yya2dVbG5qUXR5Wk15VS1WSWtjTVdFeU1PYXFRTkZSY3RNanFCemJpV2xHdjA4bkdDdTJ5VUJiWVBtY19BM0FCZEdKbDA5ZU1sSGJFZzl2VHZ3WmFn?oc=5",
-    "publisher": "KY3",
-    "published": "2026-12-02T18:53+00:00",
+    "title": "Court Approves Wendy’s $46M Stalking Horse Bid for 163 Bankrupt Meritage Restaurants",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVVnejZ1bmVMdUpSLVVSS2kxM3dIdDBjempaM2Nrc1gwUzlHU1Z3MjNQTlJOcW5Oc2txX1hZcHZSZmd1QkNBa1d3SldRZTVJUnFfRVlQb0VaTzlQUW1IcjNrckI0cF9sTTV0bWMtSk1PRDJfeVd5TGFoQ1VSNVZobnJfYTdDMi16Z3VDaFd2Y1hrdFN6ZzY2NFRIdFJZcGpT?oc=5",
+    "publisher": "L’Express Franchise",
+    "published": "2026-12-02T10:13+00:00",
     "source": "Google News"
    },
    {
-    "title": "The Wait is Over… Peace River’s Wendy’s Opens Today!",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkcwcUtMV0ExYWs1T0xnOXVxbEppUmI5MWxjaXhWWjhkSnFNS3pzUUhwRnFuQzdlZHhaVERRZkxrcWNaYWR0V2k3SmRnY1FqbVp1bFpnVzJHY0pNMnhEQndGVk9lbXQ0b2hSVXZubHFoWkRjWUctQV9peHpfZVVuc3ExN2FLZFl2N3RscE1UWVhDdw?oc=5",
-    "publisher": "River Country | 94.9 FM",
-    "published": "2026-12-02T18:07+00:00",
+    "title": "Wendy Thomas Opened A Throwback Wendy's At Polaris",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZbFV4YjNmeGN1aUVobnpkWUYwRzRpc1BuMzY3WVVSRU1XM25ERWJITnB0Q1lPRXRiY0ZnS1BhTGg2cjhNczJvWjRCQS0xeTM3ZUhtVGtfNmZBMm5uN1pRTElPYzRORTFhUTRr?oc=5",
+    "publisher": "Columbus Navigator",
+    "published": "2026-12-02T02:42+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Give Your Wendy's Baconator A Meaty Upgrade With An Easy In-App Ordering Request",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQnc2OHRmTTZnZjFCbU44aDhPSjlzdkpkajR4SjZEcEpNejFGRVZDVW5EZ25IRWFENHN5UmdOV3NtU3RvcnJzZzJPalRuQnNDTlBmeU0zdVRZNEJxUEpKZUJQTFEzNHlkd1FuNGRRMzlXdEZZYXRlODlGSEZHVnJKQUtYcTRlWmFqSV9lYVdGMUdzV1U?oc=5",
+    "publisher": "www.foodrepublic.com",
+    "published": "2026-12-01T23:17+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Does Wendy’s Have Salads?",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY2U4UmkwTDZINjdyQ0hwUFI5cGVtd21sRlpvaHJueUJUMUJFVXdzVmRUU3J5OEJlRXZDUlhySUJiX3hOenA1OHBudmZWWGgyVmEtclM3MDNRWEZwZEJnYmtQYVZ1d1VxUXMxbFZZT3lsaHYwVy1Vb29aVDlrdmRJb00zbHQzWEpEcXlSVA?oc=5",
+    "publisher": "Yahoo",
+    "published": "2026-12-01T17:01+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Does Wendy’s Have Baked Potatoes?",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanlUMmxNa2h5T3VNT0tJUTBiaFpaSnFod3JuSVJ3d3ZKeXJRTUJzWDY4UFNVNnFESXBITVNOY2VZN2JCRXprbmNjamZlYlVIRFdWUnptWm5oaTVoX2FodEp6LXJVQTZPc0ZTTlhTYlpiaDU2d1cyd0JULWJLbmQ3cWN2RGFIMlRvWGN3TXdBZHp5NUo0b19j?oc=5",
+    "publisher": "Yahoo",
+    "published": "2026-12-01T17:00+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Macroeconomic Struggles Produced a Year Full of Bankruptcies for Restaurant Operators. Now, Some Franchisees Must Sell Their Assets to Exit.",
+    "url": "https://www.franchisetimes.com/franchise_mergers_and_acquisitions/macroeconomic-struggles-produced-a-year-full-of-bankruptcies-for-restaurant-operators-now-some-franchisees-must/article_2e0cfaa4-550f-451a-8bf5-39d9431df759.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T15:36+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Judge clears Michigan-based Wendy’s operator to sell its remaining 212 restaurants",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVhJQ25wU19rSXBXWS1lemx1bVd3bFRfSGJzM1pjQ0pESy1oUzBRUDF1Y1NCZWpWM3hySDFacXRrSnZqMzlqSnh6ajFJbkhOenhtSzJsd18yZXNQbUZhWVdFQWRtQjZBRDhvVlFIeFA2b3JuekVySklxQkFMWm90Sktha2NYM0ZmTWFqWDlOekJFMzFXMi1WcWstcmU?oc=5",
+    "publisher": "Crain's Detroit",
+    "published": "2026-12-01T15:27+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "WEN Stock Posts Best Month Since 2020, Breaks Past $9: Retail Interest Surges Ahead Of Dividend Date",
+    "url": "https://stocktwits.com/news-articles/markets/equity/wen-stock-posts-best-month-since-2020-breaks-past-9-retail-interest-surges-ahead-of-dividend-date/cNPCu6bR98S?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T01:46+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Court approves Wendy’s opening bid for 163 restaurants",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2tKTEtyUUZjT2sxRkdiaDlqaHZ5dWtyRlNJU01EdkMxN18wX3QtRzRtUVB3NUlJR0cwcUFZUWUtVjZOVDFNN2hNTHVQZVZWXzM1ZE5VMTNQQ3BsNml5dnNoOXdUbWYtVUw2Tk4yMVpCTllpY0hyRGdTMXZQczU2Nm9VSUk1QW9GWVhGYVE1LUNIQQ?oc=5",
+    "publisher": "Nation’s Restaurant News",
+    "published": "2026-11-30T21:28+00:00",
     "source": "Google News"
    }
   ],
   "PZZA": [
+   {
+    "title": "Billionaire Lawyer John Morgan Says Only ‘Maybe 20’ Americans Have ‘a Real Billion in the Bank’ — and He Counts Himself Among Them",
+    "url": "https://www.barchart.com/story/news/9121018/billionaire-lawyer-john-morgan-says-only-maybe-20-americans-have-a-real-billion-in-the-bank-and-he-counts-himself-among-them?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T14:25+00:00",
+    "source": "Yahoo Finance"
+   },
    {
     "title": "B of A Securities downgrades Papa John's to Underperform",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjJFNmY5WWMwTVd6ejZGYlI5TWJpX2RhWjBDWERPY3BkR25ubmoweU9pQkk2MVZ3bkh2c0tncldlVXgyTlFyVUNkTGVNNHQtdnJwRXB6dy1tVHdodzJEblM4QjV2a3NSMnVEM3N5RU4yb2hOQWZURXlZQkdGNUNGZG9QN0RILWxEaEwxM2ZFMmhxNTdZZnFKc3VtaHFZUEVkZXljM0h6Mzk3dnhQdXhMRkU1WTM2WENRbzg5ag?oc=5",
@@ -1448,13 +1455,6 @@
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGlVbGFzeEJnSkNrV3NMR0ttcHV3NTNKRUJNU3R5dE5YY2VveWhmcnRSbUJHbUwzamVFbVVNSHBySER6bnRiR2EybWUza2FNcFBDcmtTZ0hQa2tDUnByYlpBbktMNXFjYWlsUGxfY0hXbXNrelJjS0w2azZheC1CN1ZLSmFxWUo0MDREdnp5RVA5X2dIQkpEbVNtLUFhOFV1RzkzUXBMdEhpbW96a3h6VHZhcnc5QWRlNGJNSXNzVmVFWURqdzFHbS1VdGw2QXhrYkRZMU93?oc=5",
     "publisher": "Kalkine",
     "published": "2026-12-01T19:12+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Papa John's International (NASDAQ:PZZA) Shares Down 4.8% - Time to Sell?",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTFTOG1kRlkzdnJUckcyQ2hGZTYwVVpocS1SZ3JSdjJTSy1WUEZoTldNbS1vejNMQ1BPaVlTYjZHRjljVkRHVzV6Q0l5cFdjOHBZQ1N1X0tyVFBud0ZYdjlWb1AxQ05RcWRIaWk3SGdrd3BQcWVVTEtLR2xOV3dzMG1rS0tnYnZKOUJpSGZMcThNR18xZHZWeFg3blBPak5WLWRXam5pM0loWlRNWDlGQ1kxSS1xQm5xNWtmeFBVbzMyZw?oc=5",
-    "publisher": "MarketBeat",
-    "published": "2026-12-01T17:13+00:00",
     "source": "Google News"
    },
    {
@@ -1494,10 +1494,10 @@
    },
    {
     "title": "Did Papa John's International's Fall Catch You Out? What Investors Missed",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjN6T1VWVHpPc25xR1BqZERtZ1RfX2VUdDhzVkhQZVpMcHEwc2NFNmNmVG9YdjRpQmJKUmdXVW9kcFpPVGtWUjJwdDduUnpzYk1YeGp1N2d4TzlGRkZzZVZhc2RYcjhHanFHSHduNkdXZm1NNFdlTkFQbzFnbExBS0tCR0lxVE0tWnBzNEVuQjROLXZhaEJSRm04b1Y4WlFj?oc=5",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/did-papa-johns-internationals-fall-070921966.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-11-29T07:09+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    },
    {
     "title": "6 Papa Johns Desserts Customers Wish The Chain Would Bring Back",
@@ -1528,13 +1528,6 @@
     "source": "Google News"
    },
    {
-    "title": "‘This is possibly the last Black Friday as we know it.’ In a UK first, an AI agent paid for nine Papa John's pizzas straight from a bank account — showing how AI could take over online checkout",
-    "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNZGtkTmpmcm9PYVZSNUF3aHE0TVpMT3NLOVNoVE4xREVyalhmeGwtVDVPenZTbVNDMHVDZDNoQ0x0MFc5VDh6Z045a1JBOVJuV3JyTTVrMzdkZzFUbkUxOVZic0FPY09NOE9zczd1OEhpTWtnb1k5TWlnZUZjTGFhWFhjMjFZUnJjbGZnZVlUekRtR1J5MVpBbUxzSWoxVE9lRlAxbGxqdlBzUUV6Z2Q4LXNjaDFmTWhKbWhVcFdCYm1wRW9kMlplV2ZQM2Q1NTZlaVdlVUZjTXZOeHdMWlp3VnJNRjZwSXRkR181M3pQYWlsUkg5RjZ4N3d2Y2dNMHRRQjhINEhjUmxUTmdBVENpTTZpVVlWNGJfLWVwM1VsTzlsUGNVdGVqOWpHcUt3OHQwZVJObTFjNmVuVTVZQXBzbU9FYm16OEV2UjdESmxwR1hobm5sT1pB?oc=5",
-    "publisher": "TechRadar",
-    "published": "2026-11-27T16:27+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Nine Papa John's pizzas, no credit card — a UK trial shows how AI could do your online shopping and pay straight from your bank account",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXJJZGJWQV9BZ2xnWVBScmpKNWx6dHNwREJEZS1HdEJGNDFpTkIycXR4cXlydllEVGxMWjY3Ql8tS1NfY1pwcjN6bENORFJDWHM5dWkySXM4LTI4YzRUYUlWNzB3UFlOeTRneGhuRWlpTFlkLTVfd3B0NUgwOTRkSXAyWnRKaTh2?oc=5",
     "publisher": "Yahoo Tech",
@@ -1546,6 +1539,13 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFAxSHJDOW5LWE03WFNjWGVhT2Z6V182M0ZwdVk4U19FQTE4dUFua09RUU1rSzZNZEprZF9GUUFCQ3dYNmNfUDIwWWg4OS1XS1NPM2RZZE9hLVZBTTJSbDlsdXpBTG9qMXZXTzhxNFhPUmM4c0hPTUlsVjU3UzZIdVo1MUJZWEJyeUs5VmNpRm0yTUVLZmc?oc=5",
     "publisher": "shattered.io",
     "published": "2026-11-27T16:00+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "How AI Agents Pay: Card Tokens vs Pay by Bank vs Stablecoins",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVR6STVGN0ZhS3RpYl9CZV94VmVURTRtcmgwSVZFMzJCSF9uN0xXaFJvSmhfUHhlZWRwbV95ZjN2RVI3V3BGSFpYRlRXWnJDMEZvazRiQnprQzI5bUxRem16S2EtWXJMck16MUVpV0VITEhjNGRXSGNxWV81elQwZS0yUkRlX2V4SUFoVVFKNA?oc=5",
+    "publisher": "OneSafe",
+    "published": "2026-11-27T15:54+00:00",
     "source": "Google News"
    },
    {
@@ -1569,13 +1569,6 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEN1RnJCWHVjTU9KbjVhbDd3QkxiRy12TkRRV0JNWHI5cEVRenhZdXN0TWNtZXk5Q2JjeklYcmlqcW5aTWlJb0tjMGZTVFZOQlZYYkJ1WDhHVGxsYkcyeDI0bG5NTVJvZ3pOLWxiVTlycmxEa211SHNHRFJtQUl0SFl3NTRMYUNzY2pEZw?oc=5",
     "publisher": "Bake Magazine",
     "published": "2026-12-03T16:42+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Krispy Kreme Greatest Hits Dozen Features 2026 Best Sellers",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2tZSUZ4VHFVMTdMM0hHcW03ajl6Y0J5RjMtR3JuX3k5SGN2aE05aTExcENCOTFyWnpYdjBYaUVGdkJTWEZxQ29UVW5wcTFIRzJtZkFQa0lYZFVQQlotWUFZQzY1cHppbWFxc1VrOHJIQk9vV0VjNDNjN2VKLVU2WlpmQjJFNnhZbXYzZ0NmaU9DR0k?oc=5",
-    "publisher": "Rutherford Source",
-    "published": "2026-12-03T14:13+00:00",
     "source": "Google News"
    },
    {
@@ -1698,10 +1691,17 @@
     "source": "Google News"
    },
    {
-    "title": "Krispy Kreme Launches Rudolph Christmas Collection with Character-Inspired Doughnuts and Custom Collectible Box",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTmd0NmNZbldkZ1RXR1hidk1MOVY5Smk2QTRNcGV5cEs1Y0NxNzJFU0hCd3JnY1Q4LWR0MnMwdWV3RGJJNU5OMUpWUzQ5MlV5WGZvRHdRWDdBN0JnNGZHZDFWVnZuN1AzNTgyUkNjUjlsV2ZmMGtLdk1sYmNkVWZwR3JXOHp3MDBCVWFURGUtTFg?oc=5",
-    "publisher": "People.com",
-    "published": "2026-11-24T16:23+00:00",
+    "title": "Rudolph the Red-Nosed Reindeer gets his own Krispy Kreme doughnut collection",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcE1uYTNkWkRoWGdyWVR2ZnFmRk1vV2szMGNmREhueHo4ekpXcFNpTlhLVXhfM0pWNGU3RGNFY2llOVdxanFCZ3pqQnUxNy1MMmFYTXUzV1ZtWFZCNEM2UTJYT09oVUU3RFlGVjVpYVBDUHdLbDJRQ1R2NVRUekNGbHdhUUFVX05Ob1pLaGg5czBuMGZwUEFsSlE4Q1JtVkZPcUEyZXk3XzNsaDZCc2c?oc=5",
+    "publisher": "Attractions Magazine",
+    "published": "2026-11-24T13:08+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Rudolph the Red-Nosed Reindeer® Leads the Way with KRISPY KREME® This Holiday Season",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUlJheTZGMzQ0NmdMX1hMVjFBdEdHY0l4eGdNSHBITFVTUE9fVm1ZaXdUaE9UaktQbGhuaW5rZTBUSnE2QkRTLVFUbmVya3hLVEYyeVloM1RlU0NOeEliSlNTeXB3NVJGemRCdTlCQUFPRjJkNjN1MVUwRXBkYlh4ZC1iN3hHUW9XdE9iSjRqS0JNM2FwSUtLVURxcWNuYk92OHRhaXhFTHhzX0xjS05uNkRITFdXZFZjd09DUEVtSXBNOG1lMmZr?oc=5",
+    "publisher": "Krispy Kreme",
+    "published": "2026-11-24T08:00+00:00",
     "source": "Google News"
    }
   ],
@@ -1711,13 +1711,6 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSGkwQl9WdXJIajhOR0JLMnYzb05NdkZHeVhOaFZoWG05T0NTWF8zb1lxV05Sd0x4UlNtUmpCRnRoYmhtcjBDQWhJNlJVeEhpV0VIZlJEekhzZS1qLVVsUEZjME11TXJoWjhzSmlyYVVEVC1NSlIyZmpxLVhXWERGOHlLSVFXU1MzRmpLOTZLUzJvdy05MHJRVm5TQWg3NFg2dmFzOHFvWHA4UmlOMDdPQndtNzlWLUs0d2w4dmp6cDVkYlZs0gHEAUFVX3lxTE9IaTBCX1Z1ckhqOE5HQksydjNvTk12Rkd5WE5oVmhYbTlPQ1NYXzNvWXFXTlJ3THhSU21SakJGdGhiaG1yMENBaEk2UlV4SGlXRUhmUkR6SHNlLWotVWxQRmMwTXVNcmhaOHNKaXJhVURULU1KUjJmanEtWFdYREY4eUtJUVdTUzNGaks5NktTMm93LTkwclFWblNBaDc0WDZ2YXM4cW9YcDhSaU4wN09Cd203OVYtSzR3bDh2anpwNWRiVmw?oc=5",
     "publisher": "Franchising.com",
     "published": "2026-12-03T12:48+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Jack in the Box Inc. (JACK) Stock Price, News, Quote & History",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zWlRYYzF4TGQ5eGhMN0tlUUMyRUVWWVBMdEdxYVNQQmcwWk5PVGx6bmZTWUpQSWpZenZ6LWMxQUtzQmxmeHd2elN6S3lfWTlWR1E?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-03T12:47+00:00",
     "source": "Google News"
    },
    {
@@ -1735,10 +1728,10 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Jack in the Box Unveils 'Avengers: Doomsday'-Themed Meal",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaW1KY19xU3RtdUFFMVdqRGJ5RmpMZFBDTkVJaWtqUGwzdWRPRHlyc0pab0xGX0E2VmlYQkZGOXhaTzFZRG54RkZEQ0ktd28wR0Nlall2TWpkQkhJVkxoaG90b2dIekNWWkY1emtlYXplQ0Y0TUpfZ0d5bDVxa19idUd1LThSUHdKbTZkX3NrS190Y25DMHlTdlItc1RnbWZ4Wkl0eU9ZbG1qX2RHMU15TWhRRFBfZw?oc=5",
-    "publisher": "MediaPost",
-    "published": "2026-12-03T04:27+00:00",
+    "title": "Jack In The Box Inc (JBX.MU) stock price, news, quote and history",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RMHkzRW00UHlNVk5heEItQ1o3eS1wYWs3SHFuZUp2Z1l4MklVbjFvbkQyQkZSc0JPMXV2QWNyclFWLVNRVjE1eHdZbS10NVlaUWRmN1VqQUNJQ3lXbHNGNUJEYw?oc=5",
+    "publisher": "Yahoo Finance UK",
+    "published": "2026-12-03T07:34+00:00",
     "source": "Google News"
    },
    {
@@ -1833,6 +1826,13 @@
     "source": "Google News"
    },
    {
+    "title": "Freaky Board Game Clown Demon Monster 'Grin' Horror Film Trailer",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOXd1TDNXN1N4LWJtN1Z0NXNleWlpQWJ5S3Z2Q1NQbUp0WGx1a1B5ZjdNZHBZMU5PdHAzdUhsRWRDVDA4UVJHVjRSUzBGa3ZrYTcwM2RRbEVJQ1EyLTJ4bVJvNWp5ZnBlampkdEFmVEI2c1JncGp5T01lcXRQWDFvZzRYdVczMkVqeVpJSFBVUm0zeWNiXzNITjFoa0NBR0E?oc=5",
+    "publisher": "FirstShowing.net",
+    "published": "2026-11-30T22:10+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Jack In The Box's Best Breakfast Sandwich Is Served On A Customer-Favorite Bread",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmYzd0ZHdGZKZDBIc1BEb3ltaExoXzgwMkRyQTdObFFPcWRIdzNzbzh1YUN0RVpoOWMyd3BGUlFOUEZQczRadWQzUDk4V1Nyb0VReGpkb2dzT2hKVVB6R3pMT2RJQjRRV1hkTzZwMXpFWjU4emkwc1F6NnRSQ2ZNWHVwcEVlakxyNjBWMU1FMzRtNlJNUHJKbi0zVQ?oc=5",
     "publisher": "Mashed",
@@ -1849,11 +1849,18 @@
   ],
   "SBUX": [
    {
+    "title": "How Many Shares of Starbucks, McDonald’s or Darden Pay $1,000 a Month in Dividends?",
+    "url": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T20:20+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
     "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVFFTdEhGU0w4MXhiT0NfY09oamVMbFozcV9EVjRLVDAzT3NJWGxMc0tPSGlOcWsyaEZnTmhrLWt3a2JoLTJFazhyZVZqaWc2UV9lVmRxZVdZblFRRVBSQ1JtYkdacW5tRjNEaU5mcG1LYV9hd2F3a3RmdHlYeWFVN3Y1Yk81MTB1U29lYWNhVkJ1bnJMNEdmbXBBdUVWcnQzSFRZeGpLVDcxNEZ2ZVFyY1h3R0kweDMwNkRYRw?oc=5",
-    "publisher": "Trefis",
+    "url": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03?.tsrc=rss",
+    "publisher": "Yahoo Finance",
     "published": "2026-12-03T19:10+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    },
    {
     "title": "Starbucks Thinks it Could Bring a Lot to the M&A Table",
@@ -1877,13 +1884,6 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Starbucks fans just now realizing brand quietly ditched its first ever holiday beverage from 1986",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2oyMjRPUnFNd2VydENPYXQtWWh5a2VaVWZtUmhlb1R3Z2FOaU91czZIX3hsNE43VU01OUNRaFRsRFZ4RVJ6eEF4WGVwelpsS0dsQ09zY0FKTDFmYjlPdUoyX3ZlOHdCT040Zkk1TWF0ZHpuNktwdHd1a1lpNndjZ0Y2bHVjdGl0SXJwYUJyb3RVMXV6emI3YlpGNkp3a09jZ2RtRVo1SlJNOEk1eDU3SVFJXzIxZ2lsNG5RaWpyV1k0UUdCdkJsNFZVdTE1c0tKajFldQ?oc=5",
-    "publisher": "New York Post",
-    "published": "2026-12-03T14:57+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Can Franchise Governance Reforms Lift McDonald's Sales in France?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/franchise-governance-reforms-lift-mcdonalds-134200803.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
@@ -1898,32 +1898,11 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "What Starbucks gets from a $150,000 coffeehouse remodel",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3kybUZGdVlZcG5zc1J0MkQyLUlEWVBiQTktZllJS3RRODc3ajZqOUhFX3d3eVliSzNHdXU0OHRPTjI1Q1JzUmZpMmtDT3U1VzBWMmJGZzVkemp6RW5nT2lsZUFqSjNZc3JoMFg5MDluSGhDSW9DSHNic2ZMc3hiam1idlVCazZBS1l2NlNyQ2VPYUxXTm9RMFpOWm9keEtHWElUU0JNUlB5QQ?oc=5",
-    "publisher": "MarketScale",
-    "published": "2026-12-03T12:12+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "These Low IV Stocks Could Be Setting Up for a Big Move",
     "url": "https://www.barchart.com/story/news/9116553/these-low-iv-stocks-could-be-setting-up-for-a-big-move?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-03T12:00+00:00",
     "source": "Yahoo Finance"
-   },
-   {
-    "title": "Dunkin’ to fill up former Starbucks takeout spot near VCU",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnUxZnRDaURFTXAxU3BtVFZzZXhMVGhjLVlvTFdfSGxscEFXdnZIcTd6d3F1NFNsRDdiN1htX0JiWGplTXJ4ZVF3dXQxS3l3Ry1DOXJMR0dmcWV3ejVIZEVXME85VmxYZTBrdzNKdHJWR1kwTy1ITGgxSm9TMEJVZGEzRUowLXl0aHQwNXFod0dZYzZLZDUybTFHUFFqQQ?oc=5",
-    "publisher": "Richmond BizSense",
-    "published": "2026-12-03T07:01+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Starbucks Bearista cups are selling out. How to find the viral merch",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYi1wcWlsZ25IaEdrclhWUkpPRXY5S1R2eTNqSjM3ZktLQzZWRVVRV2ZRY09ENlBQQVNwMnVBQVlxcXJiSGVidXE5ZzRwa1o3YjRqeFRiYUJJS3RDS1RJcVJnWXh2ZWVlUUhRWElKWWVNSHo3dkxQbUpRNEFYZnRNZXZ2TFFmRmxGTjFzeER0T3ZXY3FFUTNsVm1JV3lsY2I4eUZWaE1HUVYyOFF1TXdLT0JCNk5VU2w0aWszcjU5NUJMUDIyYS1YamJrUTRFdw?oc=5",
-    "publisher": "The Palm Beach Post",
-    "published": "2026-12-03T03:04+00:00",
-    "source": "Google News"
    },
    {
     "title": "Why Did GTLB, SBUX, DIS Stocks Hit 52-Week Highs Today?",
@@ -1933,31 +1912,17 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Starbucks winter, holiday merch including Bearista cups, cupholder",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUWxHNmwtOTh0ZFRvblJNWHBINllQRkpSTmNfRFRITV9GWEhEdVJYS1B3MVdmNnd3LU1qbHBBV3pzdmh0TUppZUJ1VVpXWFJPUF82ZkFOcVZQcmc2dHktZFZwd210Y1laT3FzNnhMNV92VURtWnpJRWpNamNZTjFLWk1TY2xRN0wzVXZLNk9RX1NlcElSRG94NFJad1FXMUhQVDV0RUhiWGo2aG9ueVp6LVF0REJoYjZ5UV80eEJfRXN6UUVOcm14ZnBfSFM5X0xZYnc5RUN4MzgyeDlZSkNsVkxhbGhGMThLWm5MQ2Vn?oc=5",
-    "publisher": "The Palm Beach Post",
-    "published": "2026-12-03T02:51+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Starbucks Sees Room for 5,000 More U.S. Stores as $2 Billion Savings Plan Advances",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQk56VlR4REpncFcxdmN3QkYxQXJ0SUJWcGdaV1lxQnBYS3dUOVI4RzY0ZEhpQXJPZW9uZU1ETGJwRXRra2ZLN0JIeHlnb05OdGlQVFR0bVQ4YndMRm94RktIM0kxcE55Z2RSc2l5MDlvWVZleWkwanViTjJFZVFVaG9FYnl3YXU2RG5DQV90M25zTzFQ?oc=5",
+    "url": "https://www.marketbeat.com/instant-alerts/event-starbucks-sees-room-for-5000-more-us-stores-as-2-billion-savings-plan-advances-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-03T02:12+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    },
    {
     "title": "Smaller Stores and Afternoon Tea: How Starbucks Plans to Keep Its Stock Rally Going",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KYW5MQ3F1bi1JRVVlUExjTUpfY0RlOHIxbHZ3YUVxdTJ5c0VSR0Q2WGlHaXlxSGRGN1RicUs5SmpObnMtRlhRdjI4alh4OHNUU1hHNFFsMmFYOFVMN2c2NGxfNHJvWlZxb3ZCdGxjU0lOMzBsQnl6alV3?oc=5",
     "publisher": "Barron's",
     "published": "2026-12-03T00:27+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Whataburger hires former Starbucks executive as chief marketing officer",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMW94ci0zbXBvUElnV0Vpb0thNEVLcEZ1M0Z2VFBlUXZEYm5JaUN5dDh5VTh1NXdJcndaMktGRGZhRXVKMEVUNl8wVTJiU01FZHRnbWQxZW91dENjOTM4NGZ6UnRRSkRpeEdnOUxtSjg0ajFucEltdHJtbUhxV3NuTFE3RFlvRVBfRUZVdUhGeEVhOUM5WFFKX0k2c2dtWnBmUy1Cc2FJanZmZw?oc=5",
-    "publisher": "San Antonio Express-News",
-    "published": "2026-12-02T23:53+00:00",
     "source": "Google News"
    },
    {
@@ -1968,24 +1933,59 @@
     "source": "Google News"
    },
    {
-    "title": "Iowa City 1st in Iowa to pass Starbucks boycott resolution",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVnF6aTNVc3daaXh5WWVBcDE4eXBkQ183RlBENjBWOWc2ay1HZTVfREFUTWczanFRTnpzZmFoQWxxaE1yTmtwODFJQlk2TXI2SUJ1dk95N3dTZC1aOGZpMXZUOFprcW16T2U5MzVJMm5xaWtudTE2X3VZUDFhR3R3MHlsQlZ3Z29BakQxYlI5Rlk5c29ZcGVBS1RLYXZHdGIy?oc=5",
-    "publisher": "Iowa Starting Line",
-    "published": "2026-12-02T22:43+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Christmas refresher face-off: Starbucks vs. Scooters vs. Swig",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdURFMm5OUlJvU0JKZGlhRlBrUnd3b29XNkxBR3hvOG92NG1OX09USkVuNWdOSzNJM0M0SW5wbEZwemFDRzFHczJQck93TmIwdEVGY1RqTjMxbjBhdGtxR2JrMXgzTFhKdUhVUVk0WXBCSmE2N3JDekd1OF96R040UDV0clhjM0hKWm5UdmE2R1FxVWdPU3lyQnZ3?oc=5",
-    "publisher": "The High Life",
-    "published": "2026-12-02T22:01+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Starbucks is making its Philly stores feel less chain-y",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1c3MkFBb0dOeUpjQmI1dXFmWXcxZml5TjJyNUgwRG1RUTZfWmpocmZRM25TNzRnVS16cTBVN3g1SGtDSHFoQzlWTURsZVQyX2diSjJldEVUdjYwUEtWcVlsTXJyRFJYTE15RVVTVE1sdFVXZmRwM28zRG15MWtxWHdaUXlVR1VXaU5HakFEZDNxSzltX1hUeDFHZm8?oc=5",
     "publisher": "Axios",
     "published": "2026-12-02T21:41+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Starbucks makes it clear what it’s not doing",
+    "url": "https://www.thestreet.com/restaurants/starbucks-cfo-sparks-new-chipotle-buyout-speculation?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T21:38+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Got $1,000? Here's How Much of Your Coffee Habit Starbucks' Dividend Could Cover.",
+    "url": "https://www.fool.com/investing/2026/12/02/got-usd1-000-here-s-how-much-of-your-coffee-habit-starbucks-dividend-could-cover/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T21:26+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Starbucks plans updates at more than 2,000 coffeehouses in 2027",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2FScTBoWmE1Yk9vUFBRNXhQSFZ4c3pXNVpaRUJCdDJfdXhhekYwWS1lWm40S2QyLXdUd3NXZjBrV3E3dU10NjFoLVdGeGhfZHkwLTd0b3I4NklKbkRtdmpPa0NkNE14RXBaeHMtRUpiamVyX2t6S0Zlc2tvdG9RaHlpTnp3S09FNWhfel9pWHNKZUV2X19ZT1JlR2xLVml60gG0AUFVX3lxTE9YOUI0eGg2bHkydm1qTUNiRlV1TU9qWExkRTBKVmhYU3pzTmp3ZC1OUE82aW1RNl9ON2N0WTRvYUJ0YjRrTE9tdVk3QUM1VTRVRVM1cXo3SnZwZ1RxSm00QUI1QXZ4Y2dIbF9jYjFNZ3hLUGpQdldSdnZ4cGp1TXBEVDlucUpKeXVEQ1M2NnVmZm9iZkJFODNtN2poZWxQYlh3Z1JEVUVhbGNYNmdtTHU1YnMtRw?oc=5",
+    "publisher": "AL.com",
+    "published": "2026-12-02T20:48+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Starbucks Is Up 27% in a Year. Tigress Financial Sees Another 14%",
+    "url": "https://www.tikr.com/blog/starbucks-is-up-27-in-a-year-tigress-financial-sees-another-14?ref=yahoofinance&tlnk=yf-261202-g6qw5w49&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T20:05+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "SBUX Stock Hits 20-Month High: CFO Says Starbucks Is Open To Acquisitions, But There’s 'Nothing We Need To Do Today'",
+    "url": "https://stocktwits.com/news-articles/markets/equity/sbux-stock-hits-20-month-high-cfo-says-starbucks-is-open-to-acquisitions-but-there-s-nothing-we-need-to-do-today/cN5TsSYR9qG?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T19:29+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "How Investors May Respond To Starbucks (SBUX) Store Remodel Expansion",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUo2SE15UTduVHRlT3ZWZXJ4WTdMMXRkNFIxVV90MWlfeTA0LUpfWTFBZmEwZVl4b3Vab0ZLeXN3VzctZmZ3QXQ2a05wNE5NT0FFMVpmQV9DUHBrbi1CTFJaRUxidmNmZkVoUmtXZHBDNlNrYUxjeG5QclRRQjJZU0RyUWM0OXpkTjU3Tkg2VXBSclF4b1pwRnJabjFNd0p2UHlR?oc=5",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T19:16+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Starbucks expands renovation program",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzllbk54S3pHY0FJVTNtemVnUnRHYk5Scnc4WmU5eVV3WVJjcG1iN1M3dFhEaWFTa2ZuTDJhZmpobVRyZEwxanNtMlFvcEQ1VTFQUklTUkZWbklaZGJtaXNqVHFkYXRUSUc0eHRicGFBYXFWMGZ3LUZkNW1pZWxBeVZaNnQ5eF9QdUxiTkR0UERUcnpTSjJuZUtWVTBmWDJNajZZLXhYLWJEa0g4WjVZ?oc=5",
+    "publisher": "Restaurant Dive",
+    "published": "2026-12-02T18:43+00:00",
     "source": "Google News"
    }
   ],
@@ -2023,13 +2023,6 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUUppWUJFVGhpYnNfdjlpQUdzQnFyTnJSWEtlbWxzRm5Jc1hDcWtnekRnaUxpeXhPbEJsNHgwUGVwd3NMTG9OWWhLZnJrbUJUV1FEVW9zTERIWFgwSHkwWUlBMTh1Vy1XRWMwMFRNbUJnNFg1bnZaYmlJMTYwZmRobXFESEhOX0dQeTJxTVNUQUV4RW5vWGVEOUFUbmNwUUE?oc=5",
     "publisher": "Yahoo Finance",
     "published": "2026-12-02T12:57+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Dutch Bros Inc. (BROS) Stock Price, News, Quote & History",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KQlN2ZWdJN3BCU3l1RXFzN0RsaEhlbmdYaFFWUUFKbGFJTHZ1VzlaVjJLRFgyeFRxbVB4a0NnR0dVNzJEd25RZlZjRFl0S3JSdEE?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-02T07:11+00:00",
     "source": "Google News"
    },
    {
@@ -2129,9 +2122,30 @@
     "publisher": "thehomewoodstar.com",
     "published": "2026-11-24T18:12+00:00",
     "source": "Google News"
+   },
+   {
+    "title": "Dutch Bros set to open new LA County location by late December",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjY5S0JpMGNsT1JzdE9DU0VSUnp2NlBEMjlsRkw2Z2tvc2c1eG5OZ2ZLbE1hdGt1MTNZTk04aTdrTVlOc3B6Rk9fNENrY052aS05cElUT1R4ZmlnT0dWaWRtSTRid05PRU9sOFlTR1BOSUY3X1hVVHlEbndHME5OYlRMbWItWjA5Q1Z2MVFDekhTWTBsNUN1bGhfcFhDTzl5eGlHNGd3?oc=5",
+    "publisher": "Orange County Register",
+    "published": "2026-11-23T21:57+00:00",
+    "source": "Google News"
    }
   ],
   "DRI": [
+   {
+    "title": "Olive Garden Turned Its Beloved Breadsticks Into Dessert",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHlhS2lqWEY5UHEwOWVvYWNzZHBFQnJ5RmhuZHJQM1IwczljSDNJcmduVFBMRGlzMWdaUmt5czY4MWhIOXMzY3k3N3lmc042TEVPT3JiUkxuNFkwNkQxcVdqMzJhS1hWV004cXdyNkE1MXBQY05TclhqeFpuNFpLeUM5S0E?oc=5",
+    "publisher": "Food Network",
+    "published": "2026-12-03T20:50+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "How Many Shares of Starbucks, McDonald’s or Darden Pay $1,000 a Month in Dividends?",
+    "url": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T20:20+00:00",
+    "source": "Yahoo Finance"
+   },
    {
     "title": "Deutsche Bank maintains Darden Restaurants at Buy, raises price target to $257 from $245",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZzlaeTA4Z2FOajN3c0lvN3N1X3h3NE1MMHo5ekxLeTU1Ry1LVmd5eS1EWjNjeU5uM3hZVktKUG5jNzdsWnVUOVZZY1NXanJyQ3ZUN3pOQnEwLUdqSnFDdHhRY2JQRDl6SWRFQXo5R0JWaUpVdTF2MzEzM0pSV2xRUjk0azJyLWxJRE9fRnhDX2poSFQ2SHctbldaYWVmUDd1ZG1oSnJyYTAyVndMcEstbmd0Y0kzRlNyT0Q5RWNXVmJ2cUNnX1hyV0VGcGtPbU01UWhjZHc4Rm9fX3JNaktmeQ?oc=5",
@@ -2161,10 +2175,10 @@
     "source": "Google News"
    },
    {
-    "title": "Darden Restaurants stock hits all-time high at 244.53 USD",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeDdmcnF2cXdLb2Z5VS1DcnJBb2xXWVRRNjhpT0cyOWFIVnZ3QUlnUXlqanFOeEZDcXZzQlprQTczV3RsTUNYbVNNTHhUOVduTjlxNmFIYlBtVzROelZUUVdiREJpYmJreS1vX19mNnE4VkJKdkV1cjhNTW9oNVkzbmVqVVlPejZsRWFyUmRPandwVVBMRWVCTmc1OC1iY1E4MDBqQjdXNlRTU3lEdG9nN0xR?oc=5",
-    "publisher": "Investing.com",
-    "published": "2026-12-03T00:06+00:00",
+    "title": "Darden Restaurants stock hits all-time high at 244.53 USD By Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazloQkVTODZsaDlfdDN1TGx1RUxOb2FSdWF0bDVGN3hkdUlJMnJzV2pKVUJ2RjdvSy1rVjRxTlNlU3Zyb1loVXJORUR4Z3RhNS1EUnNUdWFDY2RqdmNYSkJmM1JQWTNGY1haNDg5Q0JvMXdRRmNSbUhyeGlTUlJoVGNzcmpfY2dmN0U1TDNsOTQ1RDd2Q1AtYjZqV1R2RDhQVXlwdEI5MnJNcVFpdmZSQXY3R2cxQWs?oc=5",
+    "publisher": "Investing.com Australia",
+    "published": "2026-12-02T19:18+00:00",
     "source": "Google News"
    },
    {
@@ -2257,20 +2271,6 @@
     "publisher": "StreetInsider",
     "published": "2026-12-01T21:10+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "DARDEN RESTAURANTS, INC. ANNOUNCES NEW BOARD MEMBER",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaEN0VlA3dVFZR2xPSnBWV3J5RnlJQ0tnVkl4bmhtNmdGSFIxWVpuOS1sRjU1WVZkUE1jV1d2YzQzRTlmdGlqNnRhc3pfYndyam9LdkVYMkF4RndZX1otSUp4b0R4V2dsdHQ2bTJGeVhJMUg1ZnltTy1meDJfazF6eWxCOFN4Z2NzVkpDZ0JKckQ?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-01T21:05+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Darden Restaurants, Inc. (DRI) Adds Donny Lau to Board, Expanding It to 10 Members",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRlpsNlR5T0pQZHVtQ3hSWTlTVnpna3pqVmI2STkwTEtUbkEtR252SmhKUVRjc0VhZ0c3WmJaVjZSNHVWTWhUYnpfcXVtZ3N0WGw3OUItbVFvMHhsbTlnR3BLNWR3Ykl1NWpkUmlLTmhDU2xLN3R1bHpvelNPcGxTNUt2WGVKTndVLU1yQ3N5OUlMRXpneUh6N2RTRnJqNDRndEd1X1NpcnhWQnhaS0FaUmczWXh3cnZnUm9mY2kzZk1DSEpwWXFyV0JfMGZNTmZOalU5UWlB?oc=5",
-    "publisher": "TradingView",
-    "published": "2026-12-01T21:05+00:00",
-    "source": "Google News"
    }
   ],
   "TXRH": [
@@ -2289,31 +2289,10 @@
     "source": "Google News"
    },
    {
-    "title": "Trump’s new ‘America First’ menu law hits Texas Roadhouse, Olive Garden and more - with threat of $5,000 fines",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KMk5tY0FBNzZhT1F6VnkwUWExVWxrSnRydE9iXy1lRlRweEJxRUw1T09uVmJWOFR3QW1IckRYdVp0WDBvdjRhSW1qSm1RcGdTUGJ5b09zRkl5NUc0dncxMDVGQW9uV21aT0dKcE9zR0pUc1lzVTNtbi1yTXBYelU?oc=5",
-    "publisher": "The Sun",
-    "published": "2026-12-03T13:39+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "We Finally Know Which Is Better: Texas Roadhouse Or Outback",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVm51a3ItUS1KNndCQkMwZ1ZpYmhYOHZwS1BfNm9LV2czNnNyR3hERjZkcGpEZHI5NFhjMTg3NUpMWFZGdVZUX3VveldjUFJHUjk5cDcwX3UwTDV1VzhHNEQwbUVtTWJpWGNhNkFkcG9JYklLdVNFQS1hbkxOazFrT0JJSlRuZ3hXNFA5WHhLUDR2NWM?oc=5",
     "publisher": "Yahoo",
     "published": "2026-12-03T13:30+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Texas Roadhouse opens its new home in Robinsons Mall Antipolo, its 26th branch",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0pONFhTSElFa1ljVmtmREIwN3NNeU8wSlBHd1pSZldYZnJhS3d1MGlvZkdfY3dacTg4LTlHRXEyOXExV0ZVdUJFMGlkdF9WZkQzcWtXXy05MkJzOHo0SHlPWm5KWTdMdzlUczdiT2VwNUFlQmJydFJEcWF1Qy1JUnNOcG5VeFIyMW16MExvNXAyQjFDQnRyREU3TExucTNZTms5RXY1eUJYMU5INXEybVRDODVwVHZBa09J0gHAAUFVX3lxTE9jMnV2MHJSRnpQTGRidFA4UDFMNFFSemQzS3hFRGphUXY3M0wtbXRNRXVyaUxrLUpsWkkteGpSZmpxUWdCUVdvd0hsTEZLMG9Ud1Y2NW9DWks0ODZqSVNtTjNUQmVyLWw0OGdQczYzVmZCSHRySlZVaHFhZXRPTTEySzJoUGd3RDJlaTVOYVFCYm1GOVQwZTN2R2EtUG5YbWhMNzMtS0RqSG8tVG1QLWNlM2ozTWt1V0pxTlBWVzFjMg?oc=5",
-    "publisher": "Inquirer.net",
-    "published": "2026-12-03T13:17+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "5 Restaurant Chains With the Best Chicken-Fried Steak & Mashed Potatoes, According to Chefs",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWTI1dEpLYW05LWtXemlTWHR3OVRCbDdDaG5FMmtYdEcxZ1hEOTJtc28yeHRKd2lDUUJsdU5vWFR3ZVdLS2lRX3dyRG5xcUNVY1BlME9TUmQ4SDdQaWJFMU9XblZIb2plNTh2QWdjOUVNRW1Bb3k1d2MyU2hOQkpTUDEtclFuSVctVVlJ?oc=5",
-    "publisher": "Eat This Not That",
-    "published": "2026-12-03T12:34+00:00",
     "source": "Google News"
    },
    {
@@ -2324,24 +2303,10 @@
     "source": "Google News"
    },
    {
-    "title": "Texas Roadhouse, Inc. (TXRH) Stock Forecasts",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalBFSG9UbTF0NEpvZldZTEZRWEhVa1l3VWVBMUljaXR4S0w3TnB6MXlZdXVDaFViaTJYR1BmVjBnRGhKY1pidXd5ZC1yUUk2TE41Q2ZJMWNXOVhnQk5nSjdVUXpjbG5weTl2WEFuTDZZbTFRX3ROcW5aN2cxdHVSUU5fVjJWRDJ4Zm9QMXFZaw?oc=5",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-02T18:58+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Texas Roadhouse and Applebee's forced to comply with $15 'cash minimum' rule starting January 1",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KNElfSUhSS0ZzbmlpSVJ2WGk1aHdMMnF2YUhlNU9KZUZYSnhnR1d3eUVGZTZiLU1WZEd3bXdDdXd3WWQ2UHBpYkU3eExFc1pYQ2RlcWhnWEVfZUJXQzl1aUU1NVRqTU9vaGNsRzNsaHNxNzB1VlE?oc=5",
-    "publisher": "The Sun",
-    "published": "2026-12-02T16:25+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Texas Roadhouse diners asked to pay extra at certain locations as it partners with cops this December",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wRVZTeHdzVXpETnlfZHJfa19SQUVsMkFiTHdkck9GcjZPUkRQVUhKcDIzYkdqb2k2azNpQWxiWTNoTTZWbGdlUUtUU2RjODBoV0J3RG5DM2M5aUtTU200OW5tVGFrTDdnYlZmZW1lUGVGNkJ3ZW15ZHRRWnY?oc=5",
-    "publisher": "The Sun",
-    "published": "2026-12-02T12:53+00:00",
+    "title": "Texas Roadhouse Inc (ROW.HM) interactive stock chart",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83ZWNoaDdTcThsTllXc2JPbi1yVVlzXzhfTU1id1hibmdWZjRTQU83VXdQdDdEaGhocDNEYlUwZ2h1OFg0MmRDUFhNTnJyeUR0QTlZMkdSdGlpdDI4?oc=5",
+    "publisher": "Yahoo Finance UK",
+    "published": "2026-12-02T07:21+00:00",
     "source": "Google News"
    },
    {
@@ -2366,17 +2331,24 @@
     "source": "Google News"
    },
    {
+    "title": "Make the Holidays Extra Tasty with Texas Roadhouse – KOLR",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2hTMEFLaXR4WE9BNkU1X243RjNRODFiSkltM3RKQ19tVzhwTnZaM2NIZGlhVnpUV1RaSm4tdVJDclZqUDFTWUFsWEZja056WEluQ0xmY1ozQ2UyQWhhZkJUQnY0amh3OU15VHE2SEZIX0JHdGhrZ1dlWFdrUVFfb195R18tS1FoR2NSMEliVVF0YjBULXhhRmpB?oc=5",
+    "publisher": "OzarksFirst.com",
+    "published": "2026-12-01T15:29+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Texas Roadhouse Needs To Raise Prices In 2027 Without Losing Customers (NASDAQ:TXRH)",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVZkcmFnQ2owbGYtRVdZbF9RTnhwVWNKZHVfblNXQVVYcW40cklldEdsOXlDLV92VVNNa2gtSGtwOW1WVVBFd3Fkd1NYYjZlOHV1N1Fia05wVkZ1alZfaGNtME9ObExsWW5BaU9WV0dnXzBFZkM4U05MZEI2cmNBb1Nqbk80Z2YtTmRGb0NadGtSYjQ5WDJxenpYa3JBaUhhYjNFTHJPX2VFaWJKTm1pbQ?oc=5",
+    "publisher": "Seeking Alpha",
+    "published": "2026-12-01T08:16+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Family seeks answers after hit-and-run kills Murrells Inlet matriarch on U.S. 17",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1BBTmkxV3RReWhzZ0ViNGd2cUtWRVNtLWtjTTBfZWZwOGZTWnF1bS0xV3pOdFNaeVVIdEtrSktSa3JSSzhBMlNmYUlPWFoxMTZjTmF1ZDFPVkJPMmRmQUpUTFJXemlNeDFGM0FQLVJJa1RYRkE1Yi1MU2d6Q2tvNEpNZVN5eTh4RUFCcHIwOEQ4Qlk0TmVFNmFBelEzX1E1UlpkdXNGQmlaZw?oc=5",
     "publisher": "WPDE",
     "published": "2026-12-01T04:05+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Man pleading guilty after escaping off-duty officer moments before deadly Texas Roadhouse shooting",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdkxIR0pKMng5WWo5a2pkV1ZxMnF2X2k3VmNSTXBZZTI3OVFBZ1ZmMEFqek5tR0VZWEdidXlNSi1GajFxWHFRYWVaSXdZVGlIQ3Y0ejVRVGJaNUdkWHlmVXJJYkhlZ0lhaDlaOGVVQVExQ29raG93UFdJMmVvcS10THZkbG92Z0xDVW5IREk5YVFsUkNrV0RQMjlmaFlGRzU1c3BsdThIOEgtZnh3LUUycjh4ZC00dWJ3ck5BLVFkNV9LV19XcU1DSVozaGswUEctTmZMY1B1V0E4aU03N1V6azl6czRUUzdCMFJaVVBzZDVuOWN3Y3pBckRGZ0FRN0dKc3c?oc=5",
-    "publisher": "WTHR",
-    "published": "2026-12-01T01:47+00:00",
     "source": "Google News"
    },
    {
@@ -2387,10 +2359,10 @@
     "source": "Google News"
    },
    {
-    "title": "Texas Roadhouse confirms plans to shut down all 750 locations in 24-hour closure",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDRtOGFxMW0tbmlFVXpmNnFGUjJKWmlRRlBMejZkRmFPbWI5UFhiR3Y2bjNxVzgySTVTLUFrd1FZTVRac1hvajBvRU1xdFZRbE5GMGFoTldpbUhGaXBWT2xoYlY2WjloQXdURXB5VjlGZGduUGRQRHZLZnFYVUhCVjFvTy1uQkVK?oc=5",
-    "publisher": "The Sun",
-    "published": "2026-11-30T19:19+00:00",
+    "title": "Longhorn Vs Texas Roadhouse: Which Steakhouse's Mac And Cheese Has The Most Protein?",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkNzXzZxRlRiN3RBVXJYdUdjbGU2NnJ0djdsZmpKaUFPRTNsajlZMG5SeHRTdEZxcWdUNTBOWXZVbFFuNE9BTHBvQkE2VEN5Y3ItdnlvOXlWc2VyUzZDYWRSSGM4TnhybTFDWktjSC1xcDNyeWcxbmVnajZpZktMNmE1S0d4ZDVTQ2trWFhGQWlaanAyYnJ1TW53?oc=5",
+    "publisher": "Chowhound",
+    "published": "2026-11-30T23:25+00:00",
     "source": "Google News"
    },
    {
@@ -2408,10 +2380,38 @@
     "source": "Google News"
    },
    {
+    "title": "Turn Texas Roadhouse Prime Rib Into A Craveable Sandwich For No Extra Cost Using One Trick",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXZjMEFlX1RoUmRCd3l4NWYwQ0JaWDQ3enljaFVaTXJNMmxTWF8wYVJTRnJSR21VN29KUUxORHlvd0JvNkE2UGhCNHp0M3RNRi13cmZTRHVfN1NJQml4SWQ3enhRdmFpV2xlVThydExjRFM4YU9lcVJYR0hGZWljWmhmdmFOS0NpZGxCcm80UlVxcWpldGc?oc=5",
+    "publisher": "Chowhound",
+    "published": "2026-11-29T18:35+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Texas Roadhouse vs LongHorn Steakhouse: Which Has the Better Country-Fried Steak, According to Diners",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX19oOW1WM2VzRlpZN3dmd1ZHU1RjZHhnNF93dy02Qkt1ck04SVprOEFWOEpkam50MlBqLWpZbEptNm45X1dwRUh1S0dOeEIwRzlpQWdxYjdJdzdWQWpnRkJSZWcyN2hhTVljLWlMeVFGQXhhZjlfN24zWm1DSEN4bGlQaVBOMEFrY2VZ?oc=5",
     "publisher": "Eat This Not That",
     "published": "2026-11-29T11:46+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Give Your Texas Roadhouse Baked Potato 10x The Flavor And Ask For This Butter",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbTE5Ym43RWNEVXNSSVRKZm9QM0JVMU1iMTJCQ0dES1ctQ2FHZzBPaWNBVlJmYk81MTNtRVFid1JYZ1dOWE1zZnJCaUloYXFfMWdZa2JXV1JkZ2VhYUZoR0lBTDZFUGlqQW85Z2gyNDBCaExHRTgtTThqLWxoQU5pUy1EQU9LOHE1M1NDaw?oc=5",
+    "publisher": "Daily Meal",
+    "published": "2026-11-28T23:39+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "The Menu Item Customers Say Makes Them Choose Texas Roadhouse Over Longhorn Steakhouse",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek1VNV9faTgyOGdoczFXbl9oTGRfSEtucUI4TWkzTjdlNExkZk84YklWcC1HaXpXeE02dGh0YnpBa3dzUE8waV8ybkZ6d1RwS1FWZHRGX1pUMGdDdUlGM3daaEQ0emtFMmp5TFZWclktQUFuNHBmcG5md3IyVGt5QV9PQ1VBeU5zdEt6aWdQUHJGM1pEdmxKeEtwWFc2MHZ3VG5zcA?oc=5",
+    "publisher": "Chowhound",
+    "published": "2026-11-28T12:05+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "7 Best Texas Roadhouse Orders, According to Chefs",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZ0czWmRsb2R6T1g3RGpzMkJ6eW1ld29NT2cyU0hha2c4UzFIS2Z3akUxbGhWVHRhWXFiTTYzbjEzV0l3LVA5MjZKMEk0SWVJY1JvRUxHdWZfS09fNmc3M1FMNzM4c1BNN0E?oc=5",
+    "publisher": "Eat This Not That",
+    "published": "2026-11-28T12:01+00:00",
     "source": "Google News"
    }
   ],
@@ -2701,6 +2701,20 @@
   ],
   "CBRL": [
    {
+    "title": "15 Charming Christmas Gifts You Can Find At Cracker Barrel For Less Than $25",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnJDVEdFUUhxa0M0WUZvRDdCYlYxS3hZbHkweDNqQ1RYdjB4aWZvbkRDV19Lc3ljaloxS0phMmxyRE9jMjZxc3J3N2VxVmJSeGdvTENCSUhUbHhkRFBEaTBCeGFWRE5DRjBZN0tnOTFub0I4a08zdkhzV2RMd215YjZmcWRuUVo1NjVKdA?oc=5",
+    "publisher": "Southern Living",
+    "published": "2026-12-03T20:52+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Citigroup maintains Cracker Barrel Old at Sell, raises price target to $52 from $46",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPazN0Yzk1SFozcUk2Wms4aC1qLUIzcEV1ZGQ3c0Rjazd3SHMzeURtX0ZsaU8tMHFtN0RxcUJ1X3BNdUpMcm5oaGhHZW5hV0hGbnFnVzBEYnNhYnZ6NW9IUDhSV2h5eW9MVkVZSWpUTnlLbVhzUHBDZWRScTZwWjBVVE91RjAzUE5Kb29Ub3V4a25NdnBYVzZBblhibGVqdGlsOEQxYzVHTVdSWXJkbHJhb05sclhfM2otOE9vaDV3VHdHWGs2bVRoeDh6aThhOWY1RXZRVi11RHcyQQ?oc=5",
+    "publisher": "TradingView",
+    "published": "2026-12-03T20:15+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Cracker Barrel: Learning From A Losing Call (Rating Upgrade) (NASDAQ:CBRL)",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOREd3RnFuLTVXSTR0Zy0tT0JodTFqV2Z4c05mdVlkZ0Y2YVpRMzFaLTk5bldGdW1fLWRWU3FUUzBpWWV6OTFPX1MxX1dKaXllU2lJTUQyZkRiOGhveWppUnpWdE9fWHBXR1MxYVRwMnNvLU9VYWM2LTlMYW1tYm9CNGpWUFFPZ1IzRHoxY3BYOW0tUFRSZDlYNmNZLWRiTTg?oc=5",
     "publisher": "Seeking Alpha",
@@ -2715,17 +2729,10 @@
     "source": "Google News"
    },
    {
-    "title": "Wells Fargo & Company Issues Positive Forecast for Cracker Barrel Old Country Store (NASDAQ:CBRL) Stock Price",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQM3ZoZEJwNnNWaUpCZkwzWjI3UDFYUm81MjZZWXFGcmRrNU1DbkxhM1QwdGJjelFBNy0xUEFGRVc3a1diQVVFTkt1X21ZaEFkVmZ1RE1uZGhveXNYd1NQcTBpakNhUmlzWVdUMlJzNnRJREFXR0oyU3JpY3MtUlZDYnB3TnZITVdqY0JGQTB4SGdadmg3RzJyLVRFb05sbVJ6ZTAxMFFjWHpKTjZucWVuSnJJbXlrSFNVV0FBZWhaZWk3NllZQnQ3UXNSXzllMEZ5T05od2FUdm04QlNEUlJ4RVQyclY2WjRpVnRyLUM4ampJWWdTcG43bXBjVQ?oc=5",
-    "publisher": "MarketBeat",
-    "published": "2026-12-03T15:30+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel Beat Earnings Estimates, But One Number Should Concern Investors",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRzQ3Ri1rY1VPallxLVl0MzdMVzhTNFpQLWQ4cm90M0FJV2cydjVtVzBoWGF5TlJCTHhpWFJlOUYwWmM0bUNFN1o3XzduTEJQcm16eUhaR09xWGlCLW9Od2tuV1g0elcwaFhycEg4NHg1OHdqYjRrMG1tTHZxbmxZOUV2VjU1Z0RQdTltMkxvRHVIOGh3MTRmUFgxVmVCQzhNaFkwYTYyLWJjREM3X043UXlMb2QtQQ?oc=5",
-    "publisher": "MarketBeat",
-    "published": "2026-12-03T13:48+00:00",
+    "title": "Wells Fargo maintains Cracker Barrel Old at Overweight, raises price target to $85 from $60",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQXFlaWR2VUFOSWdzNUszTTh4aWdPd20zRnE2dkFJemw0MGhNdDlXNDlkVHFjbXdVejdlTk5rM1E5UXZKVWtOZ3NpTlR4eHFpZVBxT0czNWZvZmowZHpfMUh1V3ZVOWhrTVJyT1VHODhLTVNEdWN3NWU4aEw3dW1KNFRISmEtanROMHlSZHFiVE5nUHNYTlktNDNOcm9oYzZyX0ktMlJHb1dlbDk4Q0otdjdtNlBqSHFkNVlWcFVXNTBaNFV6NEhHSDRlQXlVTElvdFhzVTMyX1JEZ2pfRXE3ZUE5aEk?oc=5",
+    "publisher": "TradingView",
+    "published": "2026-12-03T15:06+00:00",
     "source": "Google News"
    },
    {
@@ -2736,10 +2743,17 @@
     "source": "Google News"
    },
    {
-    "title": "Cracker Barrel price target raised to $85 from $60 at Wells Fargo",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWk1CU00tcTNqbEw4eWxrLVN5WFFCVS11N0RIMFhmYlZiT21ROGZhMlVxeEVkNWVVQ29vRXE4ZUFjaTdoeElQR1RTTWtwd0ZMdFROeURWTG8yNnprdlRYLWNQZU5lbmFfQV9nN1VheXBXNkVCemcxeU92dXJ0RkJ5WXVmMEE2U0w0cjJvZ3BoWFhPUXNjRDMzcmw0bjhlX19ON3BZcy1qX3BWU0dEYTN1SzdBcw?oc=5",
-    "publisher": "TipRanks",
-    "published": "2026-12-03T11:40+00:00",
+    "title": "Why Cracker Barrel Old Country Store (NASDAQ:CBRL) Is in Focus After Raising Its Outlook on a Strong Start",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTENJQkQ4WnRmOVltcTItcHJlZkVWSjN0bFhydElLUWJwS0tsbXdNMVQxTFVBVFlrNzZ1QTM3NlJZc0JFLWNNb2FhN1JsRWR4MkNvS1lGMW5SV2l6MFFpTlg4OXdlYUFpcGFXRlJNRmVSQlBkaFI4ZWhUTzZDbmIxbmw2VUFnTE5WejdzeVpPTDFJdWdKWnBGNEFIRWNnUnE4WDRzdWRySy1GMEFTU3VGZXFtak4tcG9ZeEVaS1h6RTBsM2tZaXdiT25YaFdrTmZOZEZz?oc=5",
+    "publisher": "kalkine.com",
+    "published": "2026-12-03T11:58+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "9 Cracker Barrel Decorations That Look Like They Came From an Old Country Store",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oeUFweFYzc3ZhY3lmNlFnMExBRTBLRUthQmU0N0YzazBpS0t5anNTX2ozejduZFNEXzdyekVReXh1dWlVVE1ZQklMWkwwODRmZkxfTF9hUzY5cEVXTUNfbmhXdXFkWm5uMnNWczNIZG9tQVRtOEZ3am1FdjU?oc=5",
+    "publisher": "bestlifeonline.com",
+    "published": "2026-12-03T11:03+00:00",
     "source": "Google News"
    },
    {
@@ -2750,20 +2764,6 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "How Did Cracker Barrel (NASDAQ:CBRL) Move to a $12.1 Million Profit and Raise Its Fiscal 2027 Outlook?",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUlZENEFmMDFoQTRUcy04LWVaZkhoUkVoZ3ZVTTNJNDd0a2dnUWpiV1lCejJXU0Y5WWktNVJUQ3IzalJHQTR3dGFUQ0hPSTdBUjZwNi03WnY2aExCNHh5Z2hVT0NBNzVreElZeGViVHlLNWdlbThEUW1VTnRvd1F6aGNmLThtTW8wUTYyb2ZZNGRvUHdFNzhlLUJRMlpuakVvY2FRdmJEZE93RDJRZnk1NEJpam9kOTNqZzhWRk9XNVlOc0RPTU9RNGkwSW9wdw?oc=5",
-    "publisher": "Kalkine",
-    "published": "2026-12-03T05:50+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel Earnings Call Signals Stronger Growth Ahead",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWlMWGV1eGV1QVdiZ28zaUZueFRoanUzRXVxdzhrdTFLc052UVIwX2NZYUk2My1xRG9XYnNVNUcwbjl2OW5OZFhrQmF5NS1SdXJvamFZd2JXTUF1QjItdjFNR0swSlBrbkpvNUlxQzd6QTdZVUl2UUpyUnpPTHZIa0xLbHdxZnpLandQUWYzRFlaN0wycTc4RlFtMzN3Sm1LVXh2YXFWeDZzWElwWWNr?oc=5",
-    "publisher": "TipRanks",
-    "published": "2026-12-03T00:19+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Cracker Barrel Old Country Store Q1 2027: $0.60 EPS Tops Estimates — Deep Dive",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjg1OHI2LXdKOXpfU1d2bGE1SHROVF82ZDJsVi1VQ2pmRGdKMzJtclZhR2l0RjlZYXNURWZUNDdBUVQ3UTNpVEdRdTM4WWx3aGRnVzNNR3JRdEwxWEtMN1NlZTM1UVVXUTNlRkJuS3ctNklIc1BRZGlyQUFYUkZMY0VyeFBsaWpYTXJxa0FRMjB0dm5zTWFnSkt2c211b0RoLTBHdHN4b9IBpwFBVV95cUxOMjg1OHI2LXdKOXpfU1d2bGE1SHROVF82ZDJsVi1VQ2pmRGdKMzJtclZhR2l0RjlZYXNURWZUNDdBUVQ3UTNpVEdRdTM4WWx3aGRnVzNNR3JRdEwxWEtMN1NlZTM1UVVXUTNlRkJuS3ctNklIc1BRZGlyQUFYUkZMY0VyeFBsaWpYTXJxa0FRMjB0dm5zTWFnSkt2c211b0RoLTBHdHN4bw?oc=5",
     "publisher": "AlphaStreet",
@@ -2771,17 +2771,10 @@
     "source": "Google News"
    },
    {
-    "title": "Cracker Barrel Old Country Store, Inc. (NASDAQ:CBRL) Announces Quarterly Dividend of $0.25",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdGQ5UkFwdVdOQTh0TTY5dGgtQTllUkRVVXRXQ0xKajcxQW51MHlZWnhobG5yOUNWaXZwenBVVmNqZ1I0aEVEczQyNGpXSU9BY0VwMGIwQ2t4TWMxT0dmUUJZSjJDZkx6azNXYU9ZSXN0TmgxTkstX0lOMTFiZ2dSVnRCUXF6eWptR3VJU3k4cmZQaXozTW1JWHpzYWtIRkdFQ2w2ZW1qa3RVT3VSVlFDTWtwQ19acjRJUE1JWFE4c1hKZVdDUmg5UXdEclRPMGlzbnBEUjdZby1Fd19nU0dONQ?oc=5",
-    "publisher": "MarketBeat",
-    "published": "2026-12-02T23:36+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel’s Christmas Menu Is Here, and the Whole Feast Starts at $114.99",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zOEFoWnhEZnBtMzhGS2p4dkp5S2hjUE5hVkR5UjUwVng3RGR5RFVUaXU0aE9FRFBadGxFQWVfQk5nOGlQWkd6LXZKeTQtTS1YcVo0T1M4alpHbm81ZWk0R3dQYTNOOXV4aDJsUnhpSQ?oc=5",
-    "publisher": "Totally The Bomb",
-    "published": "2026-12-02T22:43+00:00",
+    "title": "Cracker Barrel Old Country Store, Inc.: 12-Monats-Kursziel auf $57,29 angehoben, Abwärtspotenzial von 25%",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PWGt0UkVSc3BIbUVVYWY3UUthQ1NiQ21MaW5XeWNXR3dLNVRBa0oxMEdiVmhSS2xqOXFFbjlzbldrZm1iWEdJRkVpN2xzVFlZRmliMWhVU09ldFp3V2Y5OEN0eFFuX2czdXhDTjd3?oc=5",
+    "publisher": "TradingView",
+    "published": "2026-12-02T22:20+00:00",
     "source": "Google News"
    },
    {
@@ -2838,6 +2831,13 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWwxR1pLLWxLYzZJVWJmaVNBWmRrZWZ2SHk1SWRXeTlUbFJqczZGZ2xIckJIbFNWcEhjcl9kYW9EWEhIaE5XamlqRXg0QVl5OGhVLXRJeUd4UUw5TlIySG5UM3laTUpXVE9ibHBmdE1nNWk0ZjNtb2RvY3ZYY19RakFjdk9GaUpUSkRwYjlZOEFkemlrN0txaTZJLXBSX3IwTFdfQURpenpiLUhFd1gzaERnTVI?oc=5",
     "publisher": "Nation’s Restaurant News",
     "published": "2026-12-02T17:51+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Cracker Barrel Old Country Store, Inc. Q1 2027 Earnings Call Summary",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbVVxTW5FMmRZWENoWHYzLXZVSXBhXzRFbXJMNXUyQkdGWnpNYVlGcVdwUjFzNkg3MmxlWkptVWl2RWFEanhxQ19FVUZpZG0zanBUSktRRlN3ZE1vZUlXSmNRTXRvZHE4Tk5NNjdLeVljZEJtYjU3eXI2ZjFrbkxrNTh6QTMtSDRuRWp5VEFNYmk2UXktWjVTVEl0dDVndw?oc=5",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T17:49+00:00",
     "source": "Google News"
    }
   ],
@@ -2956,8 +2956,8 @@
    },
    {
     "title": "I Love Outback Steakhouse, but I'll Never Eat These 6 Items Again",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZlZ6V1pSck8xdU5KZ3RTWW85OUloLUNuS2ZsSUpLaVlEOWljYm11c2FzNmIwNlUwOEdNYzBxRHFqektTSGtpX2pzeWZjOFNxRmFRdkFnWFZvN2xkUVNxNEE4OGktSkFmVUl4cVZWY0FEV2EtM01GZ2dqNjVNTWRTSlI5UQ?oc=5",
-    "publisher": "AOL.com",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLc0Nkd25oZnNzU2xrZjVQdXpUOEg0aDNabjItRlA1ckpTMmdYVFk0Unc4akJkNjJTR0kyNGpONGdGWUhXcUxHWU5nNVpMRk1KVDU5NHdNYS0wb1pja0w3RWxDbGNCb1lhRnQtbEp4QTlpUQ?oc=5",
+    "publisher": "FinanceBuzz",
     "published": "2026-11-20T08:00+00:00",
     "source": "Google News"
    },
@@ -2985,6 +2985,34 @@
   ],
   "DIN": [
    {
+    "title": "Former IHOP University President David Sliker’s record under fire after pastoral installation",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzJ6eTVXbkJFdHJNcEJ4Z3BRbklRVk9JU0t4OFdPM2lvZXJibHVlcDFFdWdSZnUyTHFNYUVGaU1FNDkxQlVuNDFpNDZlcWdHdzVEQ0c0eVRSb3RQWXR3bm5lT01Lbm5ld3FiNWwwdXVRZnBlMGtrR0NvekZIazZmQjhVWjZWVHlkc0pGVjhqSy1wd3N6VTdZcUJRNmFLbFE?oc=5",
+    "publisher": "Christian Post",
+    "published": "2026-12-03T21:12+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Leading Applebee’s franchisee acquires 20 new restaurants with a Mexican twist",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNajI5S3pTUURscTJMVHlveUVJVlE5NWxHRnFEOEd4NHJJMFd5eVBwd0xnZWhxRXVBOGlKcXhfcEwxdlVSZlpFRXNORkh2STl0cVg5c3k3S2RqSE9XM2QtUTZhMm9wSjJnOUpuNWlFNlN2MF8tQkxWeFJRbFVQeGFZZDRXMA?oc=5",
+    "publisher": "The Sun",
+    "published": "2026-12-03T20:24+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "What happened with this Applebee's spinach dip order?",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGVhWE1SSlBsVjYxOGxmY0pzbU16Q0pkRkpFX3lSUmJiYXFoZ2I2UzkzZWFyeXNBZEZZTmZRMDZncnBNMHNxZnQ5OV9RNm13MG84UzA2VUpwME1URmtNNG14MUxkVmJGTi1RbUEwdWNuRzVCTHNhMTRORFRPdmhFdm4zcGxheDdMQTI2bnVwVHVBSU43XzNQblQ0QVRjTDFNdjQyenNLMGgweEZvbzdhdGlWbUJuUkFxZk5nQkZzeXMxbHE2aGhvblZ3TU9aYTdkb25rVWVMR1ZCQW1iczVCLW1qejlOQ3hPMHVpUHFmODM4eGNmWldVdmFLOXI?oc=5",
+    "publisher": "The Mary Sue",
+    "published": "2026-12-03T17:00+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "IHOP workers complain of reduced hours and late salaries",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVlqOHJfQ3E3ME45aUZqQWlnU2tmUmFNUHdSV3FyVTVOS2twUUNLa3VwLUpmYnFGMjVEbFotUmdkTnE3Ylp6TGdTQ1RWUFRZcjZrOTJDaThvdUZxcDRHM3hjYkV4MzhBNG9wcmpfaFZYc2RvMl9VYjBiUzljTGFZbDJoaXRaLWhBY3RicFl4M2pFUFdMME5fRmFPLVNFNHpFTkdB?oc=5",
+    "publisher": "Tribune 242",
+    "published": "2026-12-03T15:34+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Central Pa. Applebee’s operator acquires 20 Qdoba restaurants",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMFpaMjhjaGpmU2phWTRwN2ZtUTY5SVVMTUtWbGEtWWozUGp4aDJ6UUhwQnVvaG1ZTHJNLVZSd2RnUEZwSGVlSjF2MjlCM1NCbk0wMkRHU2dyS1VZNGZyNUQ5amJpempzQlJMVnkxQmxQZV85LXNidVd6Y1V4RTlwVEg0YjI5ckZrWDl0dk9QbkcteHNqbUVWb2U2UzZicGdsb3hESA?oc=5",
     "publisher": "PennLive.com",
@@ -2992,25 +3020,32 @@
     "source": "Google News"
    },
    {
-    "title": "Applebee’s and IHOP Parent Faces Investors After Rejecting a $39-a-Share Buyout Bid",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjRWMGRKdzBWWVBsQS14NWJyT0hoRWxFdkZvQ2gwOEZSUGp0dEk0bndNRklCYXdYZG01WF92a2N1RmIzbTNxc21KNE41Nl85czFtR19XQTktZU5EVWcyNlduUnZONzdCTGFKYld5OXVHVDZBT3VwdnRmVWgzZXVJaWpVU3gzMzFSMlhoclNzdHE0eVFnNGVNUjFTYjRSZnpZTktGalpOTzNsWW1Gam12Q1dkNV9iWmV1N0Jv?oc=5",
-    "publisher": "Pasadena Now",
-    "published": "2026-12-03T11:37+00:00",
+    "title": "Applebee’s Warns That a ‘Complimentary Meal Pass’ Offered to Diners Is Unauthorized",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSEl1SmxCSUZWWEZSQ29KWnF0NzV0OHhEZE1zSElnWVJSVktvSVprU1Qwd3UtSnROM3Z3YklxWm5RSjF3Ulc3bFBKMUVRLVJHb1ZrVUZiU1ExcWl2VnpmbjRaRmZXeE1Ka0pyNmx2eTZuc3lhSXBhVFgxM1BZOHl2eUFrN25nZjh5M1dYQUZWRUJWY1Eyek5WNlhkU2ZHeGlOakItNDkyaVF3ZElRNzd6MnBuSXhPeHNWT2h6cGQ5bmNiT25YYXhyUU9ubVRnTmIzYXlPbXVrT2pCOXFqQ3lPRA?oc=5",
+    "publisher": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-03T11:28+00:00",
     "source": "Google News"
    },
    {
-    "title": "Dine Brands Global, Inc. (DIN) Stock Price, News, Quote & History",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKRXVaUWVYWi1PMmVtYnRhOUoxM1Vkdk1WcE9aVWdLSjdRLXJIa054Z3Z5Z3JnYjZnQW93WERVM1lyNEpEUngyNFVKUnRfSWdV?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-02T22:11+00:00",
+    "title": "‘They Swept That Up Off the Floor’: South Carolina Woman Alleges Downright Disgusting Applebee’s Order",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN0hrd3lhazMzYlNqMjN3dm83RmhDQXNVdzM3MlduLWVXOXNzT1paUjduU3I5OEExNW9KOVhEdWwtTE9DNWRKb1BZam9BWnBFZHhpMUJBY0c1akYxQmQ4Y1hBZzFzSXJINUtLZDFvVmNaZllJeU5LRHlXQ1p1R2otUFMySlFoUGxST2FNcnU3NE5kMEdKWVY2X180dXR1WE16cW1sdUYzQ0hIcHpUY2NfT3ZZa0Z6WG15VXRYWDdyLUI0QQ?oc=5",
+    "publisher": "The Nerd Stash",
+    "published": "2026-12-03T08:00+00:00",
     "source": "Google News"
    },
    {
     "title": "Dine Brands Global, Inc. to Participate in Upcoming KeyBanc and Mizuho Investor Conferences in December",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dine-brands-global-inc-participate-213000314.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMktiRGtXMkZVR0FKYTJlblliZU1RTGl3XzJaeUxkZDJmS01DSGI2SkRvcGZXVWxDalpVVy1QYlh2UjZham41amhobDBETXNiUHBNeXFmWnN1RXhkR0RNWmZXblNEWVdXNldfU1lGUVpUTldkQ3N6dUxaQkZNMTUyV3A1clI3ZnplQkhUN2FXandVUlA2cXFVNzZXVWVqM2l1Ym1jMEdZZGYydTZzdjZsLU4wX0Q2ZnA0TVphN29JUTJOem45aUlPSmplVGZmTTlVVThCVHNtTVAzcDJ5QzBWXzl4dWw3b0JHcjFVLWd0aEE?oc=5",
+    "publisher": "Business Wire",
     "published": "2026-12-02T21:30+00:00",
-    "source": "Yahoo Finance"
+    "source": "Google News"
+   },
+   {
+    "title": "Oshkosh IHOP Closes, Parker John's Listed for Sale",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHlBLS0wTXBNR25hX3dhRnZ2VDJrZWpUcWppUmRSbmhXU1BkbE1UYnlLTUpzN1BfbVA2NnJkZmd1VDdUU1lNOW83Tnc3Q1JuY2F4aVE1RFdBMjZ1QV9BYWd6X0V5eEpuSlJ6NS1BMGdKRk1QeTFudXVNM2pMRU9Zamc4UVNUQ1FhY3NDVHV0dGdkYWxxQXpuRV9OM0lESEpHTzlZ?oc=5",
+    "publisher": "Wisevoter",
+    "published": "2026-12-02T20:59+00:00",
+    "source": "Google News"
    },
    {
     "title": "Which Oshkosh restaurants are saying goodbye this winter?",
@@ -3020,10 +3055,24 @@
     "source": "Google News"
    },
    {
+    "title": "Are IHOP, Parker John's and Gardina's closing in Oshkosh?",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU1ZjRF9SZGVpY001bjl2VnRhZ3FCbkF3S240WnpjeGVORkVIbmZlRExYSUVqU3hEWG85dFNLQ3Vmb044bmZMS3ZfU0tVdERkWEQ4ZFVhbHZveDR5QUpHOGxHZE4wNVpZQUVfREQxeDNkZjZCWVFMRV9PRmo5VEdFWFVpVmJyT2N6aVh1a1hhdDdpc0VHNno4M2hpb2VUd1JSMnlUSHZaOXFHOW9sYW1QWFJhME9jZ2Z4eUtfMzlOek1TWHVKX3JxckNSeW85RFdyVExTWXRB?oc=5",
+    "publisher": "Oshkosh Northwestern",
+    "published": "2026-12-02T17:59+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "IHOP to remain permanently closed, officials confirm",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWxIekk4aUcxSW1aTERZOElSdml2MmZaclQwcE5BanJVWGZMeExEZ2k0VkV6MDVYaUFHdV9FX2lpTy15cHN2OEROZ205Mm96SWd0RlhUY3hIdmZLVDRPVkF4bFJRcXFNZnBEZWRCVVg2OVlTVUlQczRPamRGN1RBWHIyM0dPRjN40gGcAUFVX3lxTE1tUHZrbjBDeW8zWGxJcnN4Y0x3S19aOW9uUkVmTjdlOGJjQ0RWMGo2UmhzRUY2NzRTM0pSRXdQWE1JX1JiQ01wNEJvR0xmQlVPdW8zU1NkZUo2VXphSDY5M01jcDlQVHlNdk9GUDhTb0QzUE5YMGxBVklncEZZcGl3MmJteUFjbUtPNTNVSFRlbW4wb1oyN25TZTlCeQ?oc=5",
     "publisher": "WTVA",
     "published": "2026-12-02T17:28+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Texas Roadhouse and Applebee's forced to comply with $15 'cash minimum' rule starting January 1",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KNElfSUhSS0ZzbmlpSVJ2WGk1aHdMMnF2YUhlNU9KZUZYSnhnR1d3eUVGZTZiLU1WZEd3bXdDdXd3WWQ2UHBpYkU3eExFc1pYQ2RlcWhnWEVfZUJXQzl1aUU1NVRqTU9vaGNsRzNsaHNxNzB1VlE?oc=5",
+    "publisher": "The Sun",
+    "published": "2026-12-02T16:25+00:00",
     "source": "Google News"
    },
    {
@@ -3041,17 +3090,31 @@
     "source": "Google News"
    },
    {
-    "title": "AppleHop: Applebees And IHOP Team Up For First Dual-branded Spot In North Dakota",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFpSWk1Td1E3UlE0TGNHS1JJRFJEZmVPX2c3ZkNObkU5ZWRuaGRnVzBpb184MGNmeWZFUXlSamM5RlFXWnNldE1FZzZBU0N3MDhxSjNtNUxSVzJWTERvZTZZS3lZZm1RZXdWWG1nQUpWeXJucDZWQmd1RXNEUkZWd3JMLURoZw?oc=5",
-    "publisher": "Super Talk 1270",
-    "published": "2026-12-01T22:27+00:00",
+    "title": "All About Comedian Nate Bargatze’s Wife, Laura Bargatze",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kQVROcTE4YzdTWFVaWElvV0NFRkI3N0VCVXM3TFF1ckxnOVI5R2lqYnhSdnQzYVk4MU9KN09ZczRFckU5ajl0TzNvbTZUNk1jN1FhdkVTQmRhSVpYQm51ZkRKLWd5UjFBbGJ5OEVnNTBEa3lXamc4?oc=5",
+    "publisher": "People.com",
+    "published": "2026-12-01T21:15+00:00",
     "source": "Google News"
    },
    {
-    "title": "New Dual-Branded Applebee's | IHOP Restaurant in Alexandria to Celebrate Grand Opening on Dec. 15",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYmt2b2ZJZjZuUE1xeWZLVWxpUjNKOGxvVUViTkx2RFM4T2E0aE1mY3NSbHFzeE1DQkNRNWhqYlJDLU5MTTBOaUR5TmQ0RTl2R1o5R2duclB6YWxBTkRJZEdKWVU1d0V6NmszUzE3cTlibVhFYmNCWG5adUdNd2hDeEJPZjdJenQwUXdoOEFUcGFaeXpyMDQwbU5qZExIelpfdUVid19JWnFPWGVPb0dFN21qb1RXU2c2WHloZWhGWWFVVy1LdGpTUm1PSTI2U0FqLUw0Z3pVNF9meGNjV0tlWnU4S3dJYWxpM2lHdDhjc0lndGRoY2lLVWtNQmJTOFlHTXc?oc=5",
-    "publisher": "klax-tv.com",
-    "published": "2026-12-01T19:17+00:00",
+    "title": "IHOP’s First Collectible Holiday Coffee Mug Went on Sale With Just 24 for Each Participating Restaurant",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaE5wRWwtcFlrSWczMGVXM2lnNGVHR191OERYcVhLSV9FalZ2MlZBVE83bkgwdEtKaTZ4UWtMUEN1Qmw4b0tCRHpvMnVlSktpZjdUc29OUHJJanVaUFdTUjJvSjBnQ25JMHFKb0JHc2poWGEwM3dNcGdKTjlSQ0hkREk4elc2UHpFZjZUNWNLaDJIVjlJOVhhYXAxVWtqWFlxcU9uU1hTZ0dSQm91WXgyVW9JaFVQTWx1djhlLVNPT0g0LWN0RHI2S2RxbmlyMmdSWUViYW95SW9zQUJGMmpnOG1MYUpaT2V6R19IQlRROGVLaFgxa3BmNHJocVdZUQ?oc=5",
+    "publisher": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-01T15:27+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Applebee's opening date set in Somerset",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFltLW1veFpvcXJ4TXg3Q0dtZ3hBU3EyVHlpUlN5UHdGVVE2T2k2aU4zeDYyN1RONC1DWjZWcmUtaHA1eENLYnNBSmk3bzdrQkFlM3VOd1RZdkFTNDk3TlZtZ1E4QTNpR0VKOC1yT2NmMTI1RWQ2WDNqS1JmR2MybHBLblo1REJudDVORTlQZU1JVHN3d2dseGowTHBueFAtbDlWdXJSZFZzSUtJMHcyek01cVNwaVZTWDRzdVQ3M21OVjB0V1NN?oc=5",
+    "publisher": "The Tribune-Democrat",
+    "published": "2026-12-01T12:05+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Your local Applebee's may be gone, but a new hybrid restaurant is taking its place",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUm55TlMyS3JRdnhmZ0RpUFJTN1pVZ2lQS2hkSHhDc2RkQlFvWkZNV3l2aXVmclNHcmV6RDZqX0Z6Q1FHcUNHV29pZXkta2pNZXhpUnNPRTljeEpVczFuc0EydkdxbE1oVU9yaVN6NGFVaHhfdmpWSEM3OFM1UjFPOVRJWkd6SHl5N2RkZUZyN3ZmWjExRG1NUUVmdXh4akRaRGVqcndnclJkdE1IWkdNbXppNXhISlRSc0R6UllWRzIzNmRSZWFyOTd3dnZUX1E?oc=5",
+    "publisher": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-01T11:00+00:00",
     "source": "Google News"
    },
    {
@@ -3059,69 +3122,6 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOazk0NWtCa3BlSFJHZ0EtQ01VbU5ULW1VUXVhMDhxNHNTbmxUX1JZV0VmYWduSlVfeTFVbEVlajBPTm9NeXBxUU9XbURpSzBGcElnaGtSVnJfT0xTRVg5Wkw0dmh4cnVNeVVma1o4Nzh1X3NkdUdVSXdJVWxPSzZiZlByRENEWDg5ajRZdnBKU0lOYzhLUms5c1VKN2ZNVy05aFpDZWlfaGNndlk3d2daQ05XS0hJS2hydGVVdzRySWo4ZzlBOUpWUHExamFjaV9KY3fSAeYBQVVfeXFMT2QyMjRuc1NJT1pNUFBwQW1FNUFaWGk4cWc3LUYxWGowT2NFQkRiUllGa3hQY3lLY2RGSWxRVmRobFF2ZWE1dWZUOXFEWTFfSzdPcEUzX092SzJOc3Ztajh0bC1FRTQ1YlNoTWdJZ0s0VEVxVzBPLV9EdzN4Nk56SmhaZDdDNDZpRkloZktsTF90ZDNtWUZGU09CUXlGMEJRUmdMNW9LcXltNWR5cmZmWHUxUUd4Q3dDdXZuaUZ6OVN3WFBLRXp2eGNlalRHaWd2anRIRFdEemktcHloZGEybWhtcEtRS0E?oc=5",
     "publisher": "Cleveland.com",
     "published": "2026-12-01T11:00+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Tupelo’s IHOP listed as temporarily closed",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZTUlDTXVUd1B3TFBER3J4anZhSmJkWkxKU211d1kyZ1BaVnZ1X1FuR2pRTm9Td0xNLWlheEU3OTI2Njl6TFFSNDBENVpIMnlPTUs2QXhHb2t4dkJfVy1iV1l2ZEhFa29PZWZqaGJEVkJnQnptT2NYa0l4TdIBjwFBVV95cUxQd1Z3TXE2QVR2T09iYVNzRnF5Y0J3Qm4zaW9JR3AxS2xYRFBhRGNtT09GVnA4amdzOFpsNkl3QmJZcWJMdnd1YU4zdkxHU1N5MV9jNG43cDNobWN3SzZRb3FERWJxa0I2WDMya2ppQTJlTTJYeUtjcnBlZmRxVFhjQzBxdXZGYWNGdHI5VE5qUQ?oc=5",
-    "publisher": "WTVA",
-    "published": "2026-12-01T00:55+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "IHOP permanently closes Merrillville restaurant near Costco",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGxiSFBISVNIYm8wemM4ekdnRjdYb0k5QmVmQmdkN21wWFZ6TzhYVUVTQ3FRNFhBTGpLMlFFd1N4YTZIUUlWZG1EdHkwMDdmd2RiU0hCMHd6Uk8zX216TUk4TWVvOU5tN1JKZVVUMnRpZkNDY05YcDZzNDhCNDdOXzJRcU5rSThmcWpBUkhQZmZEOUk1?oc=5",
-    "publisher": "nwitimes.com",
-    "published": "2026-11-30T22:00+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "7 injured after car crashes into Applebee's-IHOP in Hawthorne",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkIyVENxcnZCSEpJM25lanh6UVVySVFKV3FGekF4UzdILUM3UTFmVEpJelNLWWJlLXd0Y1E2SF9WSExJU2g0bGRhVEhOcHRUQ1RfUWt2TjhEdGJLYkJuVEZCWDFhWU1rRE1GdnJldnJyNkJoYld1RW5FWU80OVFKRFNPZUd5Ti1jR0E?oc=5",
-    "publisher": "Yahoo",
-    "published": "2026-11-30T18:36+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "IHOP closes Tupelo store with little warning to employees",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa0dDU0dULW5JZzg3LWNTUXNFWE5sdzlnVFViV3F2b2ZPa2o5VFlCUmdQTkZKdnR6a1ZvSUZmdGVMVk1mbk9WY2t1d2NaeGVXQ0tzOTBRWUlEQnEwbVNKQnhnYzNrbjV1dnVpdzhKaEtKblJqNTFDVE1YeWMtUURJcFIwdUYyeWVQQzRfaEp6SzViVEk0N0U1Vm42WDlPVzRuRFZNUjU0ekNjZzNSRS15LUQ5VTlEalhaRjB1TWY4UjQtUThrNjZFR1M1ZXBLXzA5ZEtsSzktU2VFOHhMVVRZ?oc=5",
-    "publisher": "Northeast Mississippi Daily Journal",
-    "published": "2026-11-30T18:30+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Applebee's in Somerset about to open",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pNFNfZnRqdWZ4akkyMVBxZld2UVpDalBJVXNXeUU2VzdTLTNYVzczdGowTUcyQ2dqalprU3R3cGVTQ1ExMnpGSVVwckFjZWFxMkFsTlp1T3lSaWdkOHBoeHRJN1FkVF8tZ2FKMU54bFZuSHRqaXVYS2F2YzZRQQ?oc=5",
-    "publisher": "Centre Daily Times",
-    "published": "2026-11-30T17:52+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "IHOP's first-ever holiday mug is here. How to get one",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSTB5Rzd0QVktS1h0Q014UTFqZkplRTNROFltTUZIeTBFd1pIcVJ2WEtPY2FST2VqNk9nYy10eE90Q2hOdVNwUk13bGZ0ak9fanRXYTVtSXRwTDhjMWlodzFxbXZFRGJBYWxnT3ZQb0s4OEh5QUJWZm9VMW00dE53dFZrN3UyM0xvRjJ0Z1pDcjM1SHFoU1RscFFCellBbHRfc1E?oc=5",
-    "publisher": "USA Today",
-    "published": "2026-11-30T05:01+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "What's In Applebee's Tomato Basil Soup, And Is It Made In-House?",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2NxNi1RNk95cGVyMk43Ym5jMmoyTzRhQzRKVWpNdU4xYlR0YUJOa083ZXRrbGlodWhjUnNtZzFKbkFXQS0wSWxLazZWUldjM3lpQjU1by1ncHVFYWNiWXgybTNQNEVIOThHcXNsWkg1ZlhQWU9qRFM3eG55OUFtdnQ5aw?oc=5",
-    "publisher": "Tasting Table",
-    "published": "2026-11-29T20:10+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "SUV Plows Into Hawthorne IHOP, Multiple People Hospitalized",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOU9oeHNTWmROdXZLaURFQzdhQ3NZVXltT09yWFExMVJKbEVCRVFtWDY0N3NhMWNYMDUzUU1UVjJBM19yaEYxdXhwVzZRMlAtUHBVU2lPSUtuNkxxWVZTWllpM2pOdVNJdmhfb21FbDdCcjlreUhxUUgyLVJLeEdHRHYyZVl1Q0lwUG4wMkFGMU9OU1BEeThn?oc=5",
-    "publisher": "DailyVoice.com",
-    "published": "2026-11-29T18:17+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Driver, Customers Injured After SUV Plows Into IHOP/Applebee's",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcE5PUFFiSW1pVXVydjJlMFljb21KN1g0bk1ITnM3QWdEMDQyM3ZHaTZiaFJYUkNZcmpVMXhJSm4zd2dNa3lUWGRPZTdkZDRybzBlT2RmNVRwZW9HbTBlYXlnbDdHRmctMGJQY2wyWDY0cnM2M0xSZmFiRi1UN1NCT25wQS1vcnBWaWVDbC14bDg4WnlPanBwNmd2ZGvSAbQBQVVfeXFMUGROX1ZMQlB1XzNCMmhIXy1Rb1pWOFRvWGN6TEJxdDdqY2drNGlMT0dfTGhiRXZTVXhrRElqM1kxSlowZkJXTkQ3NjhXU2hNdzJvTm9KLW5BZ2syRFZqTFN0Z2JKWXJiSm9YWEJaZV9pcjl6c0M1X080TUNPWE9JeHR0OXZDanFWcVNOQUVrbURLSFRPVFlUQ2pWS3YyNXNKdzk0Mk5NMVB2SEpONnF5aGdQSE80?oc=5",
-    "publisher": "Patch",
-    "published": "2026-11-28T21:24+00:00",
     "source": "Google News"
    }
   ]
