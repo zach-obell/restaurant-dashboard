@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-09T13:21+00:00",
+ "updated": "2026-12-09T15:31+00:00",
  "companies": {
   "CMG": [
+   {
+    "title": "Chipotle stock rallies as Wall Street sees upside in sauces, chili crisp",
+    "url": "https://finance.yahoo.com/markets/article/chipotle-stock-rallies-as-wall-street-sees-upside-in-sauces-chili-crisp-152958799.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T15:29+00:00",
+    "source": "Yahoo Finance"
+   },
    {
     "title": "Brian Niccol Says Starbucks' Turnaround Is Now a Growth Plan. Its U.S. Transaction Count Backs Him Up.",
     "url": "https://www.fool.com/investing/2026/12/09/brian-niccol-says-starbucks-turnaround-is-now-a-growth-plan-its-us-transaction-count-backs-him-up/?.tsrc=rss",
@@ -129,18 +136,11 @@
     "source": "Google News"
    },
    {
-    "title": "Taco Bell vs. Chipotle: Which Mexican-Inspired Chain Wins?",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3kzNk9TZUwtSHpwdDV6ZkZvbEpjUDlqa29oNlVNd2wwX19rTE90dkw3ZEZYbTRBYXY1bk9kLU92N2lmbVVoV1Q0RUt5Y2hkMnYwZUxCVWtHRnZIQ0Q4UVFZVUx2LUpQRkJxak9pd1NiVm5GTnhTOThkSnRSVW9wbVQ2YU9BZnNsWUZWY2NvWmg?oc=5",
-    "publisher": "tandoorikitchen.com.au",
-    "published": "2026-12-05T14:32+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Did Value Push Just Shift Chipotle's (CMG) Investment Narrative?",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQy1SQWc3TjNZWjF3TFlKM0o2TGZRdUdLOW5WRkNCWTVkdHNzYXdqZTlrcjhQRnlnd2laWnNEcExENmdWNXY5dTVORVYtb19JYjFwNTdWa19FMFVLa0wzcTZpUVpuMlBBVS16ZHg5c3dXLW5DaVZiVVcxd1FSRGpkS0w1NHdfRV9fOGk4ZlpKX0VDWVNs?oc=5",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/did-value-push-just-shift-141040316.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-05T14:10+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    }
   ],
   "CAVA": [
@@ -429,6 +429,20 @@
   ],
   "SHAK": [
    {
+    "title": "From McDonald’s to Shake Shack: UWinnipeg professor earns global recognition for case studies",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXRxYm5wTHY2UDFoZnplbXlGV3FrWHI2OWFQdmJmcGRZZFhydm50b2RWYnJIcWRBelM1MXh3TE9OQUp5TVVyWFQwc2MzbmNYNFpEOEhJeDBNTlRreERodkxSa2ZoeHFEd1BVTURST294UUl0dVB2N01Bc2FKM0tyTUY1andidEhoLThkQVF2QmhWZXl3dGp3T1h0UXluU3VhSXlMLUFqaU5ZSm1mUUhuWDRiLUh1UXRCZXc?oc=5",
+    "publisher": "University of Winnipeg News",
+    "published": "2026-12-09T14:34+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "American burgers cost hundreds of thousands of dong in Vietnam, where are they expensive?",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZndlMVpyMW9HVE5va1lxTjM5WVFqZWtOTmJXeURGUUp0NlpSWkV5eE1yTXZ6MDgydkViX3JZVU84WldlT2hBVGRxaUtlZ0RKNnRCVC1rTG9UbWV1Tm9ZcE1lOWYtbmhaZm9UWEtHYXczcDYxLVg5OHViZlVWWnBCZnRFS2w?oc=5",
+    "publisher": "Vietnam.vn",
+    "published": "2026-12-09T13:37+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Shake Shack makes its debut in Thao Dien with a vibrant party night.",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzFYeVN1RWpLZVpMNTVIbUFmZVpKbFZ6cVlwRmFkNkRVYmkzWkh0bFJodWFRQVdyRmdOVEMtdTRDZFY1LW83NXpUcFBWOWpIVDJ0b3hSRE1fTUlOTXMyRmhRc0dhOGVBTjNmX2R4Uk9fSEtXV21ZcGxjQ3JlUFFWbjZSUVV5UQ?oc=5",
     "publisher": "Vietnam.vn",
@@ -457,17 +471,17 @@
     "source": "Google News"
    },
    {
-    "title": "Shake Shack Inc. (SHAK) Stock Price, News, Quote & History",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJUkctM1U5MjFkWVFtUlRXRTUwcUN4d0JLUGdJNXlnTHFrSUU1Sm1GMEJnaGV3MDgyV21IZ1lzYlFPcjgtWFVfTmFwZHBHbWlxVGc?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-08T18:38+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Shake Shack Inc. (SHAK) stock price, news, quote and history",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rbnc4X3BXa2FLSlhuQld0bmd4RHpWUGVXVW04bWtvcTVDS2I0WUlxT01RMmZlUzRjWVNhTEg5Q1J0WVMtN21KUHpQQ0QtR0RwQ2c?oc=5",
     "publisher": "Yahoo Finance Australia",
     "published": "2026-12-08T17:45+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Shake Shack Inc. (SHAK) Stock Price, News, Quote & History",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJUkctM1U5MjFkWVFtUlRXRTUwcUN4d0JLUGdJNXlnTHFrSUU1Sm1GMEJnaGV3MDgyV21IZ1lzYlFPcjgtWFVfTmFwZHBHbWlxVGc?oc=5",
+    "publisher": "Yahoo! Finance Canada",
+    "published": "2026-12-08T17:42+00:00",
     "source": "Google News"
    },
    {
@@ -527,13 +541,6 @@
     "source": "Google News"
    },
    {
-    "title": "Shake Shack Inc. (SHAK) Options Chain - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjEzME1HSGNja2h2WEttd3ZyV0hqdDVQdUVqMFZ1SFVRWWNHSXlBaWtBT2RVdUptOU1JZlc2NzZFbHZlaEtSTzFVRjFoUmNPbGRFZ29FajN0czR4LTA1UGx6djNWMFpsa3lQNnBSdUNmOEtzZkoxYXRwdXBBQjlQeTRUaVZnbmw3bGtwLVRjNnN1QQ?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-05T03:19+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Shake Shack's $423.3 Million Quarter: Can 54 New Openings Sustain The Streak?",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVTRJU3JPNW9qaHpfcTFxeXNuMHYwZUNSdDhkbjdxcjFCV1BPTzFpZ2VVcHpjdjhSQ0NITGlDcG41Q1NteVFPWlFLMExWYVV2MEY1aVhUaW91OHRFTV9rdjlSQ3BYTm95Q2lXcDZhSk0wUUZLMEJKZlBxQ0Qzdm0ySFF6Wk5wUGFMX0h2QU9pTzZ0eWRfSkRUeVlLUXhCZ3RqNXNKcldtbVhkV1pDbjlv?oc=5",
     "publisher": "Smartkarma",
@@ -560,16 +567,16 @@
     "publisher": "Parade Magazine",
     "published": "2026-12-03T19:25+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Shake Shack Finds Sweet Spot Between Value and Premium",
-    "url": "https://www.qsrmagazine.com/story/shake-shack-finds-sweet-spot-between-value-and-premium/?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-03T15:40+00:00",
-    "source": "Yahoo Finance"
    }
   ],
   "SG": [
+   {
+    "title": "Sweetgreen, Inc. (SG) Stock Price, News, Quote & History",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuTHB4azBwTTZKclEzcS1weEJZdTZBejc4eHdXYUM4TlhkaHB2TVlJODliZ1ZpdE5aS2YtRjBHR1NGMHh6eGR1a0tqVDVkUkE?oc=5",
+    "publisher": "Yahoo! Finance Canada",
+    "published": "2026-12-09T07:52+00:00",
+    "source": "Google News"
+   },
    {
     "title": "Form 4 Sweetgreen Inc: Nicolas Jammet (Director, Chief Concept Officer) For: 8 December",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVEhuUDRPS0F2TnNJUVVVal9tNXV3bHloTFc5bHR6RWY5cWhKblV0S09qc2p0NGpnN1dFWl9IUnROXzNrTm4zNnBaNGtGSUlHS1VkekFwc2lLaHJNeVNLRkN3QU5wTDNSZDQ0T0lZNXdUSVFmMTNDN3JDR2JDb1lkZ1ZqSzQ5VjNFWVJERS0ybGZwa2ZWNWRfTjVTNHZGX1l6UHA4X0NYRW5wNF9xaHZKcTRKbmduYm5pZ0Rsc09Ib3RrSHg0V1dXUlE5SnBxYmI5T2MtSUh4VDYtdGc?oc=5",
@@ -602,7 +609,7 @@
     "title": "Inspire’s new CEO, Cracker Barrel’s positive comps, and Sweetgreen’s turnaround strategy",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaVBNVDBBa01nM3R2VndRcno2Q3poUlR5bDZOX25UMlNDeU41RFpRS1pRajQySnJQLVFXOTQ5VHByMW9nOXlfNElYeEFpT0MwN2Z5a3RLWXRxNE91bC00bFFPM01tS2swbHdyM3BPdFFjVzdWcGJOYkxiLXQ4N3J1WnZnVy10Y3dEN1lPdU1lZ25oV3YwRi1Id0RmMXlkSGpOSEx2REVnQ1UzendiWVhTM2NYUkQ3dFZQNGFza2JqRE50MGFlTGhv?oc=5",
     "publisher": "Nation’s Restaurant News",
-    "published": "2026-12-08T13:57+00:00",
+    "published": "2026-12-08T14:57+00:00",
     "source": "Google News"
    },
    {
@@ -702,16 +709,23 @@
     "publisher": "People.com",
     "published": "2026-12-03T19:22+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Sweetgreen Opens the First Pawnee Wraps Department to Celebrate NBC’s 100th Anniversary With Four Parks and Recreation-Inspired Wraps",
-    "url": "https://finance.yahoo.com/media-advertising/articles/sweetgreen-opens-first-pawnee-wraps-140000621.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-03T14:00+00:00",
-    "source": "Yahoo Finance"
    }
   ],
   "MCD": [
+   {
+    "title": "McDonald’s Quietly Launched a Fan-Favorite International Sandwich in the U.S.",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3VkdlcwcXZWeWszdmxjejY0eXljTXhrd2swcGprTkxpOWEwdmFLLTJLYV9VVjdkOXJGR1hGMkpfQzhnVWU3WUpyT0k4M3VERE9hRndQMzVEQW1ySTYzRWd5ZTVZS0sxb2NLNWk5Q296T3BlYnZOMlBfVTZoWjVObVlqSk5EQQ?oc=5",
+    "publisher": "Allrecipes",
+    "published": "2026-12-09T14:00+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
+    "url": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T13:42+00:00",
+    "source": "Yahoo Finance"
+   },
    {
     "title": "Where Does Your Big Mac Money Go?",
     "url": "https://www.trefis.com/stock/mcd/articles/631688/where-does-your-big-mac-money-go/2026-12-09?.tsrc=rss",
@@ -731,6 +745,13 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV2J2V3BXeTROWmU0dkU5VTZFWVJ0alBEWVQzTG45Q0w5VVRWWTM1WERaSFBxZ1pOenlPakRqdTV5dHg0OGRqZzM4YkQxWldvU09fSE1HR29wbVZsNjVheFFrZDNQUVdSVklGNmxvRWNWbGlUTHBFa3JJRlA3aVc3aGJTYW9IZFBCSzBHWnNnT0F5U3Izdld3ZVQ4M3BhWElCX1NNZ3hEUQ?oc=5",
     "publisher": "Yahoo Finance",
     "published": "2026-12-09T05:59+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "McDonald's Vs Culver's: Who Makes The Healthier Fish Sandwich?",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXIxd0J2N1ptNl84eWFWNHBMS0FMN1hvS3hmZlUtQXBzQXBqMWltaDhtaDRoRm1Yd2RrcEIzbkl6S0UzMDJVQTJpV3lLQnRFUl94VGFodG5CZ2s0aWVwTHJHai1CUlROMXJvaVFhR1FGNlZ3dnNtcEtoZHpmckl5Q2FHSktRb2pjTnlydG9ITQ?oc=5",
+    "publisher": "Mashed",
+    "published": "2026-12-09T03:03+00:00",
     "source": "Google News"
    },
    {
@@ -783,13 +804,6 @@
     "source": "Google News"
    },
    {
-    "title": "Blake Dowling went to McDonald's after Chloe Dransfield stabbed - court",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LUS1XQ3h3QzVyN3NxR1llUzJzaHR6Mkctd2drWU0tNE9qbm5lcGY1dUpSZWRQNDFOSVBKVjh2cUFjb0lRdmRsWnNBVW5WYkNDM2Yya1h2dmNmN0k?oc=5",
-    "publisher": "BBC",
-    "published": "2026-12-08T16:26+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Is McDonald's Stock a Good Fit For Your Portfolio Risk?",
     "url": "https://www.trefis.com/stock/mcd/articles/632118/is-mcdonalds-stock-a-good-fit-for-your-portfolio-risk/2026-12-08?.tsrc=rss",
     "publisher": "Yahoo Finance",
@@ -837,23 +851,23 @@
     "publisher": "Yahoo Finance",
     "published": "2026-12-07T22:41+00:00",
     "source": "Yahoo Finance"
-   },
-   {
-    "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-07T16:15+00:00",
-    "source": "Yahoo Finance"
-   },
-   {
-    "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-07T14:07+00:00",
-    "source": "Yahoo Finance"
    }
   ],
   "YUM": [
+   {
+    "title": "Taco Bell Fans Voted for Its Next U.S. Menu Item. It Comes From India.",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSWVtUWlWTmZKOG9HWVVEVkU2VDBlRmtTQWt2UkkzTHBLMm1fblNGUFVwaEJLWGRpVTVVTk9EYlZzTWlwb29yNnlEcFRqd1E2TUp1QnhrSjQ0U3Eyam96UUNQTGZ0MUVYMFJleW82SEFFcXJtNzl0a090MHBCZU9sMG9zWkpzYzFUUVdxekVZWGt6dmhfWjFRUUxZZGt0SG5yaF9yXzZMM05WajEzckNSMXFZZXoxQQ?oc=5",
+    "publisher": "Entrepreneur",
+    "published": "2026-12-09T14:22+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "These KFC Mac & Cheese Burgers Aren’t In The US, But They Should Be",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wVDNhSkN0OGlqX1Jld1hLcUlZMTlld0tlZ21CQXNKWkxLNFFtbkg3aS0zaFM3aE1vbVBRc3Jrakx0VklNc2F4U1Jrdm5QY0NuSTRYLThIZGtrTUM2b1V3VWxPLUc?oc=5",
+    "publisher": "Sporked",
+    "published": "2026-12-09T13:42+00:00",
+    "source": "Google News"
+   },
    {
     "title": "CFOs Talk Up AI Agents but Stay Quiet on Job Cuts, Datarails Study Finds",
     "url": "https://finance.yahoo.com/technology/ai/articles/cfos-talk-ai-agents-stay-130000394.html?.tsrc=rss",
@@ -863,23 +877,16 @@
    },
    {
     "title": "It’s official! Taco Bell’s Nacho Fries are here to stay",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Sa0FuYk5YX3pMeVNIclNPZkFIcFZzZFFjTDkzci1JRFZyM1V2WExac0hrMVYwVWV1emczVzdtWHFfazNLR0d6V2lWdlhaNmJMVHp1MWw4dEZzVExtSHF1VTBTRVU0c2pMYUZfZVZQX3JxbEZOSXVOMkdLZ9IBgAFBVV95cUxOOWt4TXlVdm9CZHVJQWxqNkhMMElQLXlxR1FMWFFyU3FlZG9ZblZQbFRoMl9tNzY5U3dmU2ZuMF9kXzBxVklzdVZmeWlwMENpOVBqd29haE90SmFwVmd5aFFIelhMTFp2SERoRFdONGFQSlRYZktqSDVMa0ZQTHJzQw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Sa0FuYk5YX3pMeVNIclNPZkFIcFZzZFFjTDkzci1JRFZyM1V2WExac0hrMVYwVWV1emczVzdtWHFfazNLR0d6V2lWdlhaNmJMVHp1MWw4dEZzVExtSHF1VTBTRVU0c2pMYUZfZVZQX3JxbEZOSXVOMkdLZw?oc=5",
     "publisher": "KTLA",
     "published": "2026-12-08T20:16+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "At Long Last, Taco Bell Made This Item Permanent",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRE5Wb0U1OEhTaFB2am5NeHJyNFE5ei1EYXkwakJXOU5OSldUaUtEd0ZJWlc5Y1ItS3dST1NUVmx0bVVsN1ljRExaWVVXRXNMaUNPOFVMVGFDMDZKVUdncXJ0OFppUWpMcjVJdjhETjBjTWtyQmJEQ2NwY0M4ZXRDWWxob1I?oc=5",
-    "publisher": "Food Network",
-    "published": "2026-12-08T17:41+00:00",
     "source": "Google News"
    },
    {
     "title": "Taco Bell to finally add popular side to permanent menu",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNVRzSF95MFZ6eHI5M0dyVWs1WDRodkNqSjRZQnJpR1Q1UFJtemo0dFlfdlFuWEltUDAzaHpVLU03ckhHdWNYMm1XY2Jza0ZvTVRQeHVXOXVZZG52UFh6QXVjMG85cHpPNjdPYXdMRjBRbzFtaVR6NHFqNzlsbG43Nl82TndacHZ4V3hBYTQ1d0Ita1ZFREdr0gGrAUFVX3lxTE9FblZMeEhRcWlnbDIyYWNMYl9ORjJsTERSZV9vTUU4VHdxQkZWdllyb09BUUhJSmdnb3A5VkVVYW1VVkVTTWxkbjVmclVXdVVwbTZTei0tajNiWi1nR3hzdV9HYXpZZlprRTc2M1U4VjJtOS0xb1VvM2tEMHNiR3ludm4xbVUzYVR2T2VCNUt3ajJ4Wkx6N2RDWXNmcHhTTmJOTXFEbVNjQjFlbw?oc=5",
     "publisher": "AL.com",
-    "published": "2026-12-08T17:01+00:00",
+    "published": "2026-12-08T17:04+00:00",
     "source": "Google News"
    },
    {
@@ -912,7 +919,7 @@
    },
    {
     "title": "Taco Bell Makes Nacho Fries a Permanent Menu Item",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0VmZEVFVXREUW5DNC10Nk1WRVRiQWwzN1lRaFBxQ2ZIVW50YkVraDlZbU9raVNKNndsUWsySDVDWjE5TWlWZ1h2VnEzQ2hkYzN3ZUhIWkk3eU1hNmdsdHUwaEs1WjZ0T0FHWnFJajNsdmQ0RURkMHRnbTFkWmRRTWs0WWFoZzlQSGJyS29wM2liS3Y0cHRN?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3hOaF9ibGx1S2NKY1JGbVR4N1VXbjdlTkRWN0w0aXR5WndFOTVaM0xVSEItZ0p2REpJeEtHWVl1dHBIS05Qcm8wNlFBOVYzaDItWnFndV93N29pNjJYSXp3TGpZeWVaeVVvclJkX19OU2xmanVuUWQzZjg3eWQtOEhqMHlIX1VQUFNj?oc=5",
     "publisher": "QSR Magazine",
     "published": "2026-12-08T14:07+00:00",
     "source": "Google News"
@@ -986,22 +993,50 @@
     "publisher": "Yahoo Finance",
     "published": "2026-12-08T07:08+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Why a Taco Bell franchisee with 185 restaurants still thinks small",
-    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNb282R3R2dktOVzBPU0VFdGRKN3VQeU1vbXVQUW1Gc1hueldFUXgza3FXdXJDUVBOeXluUWdlM3hUQkk1Y01MQzZ4d0pGY0tWbXR1RFo1eS1fellrM29ISWFScTZuSF9oN25XbzhLNEtjbHlnVkJFVlZnOTBHQ2JaclVzMXFlX252YWFVOWhPZXJKaVY0dnctUDEtZ05taFBiM0ItT0hFdHM2N1lkbEN4Tk1jTzk2Sks0TVpqSGVzRzg2bXB5NzhQZ3RzRWk3eGVtYlF5VUtKS1Zvc1J5Mm5KR0o4elhtNndUWnhoY3g5bHdSc2J6bXBCNTAza2dNZ29tc2Q4TjN2U2FqUmhBMGpRUlp1VkZnc3RBVi1sRUlzNVMxeVU?oc=5",
-    "publisher": "Yum! Brands",
-    "published": "2026-12-08T02:08+00:00",
-    "source": "Google News"
    }
   ],
   "QSR": [
    {
-    "title": "The genius Popeyes hack that fans have been doing for years is finally on the actual menu",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzNwaU94Z0VXQy01VXl0eVNrRzBsVlY4MEhwMVRhdGNrSmxFNkZsaUdNaE5mdmdWd2tyNjV0VmVIQS0wZ3BWQ2JESFZKdjdJSHRCQWZSZUZfTHZ0OTZIeHQ3S1BtcTNVNHQ3NEdBc1hjSDdrVFhRR0N0dGozd21BX2NHbDJKblNRenpmaFBCcjZXamZJTlF2b3VzY0ZQZVQ0LXlLSW9sRVp6Z25WSTJsLUoyS0xCclZKYjhRZjBuWWNmOHB30gHYAUFVX3lxTE9TQWtXMmdma29EX0dxbEtuRzBKNS1lM3JVb1V0TF9QbmtBN2VBNjc4WWRybDJkamw3aHd4SG0zdHBzRHRRbFcwTmU3WFNRQ1hlUFJ0REc5Q3NNVk1ZQmU2VU5xV1c1TEpKQi1NU3Q2TWJLQjJTaE53bHZkdnNEbzdMWGQwZ0E0ZTBuanVDNGhnOFU2cTl0Y3lCMEF4aDFjYjVvUncyOWZHTGNURFdfb0hjVGJEbDc4blNYRFhINHlOeDl2aVNFVFhzZ0pCdDdxUXNuU3Jlcl9DQg?oc=5",
-    "publisher": "AL.com",
-    "published": "2026-12-09T11:00+00:00",
+    "title": "Burger King Peanuts holiday meal: How to claim Snoopy beanies, loaded tots, and collectible toys",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTW9fcm9pRHd0SUJEbVVCcXI0eWduNmllbG9SejZESUlLYU5Rd3V0eThNaWZCa2R0X2Q1bkM1ODE5TVFURk9zY1lFS0dfV090dFVtOW03cUJlYXFSblFJRVlFZjVmUXlsOV9jbklmcllVYmFnWGZXcjdXMkhsLThYcUQ5eV9CbmFldU1kX2l0VDhVUWs?oc=5",
+    "publisher": "Mashable",
+    "published": "2026-12-09T14:55+00:00",
     "source": "Google News"
+   },
+   {
+    "title": "Man accused of stabbing tourist outside Burger King on I-Drive",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEZSNHlrTjVPU3E1X0RaNGZueGJPeVQxZmt5UWR1NDExTXpSOVE3NEFITHVBMWlmcjBERDBBNEpfRnZvX1lVNGQtWTYtVHlWY1FJbXV0eFZGWW1ldTVTd2dRS0p1NnpIUzg3TTNEcDhzRG82aDRqMmdUVWJLMUxfT09TbWtOVW85TDFYVml5SUJHM1IyM1dhcnZ5V1JNWml3OHc?oc=5",
+    "publisher": "WESH",
+    "published": "2026-12-09T14:43+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Popeyes worker, a grandma of 5, shot dead by customer in spat over free sauce",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFg1THZDQlhvRVhpSGpyLXVrTjZLQkFpbk05YWxGSXhJWGtiZHlYSHVZc1VRUU5WcjBqM2NwNlh3aFhiME1IYnZQOUVRdGZlN2UzT092ZUpGX2ttQVFzT3VMeG55clVyRE5KcHFFQUJsVU0tUFM3VFBxZjhXWG02S0d6UUp3ZDkyalNMLXJEZHJwVEU3MFdCcVppTkpOaEczZW1GTGROOUd6Wm9rX2VfdEpjemo?oc=5",
+    "publisher": "New York Post",
+    "published": "2026-12-09T14:38+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Billionaire Seth Klarman’s Baupost Has Nearly 38% of Its $5 Billion Portfolio Invested in Just 3 Stocks",
+    "url": "https://247wallst.com/investing/2026/12/09/billionaire-seth-klarmans-baupost-has-nearly-38-of-its-5-billion-portfolio-invested-in-just-3-stocks/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T14:36+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "A $2.8 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+    "url": "https://www.tikr.com/blog/a-2-8-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261209-jmq22vfx&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T13:23+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "SBUX's $1B Matcha Business: Can Beverage Trend Sustain the Momentum?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sbuxs-1b-matcha-business-beverage-121000731.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T12:10+00:00",
+    "source": "Yahoo Finance"
    },
    {
     "title": "Popeyes employee fatally shot after throwing food back at driver: family",
@@ -1015,13 +1050,6 @@
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR3RENGZadFAtZnU4cHlyNzVsenNJWVNRS0xHVnBWV1Zsay1IX2MwLURtemk5UVpsdkh1eXJRTjMtY1B6TUJ2c1ZnczNXR1ZYOGM4eWhabklyMl94OGcxLXNmb2xKUWV1SEY2WHpkMWZVcW1aTFVvTDhaR3lTWnA2ZXl5ZXQ?oc=5",
     "publisher": "Tasting Table",
     "published": "2026-12-09T04:40+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Man accused of stabbing tourist outside Burger King on I-Drive",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEZSNHlrTjVPU3E1X0RaNGZueGJPeVQxZmt5UWR1NDExTXpSOVE3NEFITHVBMWlmcjBERDBBNEpfRnZvX1lVNGQtWTYtVHlWY1FJbXV0eFZGWW1ldTVTd2dRS0p1NnpIUzg3TTNEcDhzRG82aDRqMmdUVWJLMUxfT09TbWtOVW85TDFYVml5SUJHM1IyM1dhcnZ5V1JNWml3OHc?oc=5",
-    "publisher": "WESH",
-    "published": "2026-12-09T04:04+00:00",
     "source": "Google News"
    },
    {
@@ -1107,34 +1135,6 @@
     "publisher": "11Alive.com",
     "published": "2026-12-08T17:26+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Tim Hortons rolls out holiday deals for rewards members",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFhjald5WTNsdHZ2ZUREYWlFUDFqWGU3ejlrNWdCckE2SUJENFk3Tl9xZ2djTzY1OEwxaXN4NzBsQ0hKNGpOSWhPME5Tb29ENDB1NGo2cEZZampiVkREdkZudVA4LWpWR0FiMGQ4SGh2M1FYVkFQc1NEa015Ym5ReWE3RjBGbXNiOTl5cUMxMW5mZFNwWXEyU1Z3?oc=5",
-    "publisher": "Bake Magazine",
-    "published": "2026-12-08T15:10+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "The Best Popeyes Side Dish By Far",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbWlJSFV1QU1hVkxMSEY3ZmRJTzdhOVFicjU2cWQ3dW1CRWItQ3UzMXN4Z1pMTF9oRUg3WGYtN0pPcEJnUi1jSlpUN0NEX1dYb1VmODYxZDRNR2tZZ0JHUEVQTGNzeXpKV2JtZ2lnbTNjb3M5bGc?oc=5",
-    "publisher": "Daily Meal",
-    "published": "2026-12-08T14:39+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Family mourns grandmother killed in Stone Mountain Popeyes drive-thru",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQVplY2RHT0dLRS1uMUNaWFBndlM5RkRXTWxXQ2k2TkNCdkpza3loUWl2TzVyQlpBbnB0c21rZEdKMVNVX05weHU5VTQ3dHg3UlFTRENld1M5V0cydDZOQmVsRUlTUWR5THpWWmlyaWlOYWpMaF9mbkg0aGk2OGNCU0RRWUJRbUZwMnRiZVlocThvYmJNeVZtdVJNbGJreVM4TUJUNk1sNThxcWprbGRGatIBxAFBVV95cUxPZ2pvV0ZsNEN0SjRaSl8zTXhNOU44WkdtZmxteWJ1a25uZ1JpeVdvUVE0dWVWTFlDUTA3NjBDUWg3R3lwdENTWDQ1aWhkQmZCU1hRSU5fbmVhaDFHVzRNZF90UjZqbFlOSEJCRzBjdE9XRDhwbnFLTlFqYmVDMS1NYnlzN0NheXBhMklwSThPTmwybUZhZkQ2c0VKNk1ESWxtTWIxQ0phQkVTZF9adzFyMnlZZmVYZnFsREYtR01mSFZNVW43?oc=5",
-    "publisher": "Atlanta News First",
-    "published": "2026-12-08T13:45+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Former Burger King franchisee EYM King files for Chapter 7",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZGdVYUF6M3JwQW9mZTlxOXZzc3NZWUM2aTctenpKdjRPY2VJX0wwRUNDVmt2ZUtrenMyVkdDcmNuRWh1czBPeDFkQjhqOWNTMUJQRGs4bElzYXZycUpjZUE0Qmh2Nm83MVNtTmtaRUNQRHVXRFJVVHNGTWpzRDIyRFpnc0JWRFBWa2pZRTROM1c?oc=5",
-    "publisher": "QSR Web",
-    "published": "2026-12-08T13:21+00:00",
-    "source": "Google News"
    }
   ],
   "DPZ": [
@@ -1174,18 +1174,18 @@
     "source": "Google News"
    },
    {
+    "title": "Domino's Pizza, Inc. (DPZ) latest stock news and headlines",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lUUdoSTg1QVRITGFhVjBvRWlpYUctelFRM291TVNGaWVqQU13Q0ZkaDJoc1U1T2w4Q1FqV3pyLXdSWVhybTBKQVRoY2owTm5IMElBSDFRUQ?oc=5",
+    "publisher": "Yahoo Finance UK",
+    "published": "2026-12-08T14:40+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Domino’s expands catering channel with ezCater",
     "url": "https://www.restaurantdive.com/news/dominos-pizza-ezcater-4000-store-launch/876595/?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-08T14:21+00:00",
     "source": "Yahoo Finance"
-   },
-   {
-    "title": "Domino's Pizza, Inc. (DPZ) latest stock news and headlines",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lUUdoSTg1QVRITGFhVjBvRWlpYUctelFRM291TVNGaWVqQU13Q0ZkaDJoc1U1T2w4Q1FqV3pyLXdSWVhybTBKQVRoY2owTm5IMElBSDFRUQ?oc=5",
-    "publisher": "Yahoo Finance UK",
-    "published": "2026-12-08T14:07+00:00",
-    "source": "Google News"
    },
    {
     "title": "Domino's Pizza, Inc. (DPZ) stock price, news, quote and history",
@@ -1280,6 +1280,20 @@
    }
   ],
   "WEN": [
+   {
+    "title": "Meritage, Wendy’s reach court-approved settlement",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlBkTkk5UXU0dXJPdGRDdGpoNVVnMXQ1VlhzcGpPS0FEN0g2NFREeWdaSU5UU0k0NDlaUDBEbjlkZE9leWNGQk5LWFZ5SnQ0UENlRlhSbk03LUlXV0pNSGtiT0dOcXRHNkU2b0RrTWVSb3JEZHl6dEZwaUNid3hlLWZ3?oc=5",
+    "publisher": "QSR Web",
+    "published": "2026-12-09T14:30+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Colgate-Palmolive vs. Wendy's: Which Stock Comes Out Ahead?",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMjJXM3V3dFQ0YVo1eHVZWUQxemE0NzMzU293TUhYaTBkZmhoWGY0NFFBNEg3Zk8zOXd5MlMtQ1AxTGlGSUxvaUJqTDJ3RElpdTExNk1JTHY0QWN1SUZLX1NobFBZNkVFbTIyVGV4b0FOeW95QmNWejhyb0VpbW5FeGdtcjJwX1VkTnZ1VTN4LUhkZl9Uclh0Y3g5SkozNm8?oc=5",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T14:02+00:00",
+    "source": "Google News"
+   },
    {
     "title": "Wendy's Egg & Cheese Biscuit May Be Cheaper Than Burger King's, But Here's Why It Can't Compete",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR3RENGZadFAtZnU4cHlyNzVsenNJWVNRS0xHVnBWV1Zsay1IX2MwLURtemk5UVpsdkh1eXJRTjMtY1B6TUJ2c1ZnczNXR1ZYOGM4eWhabklyMl94OGcxLXNmb2xKUWV1SEY2WHpkMWZVcW1aTFVvTDhaR3lTWnA2ZXl5ZXQ?oc=5",
@@ -1405,20 +1419,6 @@
     "publisher": "WKRC",
     "published": "2026-12-07T12:02+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "The Difference Between Burger King And Wendy's Beef",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeURJaWlIMVZseTNUQldHVFd0bkhlS3F4R1hoeGpLX0l6X2xyUXFZRDNGQXh2WkxsRkxDYXBxenZPelBrUG55RGdtbk9VS1F1dkxabk5VdmdlVmpBMWwtaG1FdFFudWpITl9tdGpsNjcxdWkxempFWkcxWVR2dGs0RExOX2Q5Q3BJWkRXRng5MnBoVnh2TVQxUTU0RnFMdlNtUzlsS1RWaw?oc=5",
-    "publisher": "Yahoo",
-    "published": "2026-12-06T21:17+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Wendy's Braces for 5% of U.S. Restaurants to Close as Turnaround Takes Shape",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQzFFb3pTRFFWN0tFLVlTYUxKT0g4OVZ1WXhIcnVLcTd0TVNxOTBJcGVCcnBOM0RWMExHQXdCVzIyRHg2OGU1TGlHNE1rTTdxamY1Qk5GMm40QUtlTktFN2U1UU1VcTJBcW1vU3dqblJCM09rQnlETm9lbDBnOHAxZWp2Y1RVc3R1WDNabU5XdGkwQW9MdzhNMXJn?oc=5",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-06T14:12+00:00",
-    "source": "Google News"
    }
   ],
   "PZZA": [
@@ -1441,13 +1441,6 @@
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSZFZwalZHRkxqMURuR0F0U1k0bjN2QU1EckdHLVVRUmZTS2dOd1g0dFJhUURJOU9MS0JacnQ4WmRkUlF1?oc=5",
     "publisher": "Digg",
     "published": "2026-12-08T19:08+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Papa John's Korea raises pizza prices Dec. 14 — NBNTV Global",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ua3hOMTItQ3lLWUZWYTB2LVQyck1GZHpReGltaWJRUnFpRjh1TmtYWFdmWFhPdGpqQnE0Y08tdXpRdUJHTkZCS0JZaHFQLVd2Rm52Z0J5QkJnQjU3OUxXSjFQQXBHVHJxYUxnZ1VvQQ?oc=5",
-    "publisher": "내외경제TV",
-    "published": "2026-12-08T06:14+00:00",
     "source": "Google News"
    },
    {
@@ -1542,16 +1535,16 @@
     "source": "Google News"
    },
    {
-    "title": "Former Papa John's CEO John Schnatter's House Catches Fire",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pUmlPaXcxUDZEcEZJOGNFWEo5YXhLYlVSNDRZMUdLR3QzVHhHeDNBcVNteElRQTc0elhJRnk4UTZfdzFWcUtsWjJFYV9mLVFrZHYyNHktUmxYZjh2a08wZUlSVW03RkFkSUlXVnRITHRTR2VtT1E?oc=5",
-    "publisher": "TMZ",
-    "published": "2026-11-30T18:59+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "I spent $20 at Domino's, Papa John's, and Pizza Hut. One chain offered the best value, but another had my favorite food.",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaUZhSGwwYjRxd2k5ZGRHS0ZaTlBiUzBYT0IxeVBHVS1DSmI4MFBfVUlPQUZnMEZ5NExzQl9FYUZTUGpkOGV5UHZKVE9qZmRhZEljTnFFd2J6aGV4WmRqX1c2dS1oWEdxQWxtOFF2MF9wNVBwV0ZiMjJidDY2WS1PUmVTLWtvTXNmVy01T3JCRmoyb19HdGFNMThYaTJFUQ?oc=5",
     "publisher": "Business Insider",
+    "published": "2026-11-30T08:00+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Former Papa John's CEO John Schnatter's House Catches Fire",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pUmlPaXcxUDZEcEZJOGNFWEo5YXhLYlVSNDRZMUdLR3QzVHhHeDNBcVNteElRQTc0elhJRnk4UTZfdzFWcUtsWjJFYV9mLVFrZHYyNHktUmxYZjh2a08wZUlSVW03RkFkSUlXVnRITHRTR2VtT1E?oc=5",
+    "publisher": "TMZ",
     "published": "2026-11-30T08:00+00:00",
     "source": "Google News"
    },
@@ -1561,14 +1554,21 @@
     "publisher": "Tasting Table",
     "published": "2026-11-28T14:20+00:00",
     "source": "Google News"
+   },
+   {
+    "title": "Did Papa John's International's Fall Catch You Out? What Investors Missed",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjN6T1VWVHpPc25xR1BqZERtZ1RfX2VUdDhzVkhQZVpMcHEwc2NFNmNmVG9YdjRpQmJKUmdXVW9kcFpPVGtWUjJwdDduUnpzYk1YeGp1N2d4TzlGRkZzZVZhc2RYcjhHanFHSHduNkdXZm1NNFdlTkFQbzFnbExBS0tCR0lxVE0tWnBzNEVuQjROLXZhaEJSRm04b1Y4WlFj?oc=5",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-28T08:00+00:00",
+    "source": "Google News"
    }
   ],
   "DNUT": [
    {
-    "title": "Family says bodycam video raises questions about deadly shooting of 16-year-old",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUEJMem1JVDBsbThiMUllcW9mUExTTVdPTF9XY0lxcEotQTJoUUEtRUNlVE5CelJ4WWc5UHFBdDZqMXpOZTBSZkM4NTRFdWdWdDhmNjhoVzFxdnh4a1EtckNjbHk5Z1hram9LTWF3OXo3T3pWSUlKRnNTeHB2cDNmUHlZMERoUTVfVzNxTWtnOVZvRnZBcXJjWGxlbVVmN2JwU3BZMV9KNUlfTEd3Szh6c2hQdk1GM2FNMGJRU1l6UUlNdlJXM0Z1V1lncDE4Y0k4b1MtRjFZYVJSU2xPWW9KMVNrd2zSAfgBQVVfeXFMUFFTWXdCTkRodUd2am9BNmcyU1ZVN24tSnpkc0ZjX1F4T0dLWEFjNDZ5d1hCRHpja2JMY0gtVjk4cWJORGR2VEpYTU1kQURBMml6ZzFmcVlqNVV3WHhlRmF3VWFhQWZ5bHFDVUlGMUpId29wTG9VVlB5eEpLU200LTFQam92VTE5Ry1TVHRpWlJWSXAyZ2dXaldYakRUcWtCd0xxSzRfVkFXSFB3eUNYcXlnbWlEYWZnMW1BTE9MeXZaUFgtWnNMc0duTS1Qbk5sQVF3M2ozSXFfQ283S1h6M1NJWTFxVVJRNkM1VUxYS2loa2tzZjNsNUM?oc=5",
-    "publisher": "WSB-TV",
-    "published": "2026-12-08T23:23+00:00",
+    "title": "The More, the Merrier! KRISPY KREME® Brings Back Annual ‘Day of the Dozens’ Offer on 12/12",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNejB0clNReVlBUmszVHMtbGd6VFY3TWJjQ0J6bUdyNXZyU0swMDZVbVFlTTQ5a0w3eVFoVGxlbDlfQlFPMGNuLXFISVh0MWhJRnVTb09ZSkcxUDhXMDFuSXlpRUpTZGFsck1SbWhPYjVjU3YxT1lMa2F4dTRHdUF4V3NteXRkdUQ3V0QtWFVjbVZrdWx3Qjd2ZVF6blV5VmVaNkR1ZElyd3pmaUI0Z0RVcmNxWmVTOTlIeW5KZFlTb0FwWUstMVA0d25vZ0hZSjltODF5NU1qZXZaRGRUVGplNC1XaHdWemwtdjRtaDdYby1BdTNDelJWdnFOeXIzcy1XcWlN?oc=5",
+    "publisher": "Rutland Herald",
+    "published": "2026-12-09T15:06+00:00",
     "source": "Google News"
    },
    {
@@ -1707,6 +1707,13 @@
   ],
   "JACK": [
    {
+    "title": "Jack In The Box Q4 2026 Earnings Date and Estimates",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaEU4ZmVSZ0FJX3dvTDlLQzFsRlBoOUo3TnRKMFgzSU9TRTQzRGJkQWRBbGI2Zkd5U2JOUjc0M3ZWaEtJV2RXNkNKd2kyTm9wNlB6TXVuUmVmUkVxRE9Hd0lTYXJhdEY1eVYyVjB5d1NVbVNsX0dsNUQ5bDczREJYMU15VkE3VGc?oc=5",
+    "publisher": "MarketBeat",
+    "published": "2026-12-09T12:12+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Jack In The Box Q4FY26 Results: Analysts eye earnings beat as shares dip",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzhNNFNTcTdMR0xZY3FWRHdkOFFzSnZPMU9rMXY5V3d6Q2g1VTdRb3RZVXJYQkVmb2ZxSDBfN0VkLW02TnZtRFZVSG10T0M1NmRnNWZtU1RweXc2U0VmYjFEQ3AxTEh5NWRIRG5FcnZPSGc2QUdEdVdLNmlzdzlKZmtLRUh1U0ZBYi1YYnJ1QWExTkFTbVlIdExuc1ZDLVhGeUlubEs2UVlSc2EwcmJpUzIxMWFtLTFjNmc?oc=5",
     "publisher": "scanx.trade",
@@ -1721,10 +1728,17 @@
     "source": "Google News"
    },
    {
-    "title": "An Old Board Game Summons a Clown Demon That Punishes Sinners in ‘Grin,’ Now on VOD",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZHljZzF1SEd1Q0JXYkJkMFZVbk44V1ljb1VuMW9iSEVGU2lDcF9FazJHSVZqSXd5YUQtck9OM1FOSFMzeXp5LVBZNUV6cldKdDNvNnR6RUlmUUNHeUdGV2VQU0h3TndXRDA1UExNdndzMUI4OHhOWlFIZWltVXNQUGU5Mk9VNWRZdkJLcDhxTF9MQnRZejBHRHVyV0ZLVW1XVnZnTEVYV2hDQQ?oc=5",
-    "publisher": "Creepy Catalog",
-    "published": "2026-12-08T23:04+00:00",
+    "title": "24 big fast food product fails, ranked | lovefood.com",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2lvWV8xOTVyRi1Vbm1OeEY5V1hMUENSNTliQjJkM2c5Q0lodXlXcVFKVXJyaVVJZUNPbXFvb2xuRWtpSzFVY3V2ZFNETVhXLThyWjhkc2Z1X01XWGtLd0YxNGo5VEhzcFV4LUtLU2pBT0htSGZ4dWY4bHJLUFFXU1oyOHhxRmpn0gGLAUFVX3lxTFB0QVVZZFR5Q282aUxWODNyamlITm5aZGdyZmN3X0dnaF9jVTRMbHlseEhsRFB0WUZwcEpxRUFxSW5FQVV1R1NwQlNEYndiVmdJN2RnSkVXblB3VGltMjRWb3JCaTFjQ1lsTTBmYU9hREZDbjJHSGFKUHRjNmJlczQtQjF0aGx4UVlkMlk?oc=5",
+    "publisher": "lovefood.com",
+    "published": "2026-12-08T14:04+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "John White Styles",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IcVB0MDlIZ2VmcWlndGxPUEdsXzI1dmluNmcycmEtTGdBb1Z6ZjRPMWhtczJZeXVRNVZnZHJXYmZlUUJkVi1vcG9tMzhaTjUzWHB4eW0yMGFUUWwtbkFWUzk1QWJKZmx4NzRFWjlpa1UwSzVubUluMXptSHBMZw?oc=5",
+    "publisher": "The Press Democrat",
+    "published": "2026-12-08T13:09+00:00",
     "source": "Google News"
    },
    {
@@ -1805,13 +1819,6 @@
     "source": "Google News"
    },
    {
-    "title": "John White Styles",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IcVB0MDlIZ2VmcWlndGxPUEdsXzI1dmluNmcycmEtTGdBb1Z6ZjRPMWhtczJZeXVRNVZnZHJXYmZlUUJkVi1vcG9tMzhaTjUzWHB4eW0yMGFUUWwtbkFWUzk1QWJKZmx4NzRFWjlpa1UwSzVubUluMXptSHBMZw?oc=5",
-    "publisher": "The Press Democrat",
-    "published": "2026-12-05T13:53+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "How to get all four ‘Rick and Morty’ collectibles at Dave’s Hot Chicken",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOXc0YmlpVDRmaFdjNXRKU2NuTmtsMUd2VnRyQ2w1ME9PdG5taWlRWUJ2b2pfam5BWW0wcHlucHBYTFpEVHJ4bzR4VmRFcElpSlFRc3ZqOHhjUXFXWEZwZlpwSldWUVNuVVRJYVJrMHhZM0cyemstNUZ3dUVOdUtKd3YyNkhjN2ZNY2k3ME1fUQ?oc=5",
     "publisher": "Attractions Magazine",
@@ -1838,16 +1845,23 @@
     "publisher": "stupidDOPE",
     "published": "2026-12-04T07:42+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Jack in the Box officer sells $5,186 in stock By Investing.com",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdXNVbm9jcXJlVmo2MkFvckdvS2NJTkY5XzBuY3Y3OVJpRkdiQ1l5ZmRWcTN1dktfMVNVTkhrZkJHZ0FoOFRObkRmZTlTY3pNYWNIWVVRZUFzRUN6Q01JVlREbmJicXNYTjFyN2ZhN1k2b05NMTJuVmtyS3Brd0RucUpiZFJrTTNOcjY5WWp4Yng4cFpFb3dETTI5dGdHR01mVEZiODZtcw?oc=5",
-    "publisher": "Investing.com Canada",
-    "published": "2026-12-04T05:32+00:00",
-    "source": "Google News"
    }
   ],
   "SBUX": [
+   {
+    "title": "Starbucks vs. Silgan: 15 and 21 Straight Years of Raises. Which Dividend Pays You More in 10 Years?",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObGpWeVhoRUhtWk9TaHcxT29INm1aa0hFOWl0M1VqZU1OZWNIUFU4VFJNcHV6VFY3YldNdkwxcnRLY20wQXZSRkhqV0kwWC1hSXdMT0tsTFdPajBQLXpzZWJOd3FaNDhCQWxEWExLa3FzNFFnMFhpbGlHVXNybEFtOXFKQ2V3LV9JbU9BRVB0YlEzRV9f?oc=5",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T12:51+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "SBUX's $1B Matcha Business: Can Beverage Trend Sustain the Momentum?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sbuxs-1b-matcha-business-beverage-121000731.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T12:10+00:00",
+    "source": "Yahoo Finance"
+   },
    {
     "title": "Brian Niccol Says Starbucks' Turnaround Is Now a Growth Plan. Its U.S. Transaction Count Backs Him Up.",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjUzRk5VWW8tUjRtcVktOGpuVk9aT3VWdUhnS0JsNHpqSHJ5YkRzODhMYm83ODk4aFdydWpXVmo5OV9OOUlwSDhlZXpDWkwzMnM0TDA0OVVrQkJrMGhXbVJENEV2bGJlc3RHWjNGemQwR29LZnRpcmw1QlloWlhQUHRDQmZra2paRGhEYmp6X0R6Tzl4bmpzQ0JicEdVby00R29WSmRR?oc=5",
@@ -1867,6 +1881,13 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUDZHdk9Vcm5oYkpqcFY5VU1wVGNuT0NmSi1ZNTdLaXdXZG54V1YyQ3V0Y3NQVWcwWjJTNk9JQjQ1UjlPckxFdUVvdVVwdU40VEYxbFhBUEpCd0JIWTJIemdjVVNRRXBLWjQtdE1PUHFNQXRUQkVXQUFxM3pzZDE3RE56UTRJLUpEZUo2SkNwNHF6cS1tX0NJVzRHVQ?oc=5",
     "publisher": "Yahoo Finance",
     "published": "2026-12-09T04:27+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Starbucks Is Dropping 8 New Creamers In 2027 & I NEED To Try Every Flavor",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTlza3diajZoMktzemNxVjhkcEpyYTVKZGNRWGVhZ0REcV94bXVnN3BSc0d6MG9aUXZqTTlsbUMybVpyQUFLcF95Sng4eFBwTEpSMXlpSTNSbkpkRWVzbVM2Qzh0bjA0WThtU05hRlgyMW0zdEZHMS1JaHl0c28yZFROWVc?oc=5",
+    "publisher": "Delish",
+    "published": "2026-12-08T22:50+00:00",
     "source": "Google News"
    },
    {
@@ -1966,30 +1987,23 @@
     "publisher": "Parade Magazine",
     "published": "2026-12-07T18:51+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Starbucks’ menu innovation inspires afternoon sales",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXNhanIwT29VOVR2ZWJBcHhkQ254VjlOLWp6RDlURWhKREVMa3VMMGZLaUZPS2M0RkN6T3FSbm5ScmNja2R1ZTVEcmpQT1VUOVlBejBxSFZuM0ljRGxEdVVEaVd2Z1pKRXY2aUlZQzUwM1JERlpuVjF6NGdVUVlTVFlBRDlpSy1FdGcwUUxuT2J2NTdqTktMVUhFT0x2Y2c?oc=5",
-    "publisher": "Food Business News",
-    "published": "2026-12-07T16:30+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-07T16:15+00:00",
-    "source": "Yahoo Finance"
-   },
-   {
-    "title": "Starbucks winter menu arrives Jan. 4 with new drinks and food",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlZmV2E4N3RiZ0xiSEFNYzBvU0h6eUw2LUZRd2MxZ2NvWVZ0UkxSRU5fT003OUhBelZ5Z3RZR3RfTHc3NWtVeUowQXJjTzgyc3RDQXdpVVlPVzZJeFliUUtiMHZ0cE1UZFNSVG50TWhzMXlaYUVFVG1aV20taE9yc29CQ3Jzb0FGM00td0IzRm1USXFzYTFiVVdVYmw5QW42cXZIWg?oc=5",
-    "publisher": "Starbucks",
-    "published": "2026-12-07T14:00+00:00",
-    "source": "Google News"
    }
   ],
   "BROS": [
+   {
+    "title": "SBUX's $1B Matcha Business: Can Beverage Trend Sustain the Momentum?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sbuxs-1b-matcha-business-beverage-121000731.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-09T12:10+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Dutch Bros Inc. (BROS) Stock Price, News, Quote & History",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KQlN2ZWdJN3BCU3l1RXFzN0RsaEhlbmdYaFFWUUFKbGFJTHZ1VzlaVjJLRFgyeFRxbVB4a0NnR0dVNzJEd25RZlZjRFl0S3JSdEE?oc=5",
+    "publisher": "Yahoo! Finance Canada",
+    "published": "2026-12-09T10:36+00:00",
+    "source": "Google News"
+   },
    {
     "title": "Lightning Round: Not recommending high multiple stocks like Dutch Bros, says Jim Cramer",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPODk4RG8waFdhYktTc21hdTFCOTFzNFRBeHBjbnZHRnE5V3hQUnhfYXJYTkJ6dW1sWE1kSTBwTWhvR29vaHZCUlRWM2RjRzNXNU9SYXZ2N0M2anNDN2F6Y2llX3BuTGtUeTlkOWRVN1lXSUw3MjJxZEJkUm5zeUxUT3dLeEl5cS1TeDhWcmFxQmQ2MDN2WXduUFpENWZ6akVlcjBFUWZBdG5GWTlPcUJuNTFVdVVvcEVRSWJfU21VaFVsS0lKOTA4?oc=5",
@@ -2037,13 +2051,6 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcE5ucndNTFpxNUVWN2RCN2dyb3Q0V1NIY0YwWHkxa2RoVEN2VEwzZlo0YkhVVllSUWpfQ1lvX2duNHIycE9SOWFpTW5YbmctV0lmXzV0NlFkcUtMbDd1OVRseGMwVkx0X2dLQlc1QXZtNFJqQkJJTGZNc01ZNy1RaksteUd4WFVKVTltenVsQnc1aGVLN2RhUFJub2p3ZGpvRWxGQksxZmw4Z2ozT2gta3dQTTVDTURGQm5VcjNQOEZPZXBpYmZZV2dUaDJ1TThDM0E?oc=5",
     "publisher": "Milwaukee Journal Sentinel",
     "published": "2026-12-07T22:24+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Dutch Bros Inc. (BROS) Stock Price, News, Quote & History",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KQlN2ZWdJN3BCU3l1RXFzN0RsaEhlbmdYaFFWUUFKbGFJTHZ1VzlaVjJLRFgyeFRxbVB4a0NnR0dVNzJEd25RZlZjRFl0S3JSdEE?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-07T20:38+00:00",
     "source": "Google News"
    },
    {
@@ -2104,10 +2111,10 @@
    },
    {
     "title": "What Dutch Bros (BROS)'s Faster Shop Expansion Means For Shareholders",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-bros-faster-shop-031438763.html?.tsrc=rss",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYjhtWmQtZUwyaVVvemNaUldYLTlKWVBWT3BCUnVheDg1VXRaTmtOSjFYTmVINjRsQS00cUhyaGo2Ty1iNnhEME15Q2JYUWdzeUJRZjJQbDN6Nlo2R0pGcHVXX2JUS0dYSE1mMGJWYzZLZWhDZm82UWVUYlpPRHR5ZVFMYXpVZ0pRakVjZmJXUXA2TERYZ2tr?oc=5",
     "publisher": "Yahoo Finance",
     "published": "2026-12-05T03:14+00:00",
-    "source": "Yahoo Finance"
+    "source": "Google News"
    },
    {
     "title": "Dutch Bros is set to open more locations. See where",
@@ -2122,16 +2129,23 @@
     "publisher": "USA Today",
     "published": "2026-12-04T20:37+00:00",
     "source": "Google News"
-   },
-   {
-    "title": "Dutch Bros vs. e.l.f. Beauty: Which Stock Is a Better Buy for 2027?",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUdleFc5d0NDZElaaGFSSzhyNUhVcHdPclBsUWlmTWRxRGZ6eFc4ZHJRdkhxclBrdkhDRWVnYThjcHNxRlVZN1FHVjh5ckdSb3g1R0ZqbFVmdW9HSjhudlNEUnZQeHUyWmZ3ajhyQzROOEhINWFlbVlURWM5YjdhNTVYeldydnhxV29uZTRFcHpXcXRGekpNR2VSbngxLVVLXzJqYUZZZnFSWXpReUpZb1Yzb18?oc=5",
-    "publisher": "The Motley Fool",
-    "published": "2026-12-04T18:58+00:00",
-    "source": "Google News"
    }
   ],
   "DRI": [
+   {
+    "title": "7 Best Olive Garden Orders, According to Chefs",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42U1hMUWVNdmtDVk1CZHhPN1EyYS1rXzluQXlsM1Fzcy0xWGpnYW5XRlYzWUR5dFZFQTQ3UjJWRTZ5TUlTNnBBb0swNm5kVi1aOWZaRE8tS1p6ai1PeXFSeTQzdw?oc=5",
+    "publisher": "Eat This Not That",
+    "published": "2026-12-09T13:08+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "B of A Securities maintains Darden Restaurants at Buy, raises price target to $280 from $276",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPazdCM0RlMHJRLW1fRFEtLTRjQXM4MXZ0MzJ0bktPRGlOczJGOHNFeXAtYVdoNmx1V0pQbnNtSUNjMEwwTFBMQUdXRWFoeEZHRWY4Mi1iX0lmckE5eEhGdkt1MGxySWI2ZTJWSGdzbU12WU5Rb2p4Smh2NU5Qd1FLc3NzZWU3RjZYd0djTnYtV1hyeUNDcHpnaW9zRWM1aUpldDZKbkhORGwzNmxNRW9GeHkzaXJNelQ4Nmc3c1hIMVpSMm1zS2JsQURVQW9lUFFqcS1QdU1fdmxUblEzTkR5SUl2MkNZZw?oc=5",
+    "publisher": "TradingView",
+    "published": "2026-12-09T12:03+00:00",
+    "source": "Google News"
+   },
    {
     "title": "Petco Health & Wellness (WOOF) Lags Q3 Earnings and Revenue Estimates",
     "url": "https://finance.yahoo.com/markets/stocks/articles/petco-health-wellness-woof-lags-212002834.html?.tsrc=rss",
@@ -2144,13 +2158,6 @@
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXVxNXBEREZ1SHBLbEpRSEJOM09FN1lKZWRXbDNYTV9FdGZMdmNnUTJiSUN6Vlg0OVd4SWhlOXp4NDcybXhZNnRDVXFwSkVuMDN0R2tyVVNKUnpJT3gxTkRobThjZTl2bjYyWkwxLURzZHJJRC15bWxSRklrR1hIZjlZRHFYVlpwZG5weEZDSklHS2ZscDQwc1E4Z1R1VGdOYkxERjFsTHY3c1JZdnMtZGk3Wl84WVl6?oc=5",
     "publisher": "Kalkine Media",
     "published": "2026-12-08T20:21+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Citigroup maintains Darden Restaurants at Buy, raises price target to $273 from $247",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWnJUNExqWUZoaXpDTkxvRF9jWTZVU0s0TTc0WHh6d2NnSEhGM3ZVbEE3N1J4TXY1Q3N0RVdSZFVsaHV0dFNnQWVXTGtiZHFhR01fU1ZFZE5TNkF1WU83N3NKakRoaFRqR3E1aGJMa2xnR0hzbjJ1TmRyamhkcHd2Y1hZLURmZ3pNYXA3ZS12YXpZN3NFNWV1NGRUQjNFNjREcGIzZU1XNzVRNGdGbUhheEZnMkdzbWN6Q2lkMGVSbF9YZC1Mb1NQc3cxdWZVZUtlNlU1ZUhmR2ZuU1k?oc=5",
-    "publisher": "TradingView",
-    "published": "2026-12-08T19:08+00:00",
     "source": "Google News"
    },
    {
@@ -2187,13 +2194,6 @@
     "publisher": "Yahoo Finance",
     "published": "2026-12-07T16:47+00:00",
     "source": "Yahoo Finance"
-   },
-   {
-    "title": "Sarah at The Olive Garden",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekN6YW9LaWFKWGg1ZlgtaW9hYlIzZlp5ckFLS0d0YTBnTVM4NkZHekRTTjFoelAtbEJUWjVLR0N4ZG9jeklKckJUaGxiRG9DZHdrbWQ5ZEJOTGdaZGJjS3hWYWNMNjYybGNpTlRKd0JMOExPb01OWlFDVWpXTHE5M0pTVGZPbktTN3FDQlNsWW5xdEdESXFmLVBuZWRDdmllUW9ZVEFvTi05WTBSR2lN?oc=5",
-    "publisher": "WV News",
-    "published": "2026-12-07T16:40+00:00",
-    "source": "Google News"
    },
    {
     "title": "Baird maintains Darden Restaurants at Outperform, raises price target to $265 from $225",
@@ -2277,13 +2277,6 @@
    {
     "title": "Holiday entertainment tips from Texas Roadhouse",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYWZtdHVyVmlFNTU4WUVESnhyY2w4T1VJckx0UDJxYTJjZmt3c3k1WExvRzlic1dWWkNCMVVxVzdLTHJXR1FlVmplNFdncUF0cWJaQUJOSUxlSjllODhZci1COVczcWczNE01S0cwQmc5S1lRM0tVUWlWdkdEcFE2NzZndHV5bktCSEhhTlJSNFHSAaQBQVVfeXFMTWJMSENSYW1lU1l5WVRfczU5alRWbDZMWll2VnJfLXQyRmg5aDVXYXliZkMtbC0xeEJvR3l2VVNOSEpnWDZOY3VCU0F3UzBNVkNORE1LWmJzTVJqODUzRzB3SmZoUEt0WTdTVE8zNEJvQjFYcXEtakN1VmduNjFIZGxoaHZ3bHNFeVYtUmxldk9Vc1Y4Sk1NbjE5aUNacVJIN2hyX2I?oc=5",
-    "publisher": "WIFR",
-    "published": "2026-12-09T01:27+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Holiday entertaining tips from Texas Roadhouse",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzEyVHlLZ2hqa0lQRTFoRmR5dmR1VThwTURsQzYtUGZuM29CeXFkV09LMFB5X1g1aUhqcFZNUlp3ZVNSZzVKNjRtTVZCUGY5ZENFeHBRV1dHem1Bcldnd0hOY1VQWDQ2anRSQ0pHT2lSZ2JVN0NrVWFoLV81emdid1A5NF8xVFBxd2EtLURiU3NPVGZjZ29YQw?oc=5",
     "publisher": "WIFR",
     "published": "2026-12-09T01:27+00:00",
     "source": "Google News"
@@ -2401,6 +2394,13 @@
     "source": "Google News"
    },
    {
+    "title": "Texas Roadhouse or Outback? Which Has the Better Prime Rib Dinner?",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Yy04VUZkN0hZem5Ya3JqTHk5b2xfQVpaUTZvdUJtM1ROdWhNZHZabUtwZHRIdjRhdVpxU1FVWkhDeWpRNklsUTcxc1JHR0piNGtmblI3YzF0RWRqZkIzeWpBOHBjZFRZSlY3SXVVZEZSQnJqOWtn?oc=5",
+    "publisher": "Eat This Not That",
+    "published": "2026-12-05T12:02+00:00",
+    "source": "Google News"
+   },
+   {
     "title": "Texas Roadhouse (NASDAQ:TXRH) Stock: Insider Gerald Morgan Sells 5,000 Shares",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOVZOUVJ0aTBPaTdFQl83TFVtUl9kQW9TVzdKUk5tREcybnc4SDl6TUxMaUxJQUJXR0hXSGJYYWlzSXFIWDFxTUtQTWl1czE5WW4xcERkYkpMX2Q1b2FrUnlfNEk1NTVUN0I2OVR3SE1JV2Z3UWhIUmJ6QjhDY2xWOU84MWxoa0U0VTdVb0trUTFTYmpmVDRVYWZFUGprVUVaR1RzS0hpcjJMMnRscXpPUnF0Y0E0bDc1cENHalhoNTY5Y0Z0VnlkVFpqUjhQRTBB?oc=5",
     "publisher": "MarketBeat",
@@ -2418,10 +2418,10 @@
   "EAT": [
    {
     "title": "Brinker International (EAT) Could Be 18% Below Fair Value After Analyst Upgrades",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMjBXZDI0TlFPZHpiT0pSalNoUk1NNk5rZUpiNGVmc0doVEF3c1c3OE00R3lFRmlmWGlSVHB4UGVqQVloZHREbVpMemNWM2M4dE03RHBvcEF5cFZPblp4Z0JJemo5djJzVFlDSHdpY3BRRDVvZ056SDliVVVGVGZUNWxLSU9tVHBDeHlPamVGbXpSd1RDRmR4c3BOSEowVTYw?oc=5",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/brinker-international-eat-could-18-091328624.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-09T09:13+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    },
    {
     "title": "How Investors Are Reacting To Brinker International Stock On Stronger Earnings Outlook",
@@ -2429,27 +2429,6 @@
     "publisher": "Yahoo Finance",
     "published": "2026-12-09T08:13+00:00",
     "source": "Yahoo Finance"
-   },
-   {
-    "title": "Brinker International, Inc. (EAT) Stock Price, News, Quote & History",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByTXY0cW1lV3BqSnB6NFZjelJxWEMxZENmd2VZR0xUV1o0MlhLOTZmWUkxTW8yc3hZLVJLWXFpR1N4TjlXMXhyTGlVRWR6WnBG?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-09T03:50+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Brinker International (EAT) Stock Chart & Technical Analysis",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzdTBHTFlIVENkSlI2azVSa0VRWkl6OW9sT05WNDVBTzAtYjVYR2cxN2VWbS1oZkxldG4tNGhPdnR0cllRVGpZQ0Iyc2hYSEE?oc=5",
-    "publisher": "Stock Titan",
-    "published": "2026-12-08T22:02+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Chili’s vs. Applebee’s: I Tried 5 Popular Apps & Here’s Where I’d Eat Again",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KSWNnLWFYYXhGM1hLRVRPUm5WaXNxSWJpZ2gzbGhFbmNKR255QVI0U2QxZHRzeE1jTUdKMXQxWWRON2RmeE1rRG9nWDVHd3RNRkNWSXhWNzhEaVZlWHg2UUdxYUdEUHA4QzdfbTZSY2x5Z3ludWY2Qw?oc=5",
-    "publisher": "Delish",
-    "published": "2026-12-08T20:29+00:00",
-    "source": "Google News"
    },
    {
     "title": "SG Stock Soars 105% in a Year: Can Its Low Valuation Fuel More Gains?",
@@ -2473,34 +2452,6 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Forget Eggnog—Chili’s Has a $6 Christmas Cocktail with a Festive Souvenir",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUZCcVNWWGRNdFFtTDVLMWlmU3hsY2lsbVh5M0RkM2FMWUU4NC1MRHdRc2VRMk1fTWltTGt1Qi05WW5kaVdILVM0MzBSNFYzejFvNWphRHhaUHJ3U3NJSjhpQzN1RFJUVkF2NkMtU2FKc1lvZVFkTXdleVdldC1xWVlCd0U2NlNTOFkxVmRreTNfVm5xLVZ5MENTWQ?oc=5",
-    "publisher": "Parade Magazine",
-    "published": "2026-12-08T11:00+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Data-Backed Risk Taking Powers Growth at Gale",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjk4ZTZzTXM0Z29VUVFLSk9QWkpNRG5XYkZDM3RNWjhCQW9VVGstNHliRC1wYWxIVW9KcFNJanhXYWdGbG4wV0RUelY1VzJhdy1SMnVzRDRMd1FKZDNJejRIamxQMkZIZUV4ZENjWG1mbkdLR1g5TTF0Smppb0ZyLUZTbWFNdw?oc=5",
-    "publisher": "ADWEEK",
-    "published": "2026-12-08T11:00+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Carson Hocevar Says Dirt Races Like His Top-5 Run Keep Spire’s Sponsors Happy",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTMzdU1wYUlUUlE4cXRKZUl3T2NGQUdQMzJxZFhONGdkNmxsSjZzZTdiZl9BUUdkOTZ5ZlhiTG12YS1McEl0a0JqRWpGcTZxTWF4UEp2aWZXQkl1QnFkUUVkMHhILWYzLWowVkI4dlNmNndwbVozOHJBTTQyQnZLeHozelJrSEJLaGI5UnNHTQ?oc=5",
-    "publisher": "Yahoo Sports",
-    "published": "2026-12-08T07:45+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "'Disgruntled ex-employee' drives stolen car into Chili's, throws rocks at windows: police",
-    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWndhRlUxZFpSM2k5dmFLaHdnWlh1LVZrTUpTQUt3eTBEZGpYb08xcXJodW00ZWdLN05oaDBKNjVwQ05TNjh4V2FNd0NzMWVWbXFkd0tZenlDTzJ2S1pxX3E2bUJ3SEM2T3pINDZ0SWp4eUNROHZ0WjFzeXZlZ3RBSEs4V1ctQVNkNUVfMjNMckhrb2dRN3d4U1M3TWh1SGJFMjdFekRDbDFRZVp4TjNvX2dGTURBZlR2RWtkd2xRRDVvX0VHdFhvc0RuLU9QOFB6eXZQVUE3V1ZLVE9RaHQwdERRU2Y4RGlQTGZ5b0lVdDNNMUJJVUo1c1BweXprZHNGakVEeXp1LUtBQVpCME1YcHVkVnhIMDNuanNmQWVUYUhaZEpBbm5iM1FZTmtOMUlWc18zbGR3?oc=5",
-    "publisher": "The National News Desk",
-    "published": "2026-12-08T07:44+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Investors Heavily Search Brinker International, Inc. (EAT): Here is What You Need to Know",
     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-brinker-international-130002530.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
@@ -2508,337 +2459,351 @@
     "source": "Yahoo Finance"
    },
    {
-    "title": "Woman goes to Rainforest Café. Then she learns a popular item looks awfully similar to what they sell at Chili’s",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdGw0R21CYm1JM0lPbW5qZV83WFRadzhRcGJTNDlkNmlqNnVKdmtBSDFVaVoyWTVpSGg3OXY3eFEyTjNQV2s3M0NHSFdrWHFMWW81TVJwcTVTZEpKeW5HV281QnBkaXk5YUxTSkZyVXhQM2ZCSENwV1Y4MWJmV0FSMVdWYnFEOU1OYV9LSUpGZ1p6WEhzUzlhMEMxczdwZ1dkOENudVhyYXNvbXdGVkNaemxzSHB1eWRtblAxWDkyaHExd3pFSWY5QVotaXZXUk91cExyWlpFMUJwTkhUb0tBZGdwMlpwekkzeWxqeUFRaGhKLVVKcE04aUd3Qm9QX0F6LXNF?oc=5",
-    "publisher": "NewsBreak: Local News & Alerts",
-    "published": "2026-12-06T20:13+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cleetus McFarland Gives Chili’s Employee a Corvette for Christmas",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWRmdHdmVIVlFJeGI2RDRFYTJuMjdERGg5NHZ6UmdHd2N1U1VTd2NVTVhIX3UwNUxmdUdQdGZWbHB4SVJ3U3lpMlBPSm9iNW5xXzU5c3Q0QXZQa3Axci1fcHlKV1VER2l0amNHaGlEeWQwdHRFWUl3?oc=5",
-    "publisher": "Demokratis.co.id",
-    "published": "2026-12-05T23:25+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cleetus McFarland Gives Chili’s Employee a Corvette in Christmas Giveaway",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fR28wc05ENlIxT3VhQWl4aGtYczdGUUR1dWh4bE1iSTNuaWNmanptWjF3RTRHTUJPVmp2d2VibWlyZjVobjFpSmJtdjRiTEp5WEJoaVJCRzAyMjIyLWRicmpMRlBmMF9aeVo2WU1R?oc=5",
-    "publisher": "Peradaban.id",
-    "published": "2026-12-05T23:22+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cleetus McFarland Gives Chili's Employee a Corvette and Free Gas",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZllXNjBQQU1HZWFEN3hFU19fT2RTTmxaSVpzdUZpSndYUjdiOE1Gb2dyLUJIVkQ2bDRtRjUtQ1Z3ekVxLTRmZHFpOUJYdU1tRG1LZDFEMWxpZ3IxUUhLc2daT3lBeE4yRmY1QUtLUzd3WVVh?oc=5",
-    "publisher": "Limapagi",
-    "published": "2026-12-05T22:29+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Brinker International (EAT) Stock Looks Fully Priced Despite Its 5x Run",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaHRPSG5jWk5JMWNJMElZSmhhOHNLS05UUGFnMmFYc3JZcGM4bGxmMHgzckJxNm1sS0xLTHlyMkN1MnNXbU1na21DS3c2Zk12QXBzZFVSUzBaX0dPUFFoWU1WcGptR3hHRUhETWFxV0d0dmczbGl5VmpNMUdQWl9ibGRLWEFvNlg3blBCb3FDLXhSMFRtaUc4WEd2QV9jeXZFTmZKRQ?oc=5",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/brinker-international-eat-stock-looks-180853143.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-05T18:08+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    },
    {
-    "title": "Brinker International Inc (BKJ.HA) Stock Price, News, Quote & History",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBVjE4QW95cFgwdHNLLVNCd3FMR3p1R3ZGUmZyS2xpVTlWSlV6NU80cDRwZXVxNjY2dFFUanh1VW85a1JRc0ZqRl96TjFRVXZjd2JCZ1ZNZmszMmlUWkpuQWJUMA?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-05T13:45+00:00",
-    "source": "Google News"
+    "title": "Chili's Stock Has Surged Nearly 500% in Five Years, but Joseph Carlson Still Thinks It's Cheap",
+    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63882920/joseph-carlson-chilis-stock-valuation?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-04T17:09+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "McFarland and Hocevar Give Corvette to Chili's Worker",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSnViWXN0OVRuWjc1OV8tWjdQam1RbHhyMTBHWGJac3lYb0tQeUZzRnNWMEh2dm5uS2l2VTg4NU9LanRGVGFDd0F5LVVpMXYtNWpaZjgxS19ScFdRX3RGcC1iWm41NDZsR183MWs4Z25lWkF0Nms2bnJhWEdCQ195X1lwSDdGcE5MWDdxUA?oc=5",
-    "publisher": "Wisevoter",
-    "published": "2026-12-04T23:44+00:00",
-    "source": "Google News"
+    "title": "Zacks.com featured highlights include Powell Industries, Brinker International, Tapestry and Sterling Infrastructure",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-powell-073400494.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T07:34+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Add These 4 GARP Stocks to Your Portfolio to Receive Handsome Returns",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/add-4-garp-stocks-portfolio-120600484.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T12:06+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Brinker International (EAT) Down 7.2% Since Last Earnings Report: Can It Rebound?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/brinker-international-eat-down-7-153013304.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-27T15:30+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Zacks.com featured highlights include Brinker International, Ralph Lauren, Stride and Cardinal Health",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-brinker-161100377.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-25T16:11+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Quanta Services and Zillow have been highlighted as Zacks Bull and Bear of the Day",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/quanta-services-zillow-highlighted-zacks-153400030.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-25T15:34+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Ralph Lauren & 3 Other Strong Interest Coverage Stocks to Buy Now",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ralph-lauren-3-other-strong-150700243.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-24T15:07+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Ziosk Names Former Dave & Buster's CIO Steven Klohn as Chief Innovation Officer",
+    "url": "https://finance.yahoo.com/technology/articles/ziosk-names-former-dave-busters-140000493.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-24T14:00+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Here is What to Know Beyond Why Brinker International, Inc. (EAT) is a Trending Stock",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-brinker-international-130004982.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-24T13:00+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "3 Solid Stocks to Boost Your Portfolio on Soaring Restaurant Sales",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-solid-stocks-boost-portfolio-125600882.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-24T12:56+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Buy 3 Restaurant Stocks Ahead of Thanksgiving Day Amid Macro Headwinds",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/buy-3-restaurant-stocks-ahead-122800023.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-24T12:28+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Looking for a Growth Stock? 3 Reasons Why Brinker International (EAT) is a Solid Choice",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/looking-growth-stock-3-reasons-164503613.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-23T16:45+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Brinker International (EAT) Upgraded to Buy: Here's What You Should Know",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/brinker-international-eat-upgraded-buy-160004581.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-23T16:00+00:00",
+    "source": "Yahoo Finance"
    }
   ],
   "CAKE": [
    {
-    "title": "The Cheesecake Factory Inc (CAKE) Shares Fall 3.2% -- GF Value Says Still Overvalued",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUpOTEhvSnFzYlFQZUNUVi1mWEdsd0FlUG1NSlhFQmZJZnV3LWxXLVZ0bFVYdVFFRGkyNzVTNjc4Tms3MmV4cENGT20tT3VjTkNIMWVFTFF2SEw5SHJicmtFcDhHaW11aW5EYko2MWdEY0ZHX281eWl6X0pPTWxRSGQ1TEExZjA2Y1JnR2dmOXRFeWlvczVFSUhNaUN4cEx6MUJ3WVF0d25tMG96QnhxSGJPWEhZUXM?oc=5",
-    "publisher": "GuruFocus",
-    "published": "2026-12-09T00:30+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "The Logic Behind The Cheesecake Factory's Ridiculous Menu",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGZaWm9YRTFoYi1mSWowLXBoNG1oX29UX1FpY0lTd3hYcmpRaVFEbjB5TFFqdDlxNzNKb3pkN091SU1xMnlaYUdIMGpmVDQ3U0V0bmZ1MzlXQXMtcWxGYlVfdnFBa05ybDBkTlMtWUR2cGNrM19wcEp2a0dJSm9PeV90aElydVBxUWdDRnFJRUY?oc=5",
-    "publisher": "AOL.com",
-    "published": "2026-12-08T18:45+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Dishes You Should Avoid Ordering From The Cheesecake Factory",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmdBcjBTdWdNQ3lSbWc1TGFjZ1JDWFdPRVZVeGZaamNhRVIzdDRyaU1scmJHTDB4bHpSblJjM1hVbmFRRVg4TE0xNnRxcVVkUjdsUF9jLVVPeFg3dDNsQWhqZ0lfdG9CZlZYLUdVVk16UVlZWVlpeDdHVVBHWlZCOXFMbVV1Z2NSRG1tLU8xQTJEcTdnRTZSUkh3?oc=5",
-    "publisher": "Yahoo",
-    "published": "2026-12-08T15:00+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cheesecake Factory confirms it will keep doors OPEN across three major upcoming holidays",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxcWlqUHRwRm1YREJuVW13ZG1uSm8zNXRoTnpMYjNQTDF0Qnd0eEhhdnVzZ0xUbWFBSi1YZ1MtSzMzcDdhS3BlUVotUm1pUlpaV1VXZUhQZmJBSHVTQV9vN29mLWxvc1doenBTYU5tY1lyZlNlczZZOGRXTkI?oc=5",
-    "publisher": "The Sun",
-    "published": "2026-12-08T14:56+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "‘This Is What You're Doing?’: Ohio Family Says Cheesecake Factory Asked Them to Vacate Their Table Just 45 Minutes After Seating Them — They Were Celebrating an 11-Year-Old's Birthday",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdG16b2NZYUUwdzd0SmYyTURFal9ZSXlmc1pBOFljd3YtWTRyaHFFVE01WkVzTWprTW1EOUpMcWhQUmppX2hYREFWV1RJTmk5ZWtDTmJFY2dlS3hYcXVFRWh0eEZVOVVjWmNxR3RXT2lOQmpiVlBzcm1RMEFXVDJ2LUpWdkgzSTZnTE9QZDJLVG5VSy1lYl96SmQyay10eFRaX2RtLW1rX2VIVGJsajdGTFpnLVF1TXlOR2xxakliNWExdw?oc=5",
-    "publisher": "RadarOnline",
-    "published": "2026-12-08T13:01+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "5 Reasons to Never Eat at The Cheesecake Factory",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KWUVpbVhGbVo1a1hQVi04a1ZuNy1UVGhFcXVsRDMtUjJOTTV6WXhSOG92ZWQtdl9fRHBnSXl5RmFBdGY0aHZwZFEwcUxNOXo0aU9aeGJ4dTFMc3VOSnM0ME5JTVZ4MjBKWnR1bjVaYTRkZkd2dVBrVDVUZWY1Ykk?oc=5",
-    "publisher": "AOL.com",
-    "published": "2026-12-07T18:19+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "The $4 Aldi Find That Tastes Just Like Cheesecake Factory’s Flatbread Pizza",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jejNGdWhqRWl0RVplT1l1QktaVGo3cm1MNndYakNzSEd0cUxleEpDNjdYVHlldENJYmI1cnduRVZGczNwSXR2T3ZCak5MTVVrV08xbTFhSGh1R09yWDVaU2FQY0ZFWlNpY3F0T0hwQmU?oc=5",
-    "publisher": "Parade Magazine",
-    "published": "2026-12-07T10:35+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "The Cheesecake Factory Incorporated (CAKE) stock price, news, quote and history",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55c3d3akQ3dUVNTVJNSGJtZ1NqNy14WFVJNm5UaWo0Z29UeFVKU0VONXAzWHh1Sk9vWEw5Ymp2RHJxandWV2k2TURDNFo0NDI3a2c?oc=5",
-    "publisher": "Yahoo Finance Singapore",
-    "published": "2026-12-07T01:00+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cheesecake Factory in Concord set to open on Dec. 8",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTHRwOEMwQ3h0cXpMT21IaFdkVzF6MFJYRjhHNWVBc3QybXhQSG9XS283MDBEdzQ5aW53b3VMcXdOUWk3YUx6WEVRdDBYOTgybzh3WmJqYnVTdFVKZVFKeHdqVDBGVERSSFNZem9FclVXakdaWmsyekRwTmNQZ0ZnZm1saVRhVmNfTXdWcy1HZkRUYlpMYXZPbEU3Mmo1eEhWTkxrSVZ30gG6AUFVX3lxTE5DRTdyc3dKcDNSdG9qUGZQZFR4ZHAwV0pxdGM5VFhrajF1VkkxU09SejJjeEx0TEJoN0dKcmIyMEF3aHVfOE5QZHN2S2czQ2NUYlhoblNTNEhTdnFwNXJMUERxSUFfUUd0Q25peDFRLTNTN09VYnJGS2RONWlFWFF2aXBrRlpDWnpDV1MzSThCbS1NbGVJSW9FMkxCRXd0YWd1TER0Z3NYVUpiMThVYk4xLUJJbGtma29Mdw?oc=5",
-    "publisher": "WSOC TV",
-    "published": "2026-12-06T16:00+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Cheesecake Factory (CAKE) Stock Trades As Expensive On Cash Flow",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT25tdXpENnBPdElmYjBvTGpIWVhPeHhSVnFNWGtGeEFEWVNXeGV1SEJNMkFHaGhqcVFCLTZBOFhsbzNHZjZMSzNwZ3dXOC1DR0IzTzdsd01Fc29sN045UTR4dktEbFRWSjdOeDVxd29XVGswOTZ5Rl9ZR2dfNWpoaWtqTTZ2WWVMSU1SakRDSWJkTVZVNEZPMzJHUi1OZGVoRVRN?oc=5",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cheesecake-factory-cake-stock-trades-130915917.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-06T13:09+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    },
    {
-    "title": "At $50, The Cheesecake Factory's Filet Mignon Isn't Cheap — Here's Why We'd Pay It Again",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTG9pem9kQndoWGpXU3l5d25sb1ZSdnhwTGZMT25kaWE0VFc3RnZoM21pRDdPdnF6SFFJMFE4bFJvbE9uelZKNkhWUXEwM0RKZFZkZ3hreThpYTYyZzhGNF9TN3RtOFlyd3VCNjZza2pOb1hfRW9iT2NSQ1pkUFVydlB2UEFQQ2NnN0w4WVVkQQ?oc=5",
-    "publisher": "Tasting Table",
-    "published": "2026-12-05T21:00+00:00",
-    "source": "Google News"
+    "title": "The Cheesecake Factory’s Peppermint Stick Chocolate Swirl Cheesecake and Holiday Gift Card Offer Are Back in Season",
+    "url": "https://finance.yahoo.com/small-business/articles/cheesecake-factory-peppermint-stick-chocolate-131100187.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-01T13:11+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "Fettuccine Alfredo Is A Best-Seller At Cheesecake Factory, But This Rival Chain Makes It Even Better",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVE9zeTY0N3JKR0xJbVYzRjBQZ2ZEM1pxdmtqcXRjTE5JVGlfMVZ1dGxlYm9HdXEzdC0yU2wyeXU3YklHTXRBMWw5aDRtUmNrVXk5dkRFdTExUUlMdUNFc0FtaFBDYldGU1NqS3gyWU1WbHhPbEM3Vnhmby1pUWZESnl4R0ptZ1UyZWMxbXh3NTZKemI2bjEzZw?oc=5",
-    "publisher": "Tasting Table",
-    "published": "2026-12-05T20:40+00:00",
-    "source": "Google News"
+    "title": "Cheesecake Factory vs. Cracker Barrel: Which Stock Has More Upside?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cheesecake-factory-vs-cracker-barrel-122600107.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-27T12:26+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "Trump fires at Obama after Cheesecake Factory insult",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KTHlmQVhLMmtVekhwSHFZQ2FUX0RURTl2VVFlWExsaENjZ3hiXzc5dmNvS2pRUEtaY3ZvdGpaQ0d1WGdiMWtUcmFySHdVZE1NdUl5VldlVmF4Q2ZHUFJpXw?oc=5",
-    "publisher": "Cincinnati Enquirer",
-    "published": "2026-12-05T14:50+00:00",
-    "source": "Google News"
+    "title": "Why Is Cheesecake Factory (CAKE) Up 3.7% Since Last Earnings Report?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-cheesecake-factory-cake-3-153008352.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-26T15:30+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "The Cheesecake Factory Stock Price Forecast. Should You Buy CAKE?",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEUWlsd2U4VkNsX0FydmRpeGtndXQxZXV2akNQazJFdnpQeHNDX2l3RFZ4c2RYazZybEpEUHhLb1NodjR3UU4wMg?oc=5",
-    "publisher": "StockInvest.us",
-    "published": "2026-12-04T22:21+00:00",
-    "source": "Google News"
+    "title": "Cheesecake Factory Sees Younger Guests Fuel Sales as Flower Child Expansion Nears",
+    "url": "https://www.marketbeat.com/instant-alerts/event-cheesecake-factory-sees-younger-guests-fuel-sales-as-flower-child-expansion-nears-2026-11-25/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-25T10:12+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "Ohio family goes to Cheesecake Factory to celebrate their 11-year-old’s birthday. Then were asked to vacate the seats after 45 mins: ‘you served us bread and drinks’",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObUVMcmRrcTNzZ1VwdTVLU1V0cTdSZHlUNXVtYllhZmd0eURQbmpzdktzdWxnOHRRTV81ek9XTnFZUEtnV0F5RHpiQ2R5eTBYSjZmR0tHYWFWUTBXUTJvU2VPengyTV9lcy1MazlkMmlneldrMmxHcC1wVXpaaGxJUXFDaUduZw?oc=5",
-    "publisher": "AOL.com",
-    "published": "2026-12-04T19:30+00:00",
-    "source": "Google News"
+    "title": "Target, Biotech Lead 5 Stocks Showing Strength In Brutal Market",
+    "url": "https://finance.yahoo.com/m/0f048bc5-2209-3ee9-8c8a-f4c95d167c07/target%2C-biotech-lead-5-stocks.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-21T16:10+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "The Cheesecake Factory brings back peppermint cheesecake",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXplQVZaS2dObEhrcGk3RFBWT0ZFbTNwUDNQcXMxN2E3NWI1dzZNS0pmVW5qOUlLQWlJM2Rjc3VQV1ZNeFVoU2czdGwtZ0dfRWpmTkhta2JkMy1JQTJkUUpIXzlKY0dfTFk3TWtCdE5PdEgxVjN0cGZIYkhGUllMLU1FRHBzLVhBSDIyX2NvY1dad1dXTnhMUmlzMA?oc=5",
-    "publisher": "Bake Magazine",
-    "published": "2026-12-04T14:34+00:00",
-    "source": "Google News"
+    "title": "Dow Jones Futures: Techs Tumble, Anthropic Dives After Ugly Market Reversal To New Lows",
+    "url": "https://finance.yahoo.com/m/9e02231d-41cd-31ac-b37f-993325b8a4ca/dow-jones-futures%3A-techs.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-20T12:55+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "5 Hands-Down Best New Cheesecake Factory Menu Items Of 2026",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHVlRlNmNlk1ak9fdG1RY3RPR3JCUEZZTm5lZnB2WnhRdXBmU2VPaXpzb09XZnp1Rlpsak5xSENnOTZ3WWxKNEIwdVNvajNFdnd4RWRTekhmY3BEbGlka2dHYkw5M0ZielJYSUl0Qnc4SHRZZnRYRHpZTlg1V0JkVUhWXzBha2w3?oc=5",
-    "publisher": "The Takeout",
-    "published": "2026-12-04T13:00+00:00",
-    "source": "Google News"
+    "title": "CAKE's 99% Rally in 6 Months Puts Valuation in Focus: What's Next?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cakes-99-rally-6-months-150100915.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-19T15:01+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "Copycat Cheesecake Factory Louisiana Chicken Pasta Recipe",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFQ2UDh6d2N1d3k0S0xkdU4zWFpwMzhPUmwyaVhXbW5pN3g0VW1keUFJWUtIMWZDamQtd0EyRUQtbkhqSUFtMXI4OTl6Y1JSR1pFU29pTHloLU1zT05tWFhwQXQwYmZxWTVQdFNCR0hCVk51MHFrU21hSGpYMWpFVXRkSWZWQnpJazM0akZnN3hZMGoybDhYOTFnanlWQkE?oc=5",
-    "publisher": "Yahoo",
-    "published": "2026-12-04T13:00+00:00",
-    "source": "Google News"
+    "title": "What Moved Cheesecake Factory Stock?",
+    "url": "https://www.trefis.com/stock/cake/articles/626942/what-moved-cheesecake-factory-stock/2026-11-19?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-19T12:45+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "The best birthday deals in Hong Kong with free cakes, wine, and meals",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWZRQVZWNVptTGRXUVc0cndjR0RXVk5Ub01DbkxZS1BvT19rT3dZMWlxaHVBTXhtUUpxaUIwenFtSjRXc1M2RjY1aTVNT0NZTnZjUm1DTEZHbUhOT2NwMnMwXzJyZVZsakVTS0ZwU1lHakc1TFJjcjVmOEUxbkZfdQ?oc=5",
-    "publisher": "afoodieworld",
-    "published": "2026-12-04T02:36+00:00",
-    "source": "Google News"
+    "title": "CAKE's Younger Guest Appeal: Can It Sustain Brand Relevance?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cakes-younger-guest-appeal-sustain-140200862.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-16T14:02+00:00",
+    "source": "Yahoo Finance"
    },
    {
-    "title": "A Grandmother Says Her Family of 11 Was Seated and Served Bread at Cheesecake Factory for a Girl’s 11th Birthday, Then a Manager Said, ‘I Don’t Have a Reservation for You’",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYTVqc1NoVy14REpKRGF2WUtjM1paVVEzQ29IWkpmVlp5MEZGTDRXTUhmNjRPaVpoN3JKcEp5Zl9RZ3NNejVPd1lzVGE2YWpKeEFGMlBoWUxWeFBiNlZ4b1JnZ2ZZUXlTTGhjT2VRc1JQRnJXbFkyV3ZlZXp4djA?oc=5",
-    "publisher": "AOL.com",
-    "published": "2026-12-02T20:30+00:00",
-    "source": "Google News"
+    "title": "Macerich Acquires Oakridge Mall in San Jose, CA for Approximately $250 Million",
+    "url": "https://finance.yahoo.com/real-estate/articles/macerich-acquires-oakridge-mall-san-120000761.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-16T12:00+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Avantis U.S. Small Cap Value ETF (AVUV) Sells $36.8 Million of CAKE on Nov. 12",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/avantis-u-small-cap-value-110416748.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-16T11:04+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Baron Small Cap Fund Exited The Cheesecake Factory (CAKE) Following YTD Rally",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/baron-small-cap-fund-exited-151855474.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-13T15:18+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Is Cheesecake Factory (CAKE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cheesecake-factory-cake-solid-growth-164502549.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-12T16:45+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Will Cracker Barrel's Stronger Cash Flow Help Fund Future Investments?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrels-stronger-cash-flow-134400761.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-12T13:44+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Has Alliance Laundry Holdings Inc. (ALH) Outpaced Other Retail-Wholesale Stocks This Year?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/alliance-laundry-holdings-inc-alh-134002586.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-12T13:40+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "The Cheesecake Factory Makes Holiday Shopping a Little Sweeter With Special Gift Card Offer",
+    "url": "https://finance.yahoo.com/small-business/articles/cheesecake-factory-makes-holiday-shopping-131100467.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-12T13:11+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Can Cheesecake Factory Sustain Its 15.2% Comps Surge Into 2027?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cheesecake-factory-sustain-15-2-132700095.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-10T13:27+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "The Cheesecake Factory business should not work",
+    "url": "https://finance.yahoo.com/video/cheesecake-factory-business-not-223122245.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-11-09T22:31+00:00",
+    "source": "Yahoo Finance"
    }
   ],
   "CBRL": [
    {
-    "title": "'FALL APART Tender': The Hearty Cracker Barrel Meal Fans Swear Tastes Like It Was Pulled From Grandma's Oven",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vZS1mNUdjdGxrUU5xeUkydnR5dXZ1MExFM3Z0a0ZPb2w0VXRCWVpzN2M5OXczc3Fad3Mwa1BPZ0RidUkwd3FvMTctUUpmYWdBVTJoc3FpMGU2S0E1V0ROR05YMzRxTEo5VEJRNTBidUduNWhIYmxz?oc=5",
-    "publisher": "Chowhound",
-    "published": "2026-12-09T13:05+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "9 Cracker Barrel Christmas Finds That Look Straight Out of the 1960s and ’70s",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFdCTHlZZ25uR252engtMmRETHhqTEZ3eFgwUDkzMWZMN2dWWm5QQTd4TU5vSFZSdEk4X0dka2FURzk2d05lZUxHMWZ5SXBwaWtYWGN6MHBGSmhRWWstU2N0UFEwMkFBN3A5a2wtM3hrOHhvb0Q1UV9rMWpxV0hLbW1XU2pSNGhoMnd6cTJNTVJ0MTNqRTNUNnFyZGlNUTU2dVg0MA?oc=5",
-    "publisher": "bestlifeonline.com",
-    "published": "2026-12-09T12:03+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel is having a moment: happier guests, higher sales, and a logo comeback",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLWZTaUpST1ZOQXlsckN2TmVSRWU1cEdTeHVGOGg3dmlxLVhnVXlWa0RncXZsdGpiMlhUSWl3V2NlQVRrUjEzQ180TjFXUTJXakZEdlBLSlV6czczWWNzU2dwSklNUEx2eEljalM4SjdDZnlLWW5jTGpkc0FuLUhlVG4xNl9rUjdSUTFrWkhHY1ozblBEa3NiRWVaZWNoN2NfSUZ5OHNMMXVuTFUwOWdDQkJTOFk3Q3NTY1HSAc4BQVVfeXFMTzdKQ3IxX0VJY0lscGwwbXNEUElVQzNwVzVGanJQZGR6RHZLMk00T1Y5bUc5ODR1a055VXRJWGdrY1dGdjNJaUdaRXN6Y2VBQmNJWGFGMnEtY0VWWkRndVY1bHQ5T3F2bHdqSVZYRE8xT09ZTjNzYUcxSjgyUWxqY3Iwbm13T1VvN1RWRXFmT1M1MTJQVTJWYkViYl9GUW55MnN2YlJ4QlJwVjQtZ0NzamR4ZmotMF9JU3NZUXRnUzV2MmE4R1NFZWJVazV2MlE?oc=5",
-    "publisher": "AL.com",
-    "published": "2026-12-09T10:30+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel’s New $75 Christmas Stocking for Moms Is Packed with $350 Worth of Goodies",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVV2LVUxSzlhWThLdmJBTjAwN0hzMlUyMTVORFFqZllRUmtuWXhBLUlPVHVSSEp3MDJIMDVHYXY5cFVzcWNPRXB3Um1UVXM4RS16Z1pUMDRxX1daVFVPMWVRdnRwY2VBZDNqNmJfQUFuSG1nUnNqTjR2VVlEVXNOYXhvX0ZGSlBIbHFoRE4xRXM3SDZGZ05rdHVMTHB2OW8?oc=5",
-    "publisher": "Yahoo",
-    "published": "2026-12-08T22:33+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "2 injured when gun accidentally discharges at Cracker Barrel in Benbrook",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91c0wwUVN5SFk1Y0diTTZRZm9ONWc5ZG1lTFpBQi0zVW55YVN0M2ViNXpNTEpsZUJjcWE2WDVyU3U1T3lIQ2VxazVJRUgwaTRqUGF6bUpHN2pQblJHRXYtd2tXMjBVcWlQYnV5VFYwTnliX1ZvbTBv?oc=5",
-    "publisher": "Fort Worth Star-Telegram",
-    "published": "2026-12-08T18:50+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Inspire’s new CEO, Cracker Barrel’s positive comps, and Sweetgreen’s turnaround strategy",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaVBNVDBBa01nM3R2VndRcno2Q3poUlR5bDZOX25UMlNDeU41RFpRS1pRajQySnJQLVFXOTQ5VHByMW9nOXlfNElYeEFpT0MwN2Z5a3RLWXRxNE91bC00bFFPM01tS2swbHdyM3BPdFFjVzdWcGJOYkxiLXQ4N3J1WnZnVy10Y3dEN1lPdU1lZ25oV3YwRi1Id0RmMXlkSGpOSEx2REVnQ1UzendiWVhTM2NYUkQ3dFZQNGFza2JqRE50MGFlTGhv?oc=5",
-    "publisher": "Nation’s Restaurant News",
-    "published": "2026-12-08T13:57+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel is here to save Christmas",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX2Z2MnhGTnczVHU1cFl5X2lGSEg2eXd6ay1LUElibTVlQjZPQURxaTZVa242UkljTEd0OGp0NzI3eGpuWEJVaUZuMTFZbTBkX05VSkhQOGZkVFhaVW91UGdUWS1PMVVFc2dKdHFrNVktRUhMNHZKVVVEREp2OURqNVFaU3dfalNyc0ZqM2ZxNTJfRzgyRXhEVmZ5aWxEa1huVnJJajUwWHNhOXlHaHF1d3hR?oc=5",
-    "publisher": "KSDK",
-    "published": "2026-12-08T12:43+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel Old Country Store, Inc. Announces Executive Leadership Changes",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc3VGYVdtbVBjRGxRNTR1Y3lfdnRheVRqczFOZU5NQktHY1RkUXMzb0tGdTFrdzJZZFZBRHRPa01TWnozVEh3UDR3NHRaZGl0QmFJdUdSamhoTko1VWlrdXVLQ3JNam5aWXdhT3RiRmJfdUF2XzRBeVVwZ3lDZnU1VlN4TUlsbThkcGJzb25JbVZNSUtIbm5EeUNhcEFxZ0FMbzlLY1p3Wk1IUWs?oc=5",
-    "publisher": "Nasdaq",
-    "published": "2026-12-08T12:20+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "9 Cracker Barrel Christmas Finds That Make the Holidays Feel Like They Used To",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWJnWUNkczBmTEQ5VlotOVhqdzh4TzFHbnJtc1NXRnk0QmpxdEo4NTZ6N1Z1ejFQUW01TE0zaVhnTFpFMjFWZVYwMTIxYUFpVG01TFYxWDV4NzA2RWFjX0hWVGh2Y24yZzNhekNkUXFnd2hJQkpuaUtxSDd2MndvUHF3?oc=5",
-    "publisher": "bestlifeonline.com",
-    "published": "2026-12-08T11:21+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel launches US$75 Mom's Stocking",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDd29YRTFvUkl4UXlGUXZ3MFNwa19tY1BmcmRVZko4bU9lTW5OUUFNYUc0dG9nbExORU9TUGdTek5UTGtUcVRranlSU3NyMmtwbDJMbUotaHZ0TjJSMm5teHZ5bnctdVNq?oc=5",
-    "publisher": "ContentGrip",
-    "published": "2026-12-08T06:21+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel Is Selling $75 Christmas Stockings With $200 Gift Cards Inside for a Limited Time",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORmtYUTlpVW5ZNHZGUWxVc0pWUklJeXFRQ3JTZlg3TEtRYVh3M0ZSOHRTcUlsNUUxdmdJaUstYkZvSTkzbVQ3enQwdW4xSFdoQnlvS3NPY3JkNDJvTDlYM3NEQ3Z1d1JOLW1iNGYyVF9pRHMzeGI4aDNicUUwTU03TmRyenR3UFkyemN1SWdrZEEwd0w4RTd0V0xyc1k3dkVRWU5qS0YtUGlNRXpnREdNUnp2Mk1iTDdQbHc?oc=5",
-    "publisher": "Parade Magazine",
-    "published": "2026-12-07T22:43+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel Is Selling a $350 Christmas Stocking for Just $75—and It Includes a $200 Gift Card",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOWlxeDRySEdCWUtnYml2eDVsOFhJa2RlbFRNR09mU1pNRGdVbTlfbWdULTlhZkZsajA1SjIwVWdCV3F1cWh4bld4Z3d0N2E0MElHVnl1VHRaQUF3dXZlcHlEckswNExtTG51WU4zdlRDOFNRaG04NnV2RUhReWx3S1R3NGw4V0E?oc=5",
-    "publisher": "Taste of Home",
-    "published": "2026-12-07T21:41+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel went from MAGA lightning rod to belle of the ball in just 3 months",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV25XYVdKbHJPRTlxZTFlUmhfVkpORlNuWk9fNlM3aGlXbWU5MWMyVzU2NUdEUGJlUTdjeUNidjFMWll1TkVabjY0Y053QmZsY2dxRkd4cnJ2U0xXRVpRWFZxRFd0T1ZRRF9CUHZDWW00VTZtWDFyMEUwSkkwNm1xa182WUVDMy16aWww?oc=5",
-    "publisher": "Yahoo Finance UK",
-    "published": "2026-12-07T19:03+00:00",
-    "source": "Google News"
-   },
-   {
     "title": "Thanksgiving Day boosts casual dining traffic",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWh4MVNjcTZzaW5XOXc3XzE2RS1PMGVUTjVBLVcxNkRFSjhnN2x1Um9kYU5Od2xOYTRqcl9wSm94Sy1oXzZ0cnJrU1U4dlpiX2dqcnJvMjVia0x3WkZqVmpKRUVsZW5WVndNUmJkcGJuM3R2LVI2RGxrdFZZTUlEWHFUbnlXQ2ZDenJHYlgzQXI?oc=5",
-    "publisher": "Restaurant Dive",
-    "published": "2026-12-07T15:37+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "Cracker Barrel Has a Fix for the Most Forgotten Stocking on Christmas Morning",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORUFlUlZSSDJQMGhHcWNZR3JINGhCVWxzZDVER3I3QmJtX244a010TGFVSnFsajIwZFdjTnJPckZIVkYwV1BGSnA3TkdMZWk3WVBXNlJIb1RiYzBaR2lRZ0NYcEFYMVdtc01OT1loV2p4UTg3NUx2aExpZlpVUXdUM0NnOTJPQVJLdFJ4ejN1R25WS2RBYmJITnIxT0FnRkZaVHVrQzd4RjlTTE9qZUgydVFOb1pjemp3TlpXWnVjTUpMd1M2ZklrajJTQi1IQQ?oc=5",
-    "publisher": "PR Newswire",
-    "published": "2026-12-07T14:00+00:00",
-    "source": "Google News"
+    "url": "https://www.restaurantdive.com/news/thanksgiving-casual-dining-traffic-placerai/876296/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-07T15:33+00:00",
+    "source": "Yahoo Finance"
    },
    {
     "title": "Cracker Barrel Q1 Earnings Call Details a Higher Outlook",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUZHZHB3UklfQU52WXBnN0RTVTVOS0F3TkVZRFJnYmxhQzNhRDFyS3ZXWEh5bHZIazNmWmdCcTdISVoySDhIQTcydHlab1BSWVlUaDFQMmE4NlowWjh6aXprMVlEWXlPVVdEbGx2WHkxaXRHN0dOSGt6UXdmejRKb0FMZFQ1LVk1WmprN1VXTG1JbHNnVVBBcEJPRHNPR1oxdkI0ZWU5VE5kb3UyRU45SUZR?oc=5",
-    "publisher": "TradingView",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrel-q1-earnings-call-140000241.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
     "published": "2026-12-07T14:00+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    },
    {
-    "title": "9 Cracker Barrel Finds for Anyone Who Misses Their Grandma’s Christmas Kitchen",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnhfWHM2U3E4NkVfTVQ4Z0dnakxUWmphdDVDdWJJR2FNOWhOaUhYaEtDakhVOVpNOTNDcGQxNk9oS3hKSVB3SElrZ2s0TmtqQmlWUFc4bGtLODZYU0F5N2wzd2hVckxxWHVUUkZTeDl0bzlWWnN4U2FMaTlRaVpyNVFpZk1HN1hubmlTaUFEaw?oc=5",
-    "publisher": "bestlifeonline.com",
-    "published": "2026-12-06T11:44+00:00",
-    "source": "Google News"
-   },
-   {
-    "title": "9 Cracker Barrel Bathroom Finds That Look Like Antiques",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLTBPa2R4QUM5UklhM2tCRWZBNFFMSFlhS0hLVXMwYzFDUGJBUmptcEJEb1VzQUw1TEZkX1FBVHVWbk9HLW5aZ2tvWDZPSS1JTHVnVzlXSVZQcklEbFNpSDdHTVVUOUl0aVA1eXRKb2piNVN5bV9wSlJtMTZjeldmWmU3Z0hqUE05MDcybEpMcmloRnp0UkNj?oc=5",
-    "publisher": "bestlifeonline.com",
-    "published": "2026-12-05T13:17+00:00",
-    "source": "Google News"
+    "title": "Cracker Barrel Has a Fix for the Most Forgotten Stocking on Christmas Morning",
+    "url": "https://finance.yahoo.com/media-advertising/articles/cracker-barrel-fix-most-forgotten-140000819.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-07T14:00+00:00",
+    "source": "Yahoo Finance"
    },
    {
     "title": "Cracker Barrel (CBRL) Stock Looks Near Fair Value Following Its 179% Run",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFlpMEhKV1lGTWlrS05tenRXckhuT2ZveF9vSUxYaDJ2MUpDaEhPZ1pzNVByTV83cVhFSkh1TXlQX2pyUmZVeWNxRzdHVFNuTlJrd0dXbVlzOVlWd3FCN2ZQZzhVWThZQWtiTDdDYl9GN0ktblJSMnVNVmpqZS0wTDRRZzQ4UGxySDgyb2xtY1pNeVFEWXl3LVZzR1A?oc=5",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrel-cbrl-stock-looks-091512256.html?.tsrc=rss",
     "publisher": "Yahoo Finance",
     "published": "2026-12-05T09:15+00:00",
-    "source": "Google News"
+    "source": "Yahoo Finance"
    },
    {
-    "title": "Cracker Barrel Old Country Store, Inc. (CBRL)",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQelBzbGwyQU9jdXlTSUloNkhVYkR6MXVxd2RCRkJzSUNLX1ZWSUJpcmJ3Mk43ZXlEUWUxWHVDSERfeVR0ZzJGVXJVVmpDUkEwbW9YelZ4WkFPSVEtTWxveXBYV1V4Qk1ISmY3Sk4tYXYyR2lUZ1dXU3NkQW42NzFfdEVOTW1mY3REWk5lRlJsU0FHUQ?oc=5",
-    "publisher": "Yahoo! Finance Canada",
-    "published": "2026-12-05T03:59+00:00",
-    "source": "Google News"
+    "title": "3 Consumer-Centric Stocks to Consider After Earnings: CBRL, FIVE, TCOM",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-consumer-centric-stocks-consider-221100783.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T22:11+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Cracker Barrel (CBRL) Upgraded to Strong Buy: Here's What You Should Know",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrel-cbrl-upgraded-strong-160003117.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T16:00+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Cracker Barrel Beat Earnings Estimates, But One Number Should Concern Investors",
+    "url": "https://www.marketbeat.com/articles/cracker-barrel-beat-earnings-estimates-but-one-number-should-concern-investors/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T13:45+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "New Strong Buy Stocks for December 3rd",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-3rd-093400434.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-03T09:34+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "How Cracker Barrel is Getting Guests to Spend More",
+    "url": "https://www.fsrmagazine.com/feature/how-cracker-barrel-is-getting-guests-to-spend-more/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T21:23+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Cracker Barrel: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/02/cracker-barrel-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T18:08+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Cracker Barrel Old Country Store, Inc. Q1 2027 Earnings Call Summary",
+    "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-cracker-barrel-old-country-store-inc-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T17:49+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Cracker Barrel sees first positive same-store sales since rebranding controversy",
+    "url": "https://www.nrn.com/family-dining/cracker-barrel-sees-first-positive-same-store-sales-since-rebranding-controversy?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T17:33+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Cracker Barrel (CBRL) Q1 2027 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/cracker-barrel-cbrl-q1-2027-earnings-call-transcript/?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T17:12+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Cracker Barrel: Fiscal Q1 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrel-fiscal-q1-earnings-161614784.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T16:16+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "What Cracker Barrel Old Country Store (CBRL) Said on Its Q1 Earnings Call",
+    "url": "https://www.marketbeat.com/instant-alerts/transcript-what-cracker-barrel-old-country-store-cbrl-said-on-its-q1-earnings-call-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T16:14+00:00",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "Cracker Barrel Old Country Store Inc (CBRL) (Q1 2027) Earnings Call Highlights: Revenue Tops ...",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrel-old-country-store-142041196.html?.tsrc=rss",
+    "publisher": "Yahoo Finance",
+    "published": "2026-12-02T14:20+00:00",
+    "source": "Yahoo Finance"
    }
   ],
   "BLMN": [
@@ -2985,25 +2950,144 @@
   ],
   "DIN": [
    {
-    "title": "Dine Brands Global, Inc. to Participate in Upcoming KeyBanc and Mizuho Investor Conferences in December",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dine-brands-global-inc-participate-213000314.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-12-02T21:30+00:00",
-    "source": "Yahoo Finance"
+    "title": "Third teen arrested in shooting outside Evans Applebee's",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY084VXE0S3BkdnpYZS1fUF9QS01VUEc3bzZZU1JUUmJsTkxJNlI5aXBfVmVJWHVWTWlJbUVoV0lSaTV2N0RYNVZiQXRHRVcxamx5NXZsRzctZjVsQ0tfUHphcllmcVl1WVNvOURYQklNSUdaMXVEWmZ4WlYwTzJ0TU5rZlZPdm91QU9WXzBKa28zUDBuQWE5R0xTZUtoOTBmQktmNGpUTkRnRW1LNzAzYjNLZXpDZnVyZEVMZFQtUQ?oc=5",
+    "publisher": "The Augusta Chronicle",
+    "published": "2026-12-09T14:18+00:00",
+    "source": "Google News"
    },
    {
-    "title": "Dine Brands Global, Inc. Announces Fourth Quarter 2026 Dividend",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dine-brands-global-inc-announces-130000568.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-11-20T13:00+00:00",
-    "source": "Yahoo Finance"
+    "title": "Another teen arrested in shooting outside Evans Applebee’s",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUG9Ub2NZWjc0UHBjbU82b2Z5MnFWSE9fVWpZSnZiNDBDaGxmbFl1NjlWMjBPVnQ3Snp5dGs4a3lITV9uRHg5TDdxSDVQbzFrTWJjc2RYTlZ6emVSU3hucGV3X204dDFqc1pXRlN6RC1yRXpDNTFPOXlmaGNCcjU1bThQZHJ5dmhiaTZTaXlGZFrSAaQBQVVfeXFMTVg4T2dNMlhlcGtfQ3AtTzlmbzNPQlk4Um1Bd3N6ZEJsdGJBOGEwbzgyMDJaSHp6NlpaNnRyMVM2TlNuZ1Y3MlNRbGw2cWpWYnlTdi1iWWNrVUo2RjMyTUNtSDFpUGZNN0RISWg0VVdNUEtUczNXRUFKYk9BcEh5T0ZMRERHWG9pc3NKVHNIdlJOZmk3MGtjU0t0NHpKWlZvNUxpWC0?oc=5",
+    "publisher": "WRDW",
+    "published": "2026-12-09T13:42+00:00",
+    "source": "Google News"
    },
    {
-    "title": "Applebee’s Brings a Frosty Twist to the Holidays with New Cooolio with Don Julio Margaritas",
-    "url": "https://finance.yahoo.com/media-advertising/articles/applebee-brings-frosty-twist-holidays-130000356.html?.tsrc=rss",
-    "publisher": "Yahoo Finance",
-    "published": "2026-11-16T13:00+00:00",
-    "source": "Yahoo Finance"
+    "title": "IHOP worker stabs homeless man charging phone, puts knife in dishwasher: sheriff",
+    "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNTXU3WEszU2xsODV3cGZGb3dULU1OQkFaRDhmdEFXY01SWm4wWmJHTHk3aXBlYkZwY1ZySFV3SXdEYnRuMnVPdFFNVnZYamhNUlZ2Z1NFVkFBMEcteXhYdFVsMXNWWTV5djY3YUNjN0hhUU1rOXprRXBrblpvcUZxMHJOekgxVVg4VFczNW1fMGVuNGtfaFdBei0zRDFyelVKV1E1WmNVcVQ5blhqZjdvMEdqQXFuc0RQcHlRUE93TnRtOUpoRjQwd3ZtclBhcy11R2tNUExOT2NxOVlkS3hPMU5pOE1jdnlpRm16Q2YwYkh4bUlPMDZRbl92Y3gtU2NLR2kzZjJxU095dTFnNncxVGd5UEo3WkkxTFplcXhvZk5sNTRmRWRMUUhPRmJJdUZGb0VHSjlUVml5SV8tUWQzZHExdFM4b3NGTE5XTUF5MWpvLWZoN3o0QUxHekZzQQ?oc=5",
+    "publisher": "WKRC",
+    "published": "2026-12-09T06:31+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Kingsville's new dual-branded IHOP and Applebee's opens on South Highway 77",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0xfa0g2THYxUjI0dGN3Q1NqbG91ZkhaTEtabVNZbm54SXpBWkQxRE5xWkJaSkRkdUtibnpmUTgzM0lFaVBYa2FGNm5tdzZBYVFGckNFck1WcWFWQVZWWXZ1LW5sUHBFZG5ONGFjbWEydW5saUdxNEVYOU00OEFfclA3M05ScHhNcUJTck9kQmhtaFZRT1Jodm1JajNPQ0FTLTVwLU13QWVwWWx0clBLaDFn?oc=5",
+    "publisher": "KRIS 6 News Corpus Christi",
+    "published": "2026-12-09T05:10+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Bradenton IHOP employee stabbed man, tried to hide knife in dishwasher: MCSO",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZzFsMEtReXNOZ0JSaTJ0T05LS1hyeHp0NldWc3o2TTgzU3ZBQTZzSmptM0cxMFhfWjRiRVJhemtOMUQxc2ZQLTVDblRXS1FVYlBFZkk4UDFycVBBQTlrRF8zOGtGbERBU2NCUkIxbmRmX0kxNlFvckdaWktjRl9vSzlPRzM2WldyUFRLZ1hXQQ?oc=5",
+    "publisher": "Yahoo",
+    "published": "2026-12-08T21:09+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Employee arrested after stabbing at Bradenton IHOP, Manatee deputies say",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84UTJwOUtHWUQtM090bE1YbXlZZFdXRnkteXEzX1FaendONzA5c3pGTHhnQWdGbThPZjhwX1g2X1NFNmpVXy1icFRGRVQ1LWRkNnVpWW50UHhtQy02WGZKZzlyN05mTm15Z1hsdjlqSDFhUdIBckFVX3lxTE93RXdzVWxnS0RHYUhuSEliTGtmemVybXd0c3o3VjA0cjFxT1AtU3N4bUhZSE9GNEpxSDRwdHpiMFlNRzlOeHhLZmlCd1lxZjl1dUFIU3ZBMkpOdTJ3Q0tUMkM3ay1HZ1BKblUxTDh5QXFjUQ?oc=5",
+    "publisher": "Bradenton Herald",
+    "published": "2026-12-08T21:06+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "IHOP worker stabs homeless man outside Bradenton restaurant: Manatee sheriff",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONTE4MFBjU0hGZGJPNnNIc0g3TjVZMks5UVE0MFR3dEhGZTZDVHJlVFhUMFVfTU1YZ0ZHQzJ3MXE4VXBEWHU4b1JiRTFDdWNSUmNWOXcyek5tRFVxTDBoOE44YVpRZC1qcVVCd0ZSMllKdm1pYjQ1WUpQay04cWJfa3o3M0lnbkdjaFFtNWZzM25ldThGVV9QRThYR1pMbF95Nml0ZnVEb0hIUWJKaWhNdnp30gG3AUFVX3lxTE05QWpIUU9sSlYyMzZURnVBeWtoNTFXMnBkVGFUSEVRWE80aHlWMDU0cDVDS00yYTZ0clR0UWhyYVR4aHNOWF9sbTNzWGlKUWUxbHRvdGVCb05zTW5tREdUUDJFUDdtVjZSbnlLVHJPM1ZlRXl4NDl6RHU3RHU1OEFRRGRPVk0tcmlUX1VZZHVyWXFRQm9UN1BERkRDV1BpQ3dSbktQWnQya2JYY0NTaFdEMGVnbjhHVQ?oc=5",
+    "publisher": "WFLA",
+    "published": "2026-12-08T21:03+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "IHOP employee accused of stabbing man outside restaurant in Manatee County: MCSO",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTzRHdFpITnpOY1kyTktOYnZuTTFpa080Qm1qUnRWQ3ZrVEpLUE9VT2I1N2I1N0ZNZFJIWUI5QVFvbUNJNlJGLU1qdks4Xy13cFhRSS11VWt0N2QtU1Frc0gwUllaeXZhVlJpczJ4S0lEanNEaldxOVhRZVViRmJxX3ZJclQ5QXhmX2JR0gGQAUFVX3lxTE5XUjViSk1WMkd2Vk16MjZtbkotdENuOXppMDhmWEw5d3B4SUhfeVZ2MEU2X1ZiTFE2d2VteVRETl91NmpwbkIxN2lBNURBT0VGSDBmRGlWUTBVWWxldnJ5M3BjYzZfQzJZRHUzdlBJRWFyUVYwcDNCN1BVMEhRUl8tX045TGFsSjF5UGphTWFUSQ?oc=5",
+    "publisher": "FOX 13 Tampa Bay",
+    "published": "2026-12-08T21:00+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Chili’s vs. Applebee’s: I Tried 5 Popular Apps & Here’s Where I’d Eat Again",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KSWNnLWFYYXhGM1hLRVRPUm5WaXNxSWJpZ2gzbGhFbmNKR255QVI0U2QxZHRzeE1jTUdKMXQxWWRON2RmeE1rRG9nWDVHd3RNRkNWSXhWNzhEaVZlWHg2UUdxYUdEUHA4QzdfbTZSY2x5Z3ludWY2Qw?oc=5",
+    "publisher": "Delish",
+    "published": "2026-12-08T20:29+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "IHOP employee arrested in Bradenton stabbing, sheriff’s office says",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnpnekd1UnFyblZuWFNwd1B6RGlMMl9MdTVNWjJ0SXJwRzlhTHFpYjU4dFc4YndKdEh6UUtHNGwtXzNBcWdNQVgwajgyeDBOa0RNZ1E3NktMbm1aWmljOXV0d0NzZFhVbXFmS1RlUW1IbFd0OTBsVEFmQUZFeWVjaFJlaDNwVGlqTmxmeXRQcmx3QU1RSU16Wm1YVm5hemY4allMR3JkMG3SAbwBQVVfeXFMTlVSNEtLa3Q3N1YxZGIzYlRsYkYyR21aZ3lxM0ZScnRMWWUwNVVReEk2YWNDbVlMZkNWSXZwZGp3MGNRRGp6MnBlT2pzem5ENmpHMjBnOUJ5R3FHaFpBT0NUOGU1cWhnc0xDT01DSkZZRUYwTXZFWGxwQ0d4dS02SW9VRExoVmJyQzZ5RHg4RHd0TzFsQkVVeURnNk9oTTlPYWQ1RlU0Z19LX0hNbk5WUEhZM2lPSDVkVXRpVjg?oc=5",
+    "publisher": "ABC7 WWSB",
+    "published": "2026-12-08T17:49+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Person stabbed in shoulder at Bradenton IHOP, Manatee County deputies say",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTVuQVgxbmdiNnFrT01laWxfQ0p6ZThSYmRTbGhWMFU0eW1jay0zbzk0YjRzczhQNDI2ckVmQkp3M3ZLY2FmQ200RlM4NEtDNG5hTnYwN3VOVk9GbWFsX21ZX0xQVjkzanAzUFJwMmpvU0ltVmg3VUhMWG9FdGJwUnBkZDBwUUF3dVR0djhINEszVWtmb2JwOG44TE94OGZELWU2WEM2b0xvY3oyUHc4Tw?oc=5",
+    "publisher": "ABC7 WWSB",
+    "published": "2026-12-08T17:47+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Families Enjoy Breakfast With Santa at Applebee’s to Benefit Toys for Tots",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUtVSWstTnVWaGdhSlllRHdteG5xZ1YtWUdXYXBkSDRHbE9zZW1aWDMyQ3BoNmdUUTNoVTVDcTl3N2h5RWJ1MHoxbjBOMVZDbHBuWUVjNWJnMTJsU3BFYTdQdEstSklITmFuUi1QbzNxc2k2ekJsVkVQaFB3UTJTRDFKR3NOWHJaelBOS2VpQW5OcGNYVjR4V2FWN1NodUNzNlRrcQ?oc=5",
+    "publisher": "Parsippany Focus",
+    "published": "2026-12-08T17:21+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Popular restaurant chain Applebee's celebrates opening of new location in Somerset",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY1JaOWRvX2hsWFNLM0VwYmFQdzQ5VzQ1ZldmTWhZSVUzTVF4TUV0clBPeWJwMlM0YTUwNkZhZ3lEMTBSWjVnTUhjLTlDYnlma3UzeDlHNmljYUU4N2FoOFFOdXNWYk5RazEwbHZod3NSS0wyaDFBa21IaTNXaHZkLWVib1lDdnV4MkxSMXplbFdRdFJtTFRnaUxlRXVsSFlWZ3BlTTU1VU1QLTZ4N3A4Z0U1V0NpRl9td3ZrWjFIc2QwNWdJZlJqNHRqY2RKUQ?oc=5",
+    "publisher": "WJAC",
+    "published": "2026-12-08T16:09+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Applebee's restaurant and bar opens in Somerset",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbm1XTnhFdkJ4TTI1S25IRmFPcDdIV3FtOUxjMjdjSDhvcDk3enVlemNJR1BmZHhCZlE0d2xpNFV6RVh1ZTNMbVlGSWk0UzZvbzY5UEVXeS12THRLRHZZSTFNT3ZzRUp6M3JuUDUzRUV4QnRWV2lnNmJFTEFHa1NmRU5PaUpMaV8wbTRneWtlX0oxd281N0dhYTlTM2F2bkM3VFJ4THV2bTZjb1Bld080ZDlFZmtXREItS2k5dFM5TGtMaDQ?oc=5",
+    "publisher": "The Tribune-Democrat",
+    "published": "2026-12-08T12:05+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "New Applebee’s Now Open in Copperfield; Grand Opening Celebration Dec. 9",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDBtYTEydTdQUWlNNUpROUJJNlhHUy1YMUFxUjM3Mmg3dFpMTW02WGNYV1RxZzZBeWJaeTlxOUc5NlY1dVNUYmlzMmhxcnFVRnBHNXZubDFQc2R2dENKYXZLLUdoMVJvREdiamZpMEc4QXZ5MmxwcWdRa1ktN0hiMEFTMVp6TU9HVHBCM1drNGgzaHItU204aHF4V0hUSV92dVZZRFgtaXJHYkRBUGtF?oc=5",
+    "publisher": "WhatNow",
+    "published": "2026-12-08T10:07+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Somerset Applebee's opening day draws a crowd",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzhoRVBiMWdWbGl1OGM3OU5pVnFSRnVZMUlCNkR6X1BuOXZVMTVhWjlHOGxST1l2amVrcWxGRktwV281ZV9hRnNUQzNndkYzZy1lWFRSSGtrLTN0RVhEdmU4QXlHNFVOdlBSelBtLWE4eDJxTm9Xc1hoTjFhYVBhdTdGS3pvX24ySDRTOWZYRjBvdzlNSFF4UTZmMEs4YXJHX2lCNlRxVEdtZFZiQ3h5ZTRoY1R2SnVa?oc=5",
+    "publisher": "Daily American",
+    "published": "2026-12-07T22:40+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Diners drawn to Applebee's in Somerset on opening day",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdXFrcUVzXzBCUS1GeXI2d2dONWFOSU5ZdDFMZkt4QkRYOTBQWWpXcDRXUUI1ZXVnRTAtWEhNRWhkRzVqNHZNM1lsekRDdXZ2ZXpZeGpEZ0VNbGJkQkhRTE9qZEJkbUp6MnFxM3JhdzdGZlQ1dnZVTFdKY0Zmdw?oc=5",
+    "publisher": "Centre Daily Times",
+    "published": "2026-12-07T22:36+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Shooting and car theft reported outside Evans Applebee’s",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa051VE45WHpkMXV1TGdoRm9wdmNpR1F5am8wYk03RE5qc1Vjb3lHMUJqZ0ZITWI3LTdqNERoOE9WU1FKeE5CeTJHc1VtRG5JY2I1ZmpwZEdJbTM3aWEwYzZCU05tTDlRbHBMOTFha3lsN0ZIcUhCaFFTalJDYnNrVTZGbWNSSXZiMDNJczhmSjhUVXU3eC04?oc=5",
+    "publisher": "WRDW",
+    "published": "2026-12-05T15:25+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "2 teens arrested after reported shooting, car theft outside Evans Applebee’s",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQmdlZlFjWFI5aW95OWJLWHB5S015NENSMG1UaHZqbnlsOVlhZ1BwU2RnZGpvNzdKcTRpRUowNGFsUzNXbVFMWVNCZmloc0xaSGFQTjB1UVZBLS1wVFBaRlJiLU5XalJMX0t5dndzUWF4d2N3YmtXNkxlMXhxbV9sTV9wbS1ycGlBaDVjeDEyOUdKUEFa0gGoAUFVX3lxTE1Dc1ZrTFQ5cUI3cDBJbmlmRDBkMWVXYWQxUjlnNFhGMVpWLW95OVBRWUxLdkxQUFlzUjNjc1h0M3Q5RnZURXMxUm1hOGNmRTZTY24zX016U3FqQmpzNTFiYlZnczJUd3NOQ3M1M0NQVDdtYi1TNlh3MmFxYkFhMjhOck4wNk9WN214LUVNUEpuUkgzdjF1eExuSjh6S3dLU0Fybk94aGNxcQ?oc=5",
+    "publisher": "WRDW",
+    "published": "2026-12-05T14:17+00:00",
+    "source": "Google News"
+   },
+   {
+    "title": "Two teens flee after shooting outside Evans Applebee’s in parking lot",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2w0djR3dnhMMVhfelpJc3llZkRweDZ1cHNQai1fQXk1MjBJTkpyTTItcmxnYlVxeC04MWEwZHdWRW16VWd4OVFHTUZJWDVGWTJaQmRTRWRYLVRZdEVUOHFJblVsdzZPNHVSRTZUSFVMcC1zQ1c2TjJZY0MtaERKenoyNXBocktWVC11R19oQTNMdGlUNXFLWS1KeUQwdw?oc=5",
+    "publisher": "The Augusta Press",
+    "published": "2026-12-05T14:16+00:00",
+    "source": "Google News"
    }
   ]
  }
